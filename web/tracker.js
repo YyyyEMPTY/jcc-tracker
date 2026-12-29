@@ -485,7 +485,7 @@ window.JCC_TRACKER = {};
       const dead = isDead(r.name);
       const ld = dead ? null : traitLead(r.name);
       const hit = !dead && (T.remote ? !!ld : playerKnown(r.name));   // 被动展示模式：有羁绊记录就算已识别
-      const stale = !!(ld && ld.stale);                               // 上一轮观测的：保留数据，状态显示「上轮数据」
+      const stale = !!(ld && ld.stale);                               // 上一轮观测的：保留数据，状态显示「未更新」
       // 对每家的胜率倾向：用对手最近一次快照的棋子张数（推星级）+ 羁绊；没侦察过就标未侦察
       let win = "";
       if (!dead && mineInfo) {
@@ -504,7 +504,7 @@ window.JCC_TRACKER = {};
         })() : "";
         sub = `<span class="tk-player-traits">${t3}${est}</span>`;
       }
-      return `<span class="tk-player${dead ? " dead" : hit ? (stale ? " stale" : " ok") : ""}"><span class="tk-player-name">${H(r.name)}</span><span class="tk-player-tag">${dead ? "已阵亡" : hit ? (stale ? "上轮数据" : "已识别") : "未识别"}</span>${win}${sub}</span>`;
+      return `<span class="tk-player${dead ? " dead" : hit ? (stale ? " stale" : " ok") : ""}"><span class="tk-player-name">${H(r.name)}</span><span class="tk-player-tag">${dead ? "已阵亡" : hit ? (stale ? "未更新" : "已识别") : "未识别"}</span>${win}${sub}</span>`;
     }).join("");
   }
 
@@ -890,7 +890,7 @@ window.JCC_TRACKER = {};
   function traitLead(name) {                          // { rows, top:{t,n}, est:{...}|null }
     const e = traitEntry(name);
     if (!e || !e.rows || !e.rows.length) return null;
-    // 过了一个新回合：上一轮观测的羁绊继续保留显示，但标记 stale（状态显示「上轮数据」、颜色变灰）；这一轮再看过一次才恢复「已识别」
+    // 过了一个新回合：上一轮观测的羁绊继续保留显示，但标记 stale（状态显示「未更新」、颜色变灰）；这一轮再看过一次才恢复「已识别」
     const cr = currentRound();
     const stale = !!(cr && normRound(e.round) !== cr);
     return { rows: e.rows, top: TrackerCore.highestTrait(e.rows), est: TrackerCore.estimateComp(e.rows, allCompsForEst()), confirm: TrackerCore.confirmComp(e.rows, allCompsForEst()), stale };
@@ -1154,8 +1154,8 @@ window.JCC_TRACKER = {};
       const dead = isDead(r.name);
       const ld = dead ? null : traitLead(r.name);
       const hit = !dead && !!ld;
-      const stale = !!(hit && ld.stale);      // 上一轮看过的：数据保留显示，但状态标成「上轮数据」并灰显
-      const mark = { i: r.i, t: dead ? "已阵亡" : hit ? (stale ? "上轮数据" : "已识别") : "未识别", c: dead ? "dim" : hit ? (stale ? "warn" : "buy") : "dim" };
+      const stale = !!(hit && ld.stale);      // 上一轮看过的：数据保留显示，但状态标成「未更新」并灰显
+      const mark = { i: r.i, t: dead ? "已阵亡" : hit ? (stale ? "未更新" : "已识别") : "未识别", c: dead ? "dim" : hit ? (stale ? "warn" : "buy") : "dim" };
       if (ld && ld.rows.length && ld.top) {
         // 右侧玩家上面显示「前两个羁绊」（按人数从多到少，用 · 连接）；只有 1 条就显示 1 条
         const two = ld.rows.slice().sort((x, y) => (y.n || 0) - (x.n || 0)).slice(0, 2);
@@ -1163,7 +1163,7 @@ window.JCC_TRACKER = {};
         mark.uc = stale ? "dim" : "item";
       }
       // 右侧不显示「预估」：只有覆盖度 ≥80% 才算确认，只显示阵容名（不加“确认阵容”字样）
-      if (ld && ld.confirm) { mark.wr = ld.confirm.name; mark.wc = stale ? "dim" : "buy"; }   // 确认阵容：严格口径（见 TrackerCore.confirmComp）；上轮数据时灰显
+      if (ld && ld.confirm) { mark.wr = ld.confirm.name; mark.wc = stale ? "dim" : "buy"; }   // 确认阵容：严格口径（见 TrackerCore.confirmComp）；未更新时灰显
       return mark;
     });
     return { pos: "tl", inset: S.lastInset, head: [head, "hold"], rows, tags, picks: [], players: playerMarks };
