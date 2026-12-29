@@ -47,6 +47,20 @@ window.JCC_TRACKER = {};
   function playerKnown(name) {
     return (T.scouts || []).some((s) => !s.loose && s.playerName && nameScore(s.playerName, name) >= 0.55);
   }
+  // OCR 名字变体（五费卡四月/贵卡四月/费卡四月、漏掉尾巴的「ノメ」等）→ 右侧玩家列表里最像的那一位。
+  // 右侧列表的名字是跨帧合并过的，比单帧 OCR 稳；用它当统一 key，羁绊才不会被拆成好几条。
+  function canonicalPlayerName(name) {
+    const raw = String(name || "");
+    if (!raw) return raw;
+    let best = raw, bs = 0;
+    for (const r of (T.playerRows || [])) {
+      const n = (r && r.name) || "";
+      if (!n) continue;
+      const sc = Math.max(nameScore(n, raw), nameScore(String(n).replace(/\d+/g, ""), raw.replace(/\d+/g, "")));
+      if (sc > bs) { bs = sc; best = n; }
+    }
+    return bs >= 0.55 ? best : raw;
+  }
 
   const H = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const N = (v) => (v === null || v === undefined || v === "" || Number.isNaN(v) ? "—" : String(v));
@@ -846,8 +860,10 @@ window.JCC_TRACKER = {};
     if (el.favRec._h !== html) { el.favRec._h = html; el.favRec.innerHTML = html; }
   }
   function traitEntry(name) {                        // 玩家 → 最近一次看到的羁绊（名字差一两个字也认）
-    let best = null, bs = 0;
+    let best = null, bestFresh = -1, bestTs = -1, bestSc = 0;
+    const cr = currentRound();
     for (const [n, v] of Object.entries(T.traits || {})) {
+      if (!v || !Array.isArray(v.rows)) continue;
       let sc = n === name ? 1 : nameScore(n, name);
       if (sc < 0.55) {   // 容错：去数字后相似 / 一方包含另一方（特琳.47 ↔ 几特琳呐呐呐、美鱼 ↔ 羡鱼不行但包含可以）
         const a1 = String(n || "").replace(/\d+/g, ""), b1 = String(name || "").replace(/\d+/g, "");
@@ -855,18 +871,25 @@ window.JCC_TRACKER = {};
         if (Math.min(a1.length, b1.length) >= 2 && (a1.includes(b1) || b1.includes(a1))) sc = Math.max(sc, 0.56);
         if (a1.includes(b1) || b1.includes(a1)) { /* keep */ }
       }
-      if (sc > bs) { bs = sc; best = v; }
+      if (sc < 0.55) continue;
+      // 同一个人的多条名字变体：优先当前回合看到的，其次最近看到的，最后才比名字相似度（旧逻辑只比相似度，会拿 2-4 的旧记录盖掉 3-2 的新记录）
+      const fresh = cr && normRound(v.round) === cr ? 1 : 0, ts = v.ts || 0;
+      if (fresh > bestFresh || (fresh === bestFresh && (ts > bestTs || (ts === bestTs && sc > bestSc)))) {
+        best = v; bestFresh = fresh; bestTs = ts; bestSc = sc;
+      }
     }
-    return best && bs >= 0.55 ? best : null;
+    return best;
   }
   function memoryTraits(name, rows, round) {
     if (!name || !rows || rows.length < 2) return;
     const rs = compactTraits(rows);
     if (!rs.length) return;
-    let key = name;   // OCR 名字变体（莱茵兹贝伦/莱菌兹贝伦、扬州炒饭/丶扬州炒饭…）合并到已有 key，别让同一人变多条
-    for (const k of Object.keys(T.traits || {})) {
-      if (k === name) continue;
-      if (nameScore(k, name) >= 0.72 || (Math.min(k.length, name.length) >= 3 && (k.includes(name) || name.includes(k)))) { key = k; break; }
+    let key = canonicalPlayerName(name);   // 先用右侧玩家列表归一化：OCR 名字变体（五费卡四月/贵卡四月/费卡四月…）统一成同一个人
+    if (key === name) {                    // 列表里没有可对上的（或第一帧）：再退回按已有 key 合并
+      for (const k of Object.keys(T.traits || {})) {
+        if (k === name) continue;
+        if (nameScore(k, name) >= 0.72 || (Math.min(k.length, name.length) >= 3 && (k.includes(name) || name.includes(k)))) { key = k; break; }
+      }
     }
     T.traits[key] = { ts: Date.now(), round: round || "", rows: rs };
     saveTraits();
@@ -971,6 +994,7 @@ window.JCC_TRACKER = {};
     const units = res.units || [];
     const rows = p.rows || [];
     const who = scoutPlayerName(res, p);
+    if (who.name && who.src !== "dead") who.name = canonicalPlayerName(who.name);   // 统一成右侧列表里的名字（别让 OCR 变体各记一条、各算一家）
     const round = p.stage || (S.lastOcr && S.lastOcr.stage) || (T.stageCode ? `${Math.floor(T.stageCode / 10)}-${T.stageCode % 10}` : "");
     // 羁绊比认名字稳：即使这一帧没认出棋子，也先把这家的羁绊存下来（给网页和 HUD 用）
     if (who.name && who.src !== "dead" && !isDead(who.name) && rows.length >= 2) memoryTraits(who.name, rows, round);   // 你手动看对手时，自动记下他的羁绊
