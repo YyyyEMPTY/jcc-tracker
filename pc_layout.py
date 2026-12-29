@@ -5,6 +5,7 @@ read() 返回和整屏识别一样的格式；不是普通对局画面（选海�
 read_choice() 读选海克斯的三张牌；read_other() 只看阶段，用在选秀、看别人棋盘这些画面。都认不出才由 server.py 整屏识别。
 格子里的画面和上次一样就直接用上次读到的字（_lines），所以大多数时候只需要读变了的那几格。
 """
+import base64
 import difflib
 import json
 import os
@@ -325,19 +326,49 @@ def viewing(img):
     return (who if best >= EYE_MIN else None), round(best, 3)
 
 
-def _players(img):
-    """右侧 8 个玩家：名字（自己那行只有血量数字，会被过滤）+ 是否阵亡。固定小格 + _lines 缓存，名字不变时不耗 OCR。"""
+def _avatar_vec(img, k, viewed):
+    """右侧第 k 行玩家头像内圈的灰度特征（12×12，L2 归一化后存成 int8 的 base64）。
+    玩家头像整局不变、各人不同；生僻字名字 OCR 读不出（如 龘炎刃鬻 只读成乱字或读不出）时，前端靠头像认人，
+    保证同一个人跨帧/跨重排都能归到同一条羁绊记录。被观看的那行版式会左移：头像圆心 x≈1536，普通行 x≈1554。"""
+    cy = round(HP_Y + HP_STEP * k)
+    cx = 1536 if viewed else 1554
+    r = 11
+    c = _crop(img, (cx - r, cy - r, cx + r, cy + r))
+    if c.size == 0:
+        return ""
+    g = cv2.cvtColor(c, cv2.COLOR_BGR2GRAY)
+    v = cv2.resize(g, (12, 12), interpolation=cv2.INTER_AREA).astype(np.float32).ravel()
+    v -= v.mean()
+    n = float(np.linalg.norm(v))
+    if n < 1e-3:
+        return ""
+    q = np.clip(np.round(v / n * 127), -127, 127).astype(np.int8)
+    return base64.b64encode(q.tobytes()).decode("ascii")
+
+
+def _players(img, viewed=None):
+    """右侧 8 个玩家：名字（自己那行只有血量数字，会被跳过；生僻字读不出时 name 为空）+ 是否阵亡 + 头像特征。
+    固定小格 + _lines 缓存，名字不变时不耗 OCR。viewed = 正在看第几行（那行头像位置左移，取头像要换位置）。"""
     want = []
     for k in range(8):
         top = HP_Y + HP_STEP * k - 4
         want.append(("pname%d" % k, (1435, round(top), 1535, round(top + 27))))
     found = {}
     for key, b, t, c in _lines(img, want):
-        if not t or c < 0.5 or not key.startswith("pname"):
+        if key.startswith("pname"):
+            found[key[5:]] = (t.strip() if t else "", float(c or 0))
+    cy = _own_hp(img)
+    own_k = round((cy - HP_Y) / HP_STEP) if cy else None      # 自己那行是血量数字，不是名字：跳过
+    out = []
+    for k in range(8):
+        if own_k == k:
             continue
-        if re.search(r"[一-鿿A-Za-z]", t):
-            found[key[5:]] = t.strip()
-    return [{"i": int(k), "name": v, "dead": not _alive(img, int(k))} for k, v in sorted(found.items(), key=lambda kv: int(kv[0]))]
+        t, c = found.get(str(k), ("", 0.0))
+        name = t if (c >= 0.5 and re.search(r"[一-鿿A-Za-z]", t)) else ""
+        if not name and t and re.fullmatch(r"[0-9xX×+\-_.·\s]+", t):   # 纯数字（血量/乱码）不当名字
+            continue
+        out.append({"i": k, "name": name, "dead": not _alive(img, k), "av": _avatar_vec(img, k, viewed == k)})
+    return out
 
 
 def _panel(rows):
@@ -502,7 +533,7 @@ def read_scout(img):
     # 名字牌（banner）只是眼睛认不出时的兜底，且羁绊栏不到 2 行服务端也用不上：那一步是整块 OCR，别每帧都跑
     banner = _banner(img) if (who is None and len(ok) >= 2) else []
     t3 = time.perf_counter()
-    players = _players(img)
+    players = _players(img, who)
     t4 = time.perf_counter()
     _prof.update(panel=int((t1 - t0) * 1000), view=int((t2 - t1) * 1000), banner=int((t3 - t2) * 1000),
                  players=int((t4 - t3) * 1000), bannerN=len(banner), view_=who)

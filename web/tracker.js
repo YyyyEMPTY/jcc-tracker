@@ -86,6 +86,46 @@ window.JCC_TRACKER = {};
   if (!Array.isArray(T.debugLog)) T.debugLog = [];
   T.traits = store.get("traits", {});
   if (!T.traits || typeof T.traits !== "object" || Array.isArray(T.traits)) T.traits = {};
+  T.avatarNames = [];                                    // 头像特征 → 玩家名（只放内存：生僻字/OCR 读不出名字时靠头像认人；重载后按同样规则重新认出，别名仍是 玩家A/玩家B…）
+  const avCache = new Map();
+  function avVec(s) {
+    if (!s) return null;
+    let v = avCache.get(s);
+    if (v) return v;
+    try {
+      const b = atob(s); v = new Float32Array(b.length);
+      for (let i = 0; i < b.length; i++) { let x = b.charCodeAt(i); if (x > 127) x -= 256; v[i] = x; }
+    } catch { v = null; }
+    if (avCache.size > 80) avCache.clear();
+    avCache.set(s, v);
+    return v;
+  }
+  function avCorr(a, b) { if (!a || !b || a.length !== b.length) return -1; let s = 0; for (let i = 0; i < a.length; i++) s += a[i] * b[i]; return s / (127 * 127); }
+  const goodName = (n) => { const x = String(n || ""); return x.length >= 2 && /[一-鿿A-Za-z]/.test(x) && !/^[0-9xX×+\-_.·\s]+$/.test(x); };
+  // 每帧玩家行进来先认人：头像特征相同（相似度≥0.6）就是同一个人，名字沿用已登记的那个；
+  // 读不出名字（生僻字 OCR 失败/乱码）的新玩家给稳定别名「玩家A/B…」；登记表只放内存，换局清空。
+  function stabilizePlayers(rows) {
+    const plan = [];
+    let ready = 0;                                        // 能认出的行数：对上了已登记头像，或本身名字可读
+    for (const r of rows) {
+      const avs = r.av; delete r.av;
+      const av = avVec(avs);
+      let best = null, bs = 0;
+      if (av) for (const e of T.avatarNames) { const v = avVec(e.a); if (!v) continue; const c = avCorr(av, v); if (c > bs) { bs = c; best = e; } }
+      if (best && bs >= 0.6) { plan.push({ r, name: best.n }); ready++; }
+      else if (av && goodName(r.name)) { plan.push({ r, name: r.name, reg: avs }); ready++; }
+      else if (av) plan.push({ r, alias: true, avs });
+    }
+    if (ready < 4) return;                                // 不像正常的玩家列表（转场/大厅/别的面板）：这帧不登记、不改名
+    for (const p of plan) {
+      if (p.name) { p.r.name = p.name; if (p.reg && !T.avatarNames.some((e) => e.n === p.name)) T.avatarNames.push({ a: p.reg, n: p.name }); }
+      else {
+        let k = T.avatarNames.length + 1, alias = "玩家" + String.fromCharCode(64 + Math.min(26, k));
+        while (T.avatarNames.some((e) => e.n === alias) && k < 26) alias = "玩家" + String.fromCharCode(64 + (++k));
+        T.avatarNames.push({ a: p.avs, n: alias }); p.r.name = alias;
+      }
+    }
+  }
 
   function saveTargets() {
     store.set("targets", [...new Set(T.targets)]);
@@ -675,6 +715,7 @@ window.JCC_TRACKER = {};
     // 新的一局：对手快照和自动加的关注牌清掉，手动选的留着
     if (T.scouts.length) { T.scouts = []; saveScouts(); }
     if (Object.keys(T.traits).length) { T.traits = {}; saveTraits(); }
+    T.avatarNames = [];
     autoWait = {}; autoGone = {}; deadSeen = {};
     T.playerRows = [];
     if (T.dead.length) { T.dead = []; saveDead(); }
@@ -1223,6 +1264,7 @@ window.JCC_TRACKER = {};
     onFrame(res, p) {
       try {
         if (!p) return;
+        if (Array.isArray(res.players)) stabilizePlayers(res.players);   // 先按头像认人：生僻字名字读不出时用稳定别名，别让同一人断成多条
         T.scene = sceneOf(res, p);
         if (Array.isArray(res.players) && (T.scene === "own" || T.scene === "opp")) {
           // 玩家列表必须“和上一帧全部对得上”才采信：打开攻略/阵容面板时侧栏会被攻略文字盖住，
