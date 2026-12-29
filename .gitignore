@@ -23,3 +23,6 @@ _tk_edge*
 .worker_profile/
 jccdata/worker_profile/
 # 本机运行时下载的第三方图标（版权归原权利人，不随仓库分发）：python scripts/fetch_icons.py
+jccdata/hero_icons/
+jccdata/hero_icons.json
+jccdata/icons/

@@ -876,9 +876,22 @@ window.JCC_TRACKER = {};
   function allCompsForEst() {                        // 预估用：清洗合并后的阵容库（近似阵容只留代表）；没有就用全量
     return Array.isArray(S.compsMerged) && S.compsMerged.length ? S.compsMerged : allComps();
   }
+  function currentRound() {                          // 当前回合（如 3-2）：服务端 state / 表单 / 最新 OCR 里取
+    let st = (T.remote && T.remote.stage) || "";
+    if (!st) { try { st = safeReadState().stage || (S.lastOcr && S.lastOcr.stage) || ""; } catch (e) {} }
+    const m = /^(\d+)\s*[-—]\s*(\d+)/.exec(String(st || "").trim());
+    return m ? (m[1] + "-" + m[2]) : "";
+  }
+  function normRound(r) {
+    const m = /^(\d+)\s*[-—]\s*(\d+)/.exec(String(r || "").trim());
+    return m ? (m[1] + "-" + m[2]) : String(r || "").trim();
+  }
   function traitLead(name) {                          // { rows, top:{t,n}, est:{...}|null }
     const e = traitEntry(name);
     if (!e || !e.rows || !e.rows.length) return null;
+    // 过了一个新回合：上一轮观测的羁绊不再算「已识别」，也不显示旧数据（等这一轮再看过一次才恢复）
+    const cr = currentRound();
+    if (cr && normRound(e.round) !== cr) return null;
     return { rows: e.rows, top: TrackerCore.highestTrait(e.rows), est: TrackerCore.estimateComp(e.rows, allCompsForEst()), confirm: TrackerCore.confirmComp(e.rows, allCompsForEst()) };
   }
   // 我方战力（场上棋子；星级按 S.copies 张数推；装备取 S.equipped；羁绊按场上棋子的 traits 人数）
