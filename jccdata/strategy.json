@@ -1,0 +1,102 @@
+{
+ "_说明": "运营建议用到的通用规则和阈值（不是从数据站抓的），可以按自己的理解改。装备/海克斯/阵容的强弱不写在这里：它们来自 stats.json / comps.json，每次热补丁后自动更新。",
+ "_来源": "2026-12-12 核对。来自金铲铲自己的数据：海克斯回合（工具直接从金铲铲大数据 dataj.cc 的海克斯统计里读出 2-1/3-2/4-2，这里的 augmentRounds 只在读不到时备用）；连胜/连败 A 面/B 面机制（17173 官方稿 2026-12-03）。下面这些**网上没找到金铲铲的官方数值，沿用云顶的通用规则，请在游戏里核对后改**：利息（每 10 金 +1、最多 +5）、买经验（4 金 4 经验）、卖棋子返还（sell）、升级节奏（levelCurve）、搜牌等级（rerollLevelByCost/fastLevelByCost）。",
+ "_待核对": [
+  "interestStep/interestCap：已和铲铲大数据 S19 概率表（jcc.datatft.com/rate，2026-12-12 查看）一致；游戏里仍可看金币旁的利息提示确认",
+  "xpPerBuy/goldPerBuy：看“购买经验”按钮上的数字",
+  "sell：卖一个 2 星 2 费棋子，看金币加了几（云顶规则是 5）。1 星按原价卖已在金铲铲大数据的棋子资料 sellPrice 里核对过",
+  "levelCurve：只是常见节奏，不是游戏规则"
+ ],
+ "interestStep": 10,
+ "interestCap": 5,
+ "xpPerBuy": 4,
+ "goldPerBuy": 4,
+ "sell": {
+  "_说明": "卖棋子返还 = mult[星级] × 费用 − minus[星级]；费用在 noMinusCost 里的不减。默认是云顶规则：1★ 原价，2★ 3×费用−1，3★ 9×费用−1，1 费 2★/3★ 为 3/9。待在金铲铲里核对。",
+  "mult": {
+   "1": 1,
+   "2": 3,
+   "3": 9
+  },
+  "minus": {
+   "1": 0,
+   "2": 1,
+   "3": 1
+  },
+  "noMinusCost": [
+   1
+  ]
+ },
+ "levelCurve": {
+  "2-1": 4,
+  "2-5": 5,
+  "3-2": 6,
+  "4-1": 7,
+  "4-2": 8,
+  "5-1": 8,
+  "5-5": 9
+ },
+ "rerollLevelByCost": {
+  "1": 5,
+  "2": 6,
+  "3": 7
+ },
+ "fastLevelByCost": {
+  "4": 8,
+  "5": 9
+ },
+ "hpDanger": 30,
+ "hpLow": 50,
+ "hpHealthy": 70,
+ "augmentRounds": [
+  "2-1",
+  "3-2",
+  "4-2"
+ ],
+ "smallSampleBattles": 10000,
+ "shrinkSamples": 300,
+ "quality": {
+  "_说明": "“现在怎么做最强”的场面强度估算权重（估算，不是官方数值）：costPower 各费用 1 星的基础强度；traitPower 每个羁绊人数的加成；itemPower 每件合适装备的加成；holdExp/powExp/stack/comboPower 控制装备往主C、主坦身上集中的程度；synergyPower 参考高分段阵容搭配的程度；minCraft 装备合适度低于它就建议先留着（minCraftUrgent 是血量低或第 4 阶段以后用的）。星级强度用官方血量/攻击算，不写在这里。maxCostByLevel 是各等级推荐加人的最高费用。 2026-12-12 用高分段 19 套阵容里的 10 套调参，另外 9 套验证。 2026-12-12 补充：holdExpByStage/holdExpLowHp 是第 1~3 阶段和残血时“是不是主C位”的分量（越小越看眼前战力，这几个是估计值，没有对局数据能验证）；starEvidence 这个星级在高分段实际名次的影响；traitHold 自己羁绊已激活的加成；prismatic 10 人以上顶级羁绊的倍数；emblemOpen 纹章正好开一档羁绊的价值；futurePart 选散件时“以后能凑出什么”的分量。",
+  "costPower": {
+   "1": 1,
+   "2": 1.1,
+   "3": 1.25,
+   "4": 1.5,
+   "5": 1.75,
+   "7": 2
+  },
+  "traitPower": 0.7,
+  "itemPower": 0.4,
+  "synergyPower": 4,
+  "minCraft": 0.35,
+  "minCraftUrgent": 0.2,
+  "maxCostByLevel": {
+   "1": 1,
+   "2": 1,
+   "3": 2,
+   "4": 3,
+   "5": 3,
+   "6": 4,
+   "7": 4,
+   "8": 5,
+   "9": 5,
+   "10": 5,
+   "11": 5
+  },
+  "holdExp": 0.7,
+  "powExp": 1.5,
+  "stack": 0.25,
+  "comboPower": 1,
+  "holdExpByStage": {
+   "1": 0.15,
+   "2": 0.15,
+   "3": 0.35
+  },
+  "holdExpLowHp": 0.15,
+  "starEvidence": 0.2,
+  "traitHold": 0.15,
+  "prismatic": 2,
+  "emblemOpen": 0.8,
+  "futurePart": 0.5
+ }
+}

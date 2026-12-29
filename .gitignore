@@ -1,0 +1,25 @@
+# local runtime
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+server.out.log
+run.log
+.env
+
+# private gameplay screenshots / trained data / uploads
+train/.runtime/
+var/
+*.zip
+
+# local test junk
+_tk_*.json
+_tk_*.jpg
+_tk_edge*
+*.lnk
+
+# 服务端无头工作页的本地 profile（不要提交）
+.worker_profile/
+jccdata/worker_profile/
+# 本机运行时下载的第三方图标（版权归原权利人，不随仓库分发）：python scripts/fetch_icons.py

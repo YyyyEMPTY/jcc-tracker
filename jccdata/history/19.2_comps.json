@@ -1,0 +1,12597 @@
+{
+ "meta": {
+  "source": "金铲铲大数据 https://www.dataj.cc（高分段对局统计）",
+  "season": "S19 棱彩音乐盛典",
+  "setId": 19,
+  "version": "19.2",
+  "versionStart": "2026-12-17T01:00:00.000Z",
+  "battleCount": 155903,
+  "versions": [
+   {
+    "setId": 19,
+    "gameVersion": "19.2d",
+    "startTime": "2026-12-24T01:00:00.000Z",
+    "battleCount": 0
+   },
+   {
+    "setId": 19,
+    "gameVersion": "19.2",
+    "startTime": "2026-12-17T01:00:00.000Z",
+    "battleCount": 155903
+   },
+   {
+    "setId": 19,
+    "gameVersion": "19.1a",
+    "startTime": "2026-12-10T01:00:00.000Z",
+    "battleCount": 163632
+   },
+   {
+    "setId": 19,
+    "gameVersion": "19.1 (12/08)",
+    "startTime": "2026-12-08T01:00:00.000Z",
+    "battleCount": 51168
+   },
+   {
+    "setId": 19,
+    "gameVersion": "19.1",
+    "startTime": "2026-12-02T22:00:00.000Z",
+    "battleCount": 109729
+   }
+  ],
+  "fetchedAt": "2026-12-24T17:18:59+08:00"
+ },
+ "comps": [
+  {
+   "id": "150",
+   "name": "琴女17",
+   "tier": "S",
+   "avg": 3.89,
+   "top4": 57.09,
+   "win": 40.47,
+   "sample": 3482,
+   "traits": [
+    "爵士乐",
+    "迅击鼓手",
+    "电子舞曲",
+    "护卫",
+    "经纪人",
+    "主唱",
+    "唱片大亨",
+    "迪斯科",
+    "哥特",
+    "音乐总监"
+   ],
+   "heroes": [
+    {
+     "name": "娑娜",
+     "price": 5,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": null,
+     "pos": "4,7",
+     "starAvg": {
+      "1": 5.8,
+      "2": 2.24,
+      "3": null
+     }
+    },
+    {
+     "name": "蒙多医生",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,4",
+     "starAvg": {
+      "1": 6.23,
+      "2": 5.31,
+      "3": null
+     }
+    },
+    {
+     "name": "史密奇",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,5",
+     "starAvg": {
+      "1": 6.37,
+      "2": 2.22,
+      "3": 1
+     }
+    },
+    {
+     "name": "蔚",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,2",
+     "starAvg": {
+      "1": 6.56,
+      "2": 2.66,
+      "3": 1
+     }
+    },
+    {
+     "name": "泽丽",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,5",
+     "starAvg": {
+      "1": 5.44,
+      "2": 2.96,
+      "3": null
+     }
+    },
+    {
+     "name": "努努和威朗普",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,4",
+     "starAvg": {
+      "1": 5.85,
+      "2": 2.37,
+      "3": 1
+     }
+    },
+    {
+     "name": "蕾欧娜",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,6",
+     "starAvg": {
+      "1": 5.88,
+      "2": 2.32,
+      "3": 1.75
+     }
+    },
+    {
+     "name": "加里奥",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,3",
+     "starAvg": {
+      "1": 5.04,
+      "2": 2.63,
+      "3": null
+     }
+    },
+    {
+     "name": "巴德",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,1",
+     "starAvg": {
+      "1": 5.09,
+      "2": 2.76,
+      "3": null
+     }
+    },
+    {
+     "name": "贾克斯",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,1",
+     "starAvg": {
+      "1": 5.17,
+      "2": 2.71,
+      "3": 4.25
+     }
+    }
+   ],
+   "items": {
+    "蒙多医生": [
+     "振奋盔甲",
+     "狂徒铠甲",
+     "石像鬼石板甲"
+    ],
+    "娑娜": [
+     "蓝霸符",
+     "适应性头盔",
+     "珠光护手"
+    ],
+    "史密奇": [
+     "鬼索的狂暴之刃",
+     "泰坦的坚决",
+     "汲取剑"
+    ]
+   },
+   "code": "【阵容码】#琴女17#MjIwMDY3MzAyODc5ODA4NTYxNzk2Mjc1NDM3NDI5",
+   "hexes": [
+    {
+     "name": "升级咯！",
+     "pick": 9.99
+    },
+    {
+     "name": "投资+",
+     "pick": 5.38
+    },
+    {
+     "name": "获得28金币",
+     "pick": 3.5
+    },
+    {
+     "name": "扩展包++",
+     "pick": 3.19
+    },
+    {
+     "name": "上进心",
+     "pick": 2.82
+    },
+    {
+     "name": "四喜临门",
+     "pick": 2.7
+    },
+    {
+     "name": "摇钱树",
+     "pick": 2.6
+    },
+    {
+     "name": "投资++",
+     "pick": 2.6
+    },
+    {
+     "name": "闪若金鳞",
+     "pick": 2.34
+    },
+    {
+     "name": "知识下载 II",
+     "pick": 1.6
+    }
+   ],
+   "builds": {
+    "4": {
+     "win": 94.2,
+     "avg": null,
+     "top4": null,
+     "sample": 69,
+     "heroes": [
+      {
+       "name": "纳尔",
+       "star": 1,
+       "pos": "4,2"
+      },
+      {
+       "name": "奥拉夫",
+       "star": 1,
+       "pos": "1,4"
+      },
+      {
+       "name": "安妮",
+       "star": 1,
+       "pos": "2,3"
+      },
+      {
+       "name": "卡尔萨斯",
+       "star": 1,
+       "pos": "4,1"
+      }
+     ]
+    },
+    "5": {
+     "win": 93.75,
+     "avg": null,
+     "top4": null,
+     "sample": 64,
+     "heroes": [
+      {
+       "name": "伊莉丝",
+       "star": 2,
+       "pos": "1,5"
+      },
+      {
+       "name": "瑟提",
+       "star": 1,
+       "pos": "1,3"
+      },
+      {
+       "name": "芸阿娜",
+       "star": 1,
+       "pos": "4,1"
+      },
+      {
+       "name": "吉格斯",
+       "star": 1,
+       "pos": "4,2"
+      },
+      {
+       "name": "安妮",
+       "star": 1,
+       "pos": "1,4"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "156",
+   "name": "赌艾希",
+   "tier": "A",
+   "avg": 4.22,
+   "top4": 55.65,
+   "win": 13.75,
+   "sample": 22297,
+   "traits": [
+    "海之歌",
+    "大触打击乐",
+    "护卫",
+    "迅击鼓手",
+    "主唱",
+    "主宰",
+    "独立音乐人",
+    "心之钢"
+   ],
+   "heroes": [
+    {
+     "name": "艾希",
+     "price": 2,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": 3,
+     "pos": "4,1",
+     "starAvg": {
+      "1": 7.89,
+      "2": 7.35,
+      "3": 4.1
+     }
+    },
+    {
+     "name": "萨勒芬妮",
+     "price": 2,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": 3,
+     "pos": "4,2",
+     "starAvg": {
+      "1": 7,
+      "2": 6.71,
+      "3": 7.12
+     }
+    },
+    {
+     "name": "雷克顿",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": 3,
+     "pos": "2,1",
+     "starAvg": {
+      "1": 7.25,
+      "2": 6.11,
+      "3": 3.96
+     }
+    },
+    {
+     "name": "俄洛伊",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": 3,
+     "pos": "2,2",
+     "starAvg": {
+      "1": 7.46,
+      "2": 6.14,
+      "3": 4.07
+     }
+    },
+    {
+     "name": "布隆",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,6",
+     "starAvg": {
+      "1": 6.12,
+      "2": 4.07,
+      "3": 3.02
+     }
+    },
+    {
+     "name": "奎桑提",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "2,6"
+    },
+    {
+     "name": "贾克斯",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,1",
+     "starAvg": {
+      "1": 5.7,
+      "2": 4.41,
+      "3": 4.6
+     }
+    },
+    {
+     "name": "塔里克",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,3",
+     "starAvg": {
+      "1": 6.58,
+      "2": 5.42,
+      "3": 4.08
+     }
+    }
+   ],
+   "items": {
+    "萨勒芬妮": [
+     "朔极之矛",
+     "莫雷洛秘典",
+     "虚空之杖"
+    ],
+    "雷克顿": [
+     "狂徒铠甲",
+     "石像鬼石板甲",
+     "振奋盔甲"
+    ],
+    "俄洛伊": [
+     "圣盾使的誓约",
+     "狂徒铠甲",
+     "石像鬼石板甲"
+    ],
+    "艾希": [
+     "最后的轻语",
+     "无尽之刃",
+     "鬼索的狂暴之刃"
+    ]
+   },
+   "code": "【阵容码】#赌艾希#MjIwMDY3MzAyODc5ODA4NTYxNzk2OTE3NDk3NTM4",
+   "hexes": [
+    {
+     "name": "便携锻炉",
+     "pick": 2.63
+    },
+    {
+     "name": "承诺之护",
+     "pick": 2.36
+    },
+    {
+     "name": "飞升",
+     "pick": 2.29
+    },
+    {
+     "name": "大百宝袋",
+     "pick": 2.27
+    },
+    {
+     "name": "闪若金鳞",
+     "pick": 2.1
+    },
+    {
+     "name": "光明圣物",
+     "pick": 2.05
+    },
+    {
+     "name": "专属定制",
+     "pick": 1.97
+    },
+    {
+     "name": "男爵幻域",
+     "pick": 1.86
+    },
+    {
+     "name": "英勇福袋++",
+     "pick": 1.71
+    },
+    {
+     "name": "嘀嘀街区",
+     "pick": 1.71
+    }
+   ],
+   "builds": {
+    "4": {
+     "win": 51.53,
+     "avg": null,
+     "top4": null,
+     "sample": 11162,
+     "heroes": [
+      {
+       "name": "塔里克",
+       "star": 2,
+       "pos": "2,1"
+      },
+      {
+       "name": "艾希",
+       "star": 1,
+       "pos": "4,1"
+      },
+      {
+       "name": "雷克顿",
+       "star": 1,
+       "pos": "2,2"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 1,
+       "pos": "4,2"
+      }
+     ]
+    },
+    "5": {
+     "win": 66.54,
+     "avg": null,
+     "top4": null,
+     "sample": 1351,
+     "heroes": [
+      {
+       "name": "塔里克",
+       "star": 2,
+       "pos": "2,2"
+      },
+      {
+       "name": "艾希",
+       "star": 1,
+       "pos": "4,1"
+      },
+      {
+       "name": "雷克顿",
+       "star": 1,
+       "pos": "3,1"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 1,
+       "pos": "4,2"
+      },
+      {
+       "name": "布隆",
+       "star": 1,
+       "pos": "3,3"
+      }
+     ]
+    },
+    "6": {
+     "win": 80.22,
+     "avg": null,
+     "top4": null,
+     "sample": 8054,
+     "heroes": [
+      {
+       "name": "塔里克",
+       "star": 3,
+       "pos": "2,1"
+      },
+      {
+       "name": "艾希",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "俄洛伊",
+       "star": 2,
+       "pos": "2,2"
+      },
+      {
+       "name": "雷克顿",
+       "star": 2,
+       "pos": "3,3"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 2,
+       "pos": "4,2"
+      },
+      {
+       "name": "布隆",
+       "star": 1,
+       "pos": "3,1"
+      }
+     ]
+    },
+    "7": {
+     "win": null,
+     "avg": 6.08,
+     "top4": 13.63,
+     "sample": 1511,
+     "heroes": [
+      {
+       "name": "塔里克",
+       "star": 3,
+       "pos": "2,1"
+      },
+      {
+       "name": "艾希",
+       "star": 3,
+       "pos": "4,1"
+      },
+      {
+       "name": "俄洛伊",
+       "star": 3,
+       "pos": "1,4"
+      },
+      {
+       "name": "雷克顿",
+       "star": 3,
+       "pos": "2,2"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 3,
+       "pos": "4,2"
+      },
+      {
+       "name": "布隆",
+       "star": 2,
+       "pos": "3,3"
+      },
+      {
+       "name": "巴德",
+       "star": 1,
+       "pos": "3,1"
+      }
+     ]
+    },
+    "8": {
+     "win": null,
+     "avg": 4.31,
+     "top4": 57.11,
+     "sample": 464,
+     "heroes": [
+      {
+       "name": "塔里克",
+       "star": 3,
+       "pos": "2,1"
+      },
+      {
+       "name": "艾希",
+       "star": 3,
+       "pos": "4,1"
+      },
+      {
+       "name": "俄洛伊",
+       "star": 3,
+       "pos": "1,4"
+      },
+      {
+       "name": "雷克顿",
+       "star": 3,
+       "pos": "2,2"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 3,
+       "pos": "4,2"
+      },
+      {
+       "name": "布隆",
+       "star": 2,
+       "pos": "3,3"
+      },
+      {
+       "name": "加里奥",
+       "star": 1,
+       "pos": "4,7"
+      },
+      {
+       "name": "努努和威朗普",
+       "star": 1,
+       "pos": "3,1"
+      }
+     ]
+    },
+    "9": {
+     "win": null,
+     "avg": 2.38,
+     "top4": 93.6,
+     "sample": 1983,
+     "heroes": [
+      {
+       "name": "塔里克",
+       "star": 3,
+       "pos": "3,3"
+      },
+      {
+       "name": "艾希",
+       "star": 3,
+       "pos": "4,1"
+      },
+      {
+       "name": "俄洛伊",
+       "star": 3,
+       "pos": "1,4"
+      },
+      {
+       "name": "雷克顿",
+       "star": 3,
+       "pos": "2,2"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 3,
+       "pos": "4,2"
+      },
+      {
+       "name": "布隆",
+       "star": 2,
+       "pos": "2,1"
+      },
+      {
+       "name": "巴德",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "加里奥",
+       "star": 2,
+       "pos": "4,6"
+      },
+      {
+       "name": "努努和威朗普",
+       "star": 1,
+       "pos": "3,1"
+      }
+     ]
+    },
+    "10": {
+     "win": null,
+     "avg": 1.54,
+     "top4": 100,
+     "sample": 126,
+     "heroes": [
+      {
+       "name": "塔里克",
+       "star": 3,
+       "pos": "1,1"
+      },
+      {
+       "name": "艾希",
+       "star": 3,
+       "pos": "4,6"
+      },
+      {
+       "name": "俄洛伊",
+       "star": 3,
+       "pos": "1,4"
+      },
+      {
+       "name": "雷克顿",
+       "star": 3,
+       "pos": "2,2"
+      },
+      {
+       "name": "布隆",
+       "star": 2,
+       "pos": "1,6"
+      },
+      {
+       "name": "巴德",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "加里奥",
+       "star": 2,
+       "pos": "2,7"
+      },
+      {
+       "name": "努努和威朗普",
+       "star": 2,
+       "pos": "4,2"
+      },
+      {
+       "name": "芮尔",
+       "star": 1,
+       "pos": "3,6"
+      },
+      {
+       "name": "泽丽",
+       "star": 2,
+       "pos": "4,7"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "126",
+   "name": "6护卫",
+   "tier": "A",
+   "avg": 4.3,
+   "top4": 54.6,
+   "win": 13.48,
+   "sample": 21428,
+   "traits": [
+    "护卫",
+    "古典乐",
+    "独立音乐人",
+    "心之钢"
+   ],
+   "heroes": [
+    {
+     "name": "烈娜塔戈拉斯克",
+     "price": 2,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": 3,
+     "pos": "4,7"
+    },
+    {
+     "name": "萨勒芬妮",
+     "price": 2,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": 3,
+     "pos": "4,1",
+     "starAvg": {
+      "1": 7.13,
+      "2": 6.97,
+      "3": 7.2
+     }
+    },
+    {
+     "name": "内瑟斯",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": 3,
+     "pos": "1,4",
+     "starAvg": {
+      "1": 6.5,
+      "2": 7.04,
+      "3": 4.09
+     }
+    },
+    {
+     "name": "蕾欧娜",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,2",
+     "starAvg": {
+      "1": 4.68,
+      "2": 2.6,
+      "3": 1
+     }
+    },
+    {
+     "name": "奎桑提",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,3",
+     "starAvg": {
+      "1": 5.6,
+      "2": 3.69,
+      "3": 2.85
+     }
+    },
+    {
+     "name": "贾克斯",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,4",
+     "starAvg": {
+      "1": 4.96,
+      "2": 3.75,
+      "3": 4.24
+     }
+    },
+    {
+     "name": "莉莉娅",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": 3,
+     "pos": "1,6",
+     "starAvg": {
+      "1": 5.57,
+      "2": 5.83,
+      "3": 4.15
+     }
+    },
+    {
+     "name": "凯南",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": 3,
+     "pos": "1,5",
+     "starAvg": {
+      "1": 5.31,
+      "2": 5.56,
+      "3": 4.17
+     }
+    }
+   ],
+   "items": {
+    "烈娜塔戈拉斯克": [
+     "大天使之杖",
+     "海克斯科技枪刃",
+     "大天使之杖"
+    ],
+    "内瑟斯": [
+     "汲取剑",
+     "泰坦的坚决",
+     "大天使之杖"
+    ],
+    "蕾欧娜": [
+     "狂徒铠甲",
+     "振奋盔甲",
+     "冕卫"
+    ],
+    "萨勒芬妮": [
+     "虚空之杖",
+     "莫雷洛秘典",
+     "朔极之矛"
+    ]
+   },
+   "code": "【阵容码】#6护卫#MjIwMDY3MzAyODc5ODA4NTYxNzk2ODk5MTkyMjIw",
+   "hexes": [
+    {
+     "name": "炽天使之拥",
+     "pick": 4.14
+    },
+    {
+     "name": "飞升",
+     "pick": 2.48
+    },
+    {
+     "name": "冲进舞池",
+     "pick": 2.48
+    },
+    {
+     "name": "便携锻炉",
+     "pick": 2.44
+    },
+    {
+     "name": "嘀嘀街区",
+     "pick": 2.13
+    },
+    {
+     "name": "大百宝袋",
+     "pick": 1.87
+    },
+    {
+     "name": "光明圣物",
+     "pick": 1.86
+    },
+    {
+     "name": "英勇福袋++",
+     "pick": 1.85
+    },
+    {
+     "name": "棱彩门票",
+     "pick": 1.78
+    },
+    {
+     "name": "获得28金币",
+     "pick": 1.71
+    }
+   ],
+   "builds": {
+    "4": {
+     "win": 43.54,
+     "avg": null,
+     "top4": null,
+     "sample": 9630,
+     "heroes": [
+      {
+       "name": "凯南",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "内瑟斯",
+       "star": 1,
+       "pos": "1,3"
+      },
+      {
+       "name": "烈娜塔·戈拉斯克",
+       "star": 1,
+       "pos": "4,1"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 1,
+       "pos": "4,2"
+      }
+     ]
+    },
+    "5": {
+     "win": 47.53,
+     "avg": null,
+     "top4": null,
+     "sample": 9269,
+     "heroes": [
+      {
+       "name": "凯南",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "莉莉娅",
+       "star": 2,
+       "pos": "1,6"
+      },
+      {
+       "name": "贾克斯",
+       "star": 1,
+       "pos": "3,7"
+      },
+      {
+       "name": "内瑟斯",
+       "star": 2,
+       "pos": "1,5"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 1,
+       "pos": "4,7"
+      }
+     ]
+    },
+    "6": {
+     "win": 75.83,
+     "avg": null,
+     "top4": null,
+     "sample": 9556,
+     "heroes": [
+      {
+       "name": "凯南",
+       "star": 3,
+       "pos": "1,6"
+      },
+      {
+       "name": "莉莉娅",
+       "star": 3,
+       "pos": "1,4"
+      },
+      {
+       "name": "内瑟斯",
+       "star": 2,
+       "pos": "1,5"
+      },
+      {
+       "name": "烈娜塔·戈拉斯克",
+       "star": 2,
+       "pos": "4,6"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "奎桑提",
+       "star": 1,
+       "pos": "1,3"
+      }
+     ]
+    },
+    "7": {
+     "win": null,
+     "avg": 5.92,
+     "top4": 17.19,
+     "sample": 832,
+     "heroes": [
+      {
+       "name": "凯南",
+       "star": 3,
+       "pos": "1,3"
+      },
+      {
+       "name": "莉莉娅",
+       "star": 3,
+       "pos": "1,5"
+      },
+      {
+       "name": "贾克斯",
+       "star": 2,
+       "pos": "2,4"
+      },
+      {
+       "name": "内瑟斯",
+       "star": 3,
+       "pos": "1,4"
+      },
+      {
+       "name": "烈娜塔·戈拉斯克",
+       "star": 3,
+       "pos": "4,6"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 3,
+       "pos": "4,7"
+      },
+      {
+       "name": "奎桑提",
+       "star": 2,
+       "pos": "2,3"
+      }
+     ]
+    },
+    "8": {
+     "win": null,
+     "avg": 2.78,
+     "top4": 85.97,
+     "sample": 278,
+     "heroes": [
+      {
+       "name": "凯南",
+       "star": 3,
+       "pos": "1,2"
+      },
+      {
+       "name": "莉莉娅",
+       "star": 3,
+       "pos": "1,5"
+      },
+      {
+       "name": "内瑟斯",
+       "star": 3,
+       "pos": "1,4"
+      },
+      {
+       "name": "烈娜塔·戈拉斯克",
+       "star": 3,
+       "pos": "4,1"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 3,
+       "pos": "4,7"
+      },
+      {
+       "name": "奎桑提",
+       "star": 2,
+       "pos": "1,7"
+      },
+      {
+       "name": "盖伦",
+       "star": 1,
+       "pos": "1,3"
+      },
+      {
+       "name": "蕾欧娜",
+       "star": 2,
+       "pos": "1,6"
+      }
+     ]
+    },
+    "9": {
+     "win": null,
+     "avg": 2.02,
+     "top4": 98,
+     "sample": 451,
+     "heroes": [
+      {
+       "name": "凯南",
+       "star": 3,
+       "pos": "1,3"
+      },
+      {
+       "name": "莉莉娅",
+       "star": 3,
+       "pos": "1,5"
+      },
+      {
+       "name": "贾克斯",
+       "star": 2,
+       "pos": "3,1"
+      },
+      {
+       "name": "内瑟斯",
+       "star": 3,
+       "pos": "1,4"
+      },
+      {
+       "name": "烈娜塔·戈拉斯克",
+       "star": 3,
+       "pos": "4,2"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 3,
+       "pos": "4,1"
+      },
+      {
+       "name": "奎桑提",
+       "star": 2,
+       "pos": "2,3"
+      },
+      {
+       "name": "蕾欧娜",
+       "star": 2,
+       "pos": "2,4"
+      },
+      {
+       "name": "奈德丽",
+       "star": 1,
+       "pos": "4,7"
+      }
+     ]
+    },
+    "10": {
+     "win": null,
+     "avg": 1.37,
+     "top4": 100,
+     "sample": 60,
+     "heroes": [
+      {
+       "name": "凯南",
+       "star": 3,
+       "pos": "1,1"
+      },
+      {
+       "name": "莉莉娅",
+       "star": 3,
+       "pos": "1,3"
+      },
+      {
+       "name": "贾克斯",
+       "star": 2,
+       "pos": "1,2"
+      },
+      {
+       "name": "内瑟斯",
+       "star": 3,
+       "pos": "1,4"
+      },
+      {
+       "name": "烈娜塔·戈拉斯克",
+       "star": 3,
+       "pos": "4,6"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 3,
+       "pos": "4,7"
+      },
+      {
+       "name": "奎桑提",
+       "star": 2,
+       "pos": "1,7"
+      },
+      {
+       "name": "盖伦",
+       "star": 2,
+       "pos": "2,4"
+      },
+      {
+       "name": "蕾欧娜",
+       "star": 2,
+       "pos": "1,6"
+      },
+      {
+       "name": "奈德丽",
+       "star": 1,
+       "pos": "4,1"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "138",
+   "name": "五杀摇滚",
+   "tier": "A",
+   "avg": 4.31,
+   "top4": 53.03,
+   "win": 16.35,
+   "sample": 14040,
+   "traits": [
+    "五杀乐队",
+    "摇滚恶魔",
+    "法师",
+    "迅击鼓手",
+    "主宰"
+   ],
+   "heroes": [
+    {
+     "name": "凯尔",
+     "price": 4,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": null,
+     "pos": "4,7",
+     "starAvg": {
+      "1": 5.78,
+      "2": 4,
+      "3": 1.18
+     }
+    },
+    {
+     "name": "莫德凯撒",
+     "price": 5,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": null,
+     "pos": "3,5",
+     "starAvg": {
+      "1": 5.87,
+      "2": 2.91,
+      "3": 1
+     }
+    },
+    {
+     "name": "约里克",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": null,
+     "pos": "1,4",
+     "starAvg": {
+      "1": 5.93,
+      "2": 3.76,
+      "3": 1.08
+     }
+    },
+    {
+     "name": "洛克",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,4",
+     "starAvg": {
+      "1": 4.97,
+      "2": 3.51,
+      "3": 1.67
+     }
+    },
+    {
+     "name": "佛耶戈",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,3",
+     "starAvg": {
+      "1": 4.95,
+      "2": 4.16,
+      "3": 3
+     }
+    },
+    {
+     "name": "斯维因",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,6",
+     "starAvg": {
+      "1": 4.72,
+      "2": 3.54,
+      "3": 6.5
+     }
+    },
+    {
+     "name": "卡尔萨斯",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,4",
+     "starAvg": {
+      "1": 5.02,
+      "2": 4.34,
+      "3": 3.94
+     }
+    },
+    {
+     "name": "纳尔",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,1",
+     "starAvg": {
+      "1": 4.58,
+      "2": 4.3,
+      "3": 4.65
+     }
+    },
+    {
+     "name": "奥拉夫",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,1",
+     "starAvg": {
+      "1": 5.04,
+      "2": 4.23,
+      "3": 4.33
+     }
+    },
+    {
+     "name": "炼狱偶像",
+     "price": 0,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,2"
+    }
+   ],
+   "items": {
+    "约里克": [
+     "石像鬼石板甲",
+     "振奋盔甲",
+     "狂徒铠甲"
+    ],
+    "莫德凯撒": [
+     "鬼索的狂暴之刃",
+     "汲取剑",
+     "泰坦的坚决"
+    ],
+    "凯尔": [
+     "鬼索的狂暴之刃",
+     "珠光护手",
+     "强袭者的链枷"
+    ]
+   },
+   "code": "【阵容码】#五杀摇滚#MjIwMDY3MzAyODc5ODA4NTYxNzk2ODk5Njk3NTIz",
+   "hexes": [
+    {
+     "name": "厨神阿福",
+     "pick": 4.72
+    },
+    {
+     "name": "便携锻炉",
+     "pick": 3.37
+    },
+    {
+     "name": "四喜临门",
+     "pick": 2.66
+    },
+    {
+     "name": "扩展包++",
+     "pick": 2.21
+    },
+    {
+     "name": "盗宗逆徒",
+     "pick": 1.73
+    },
+    {
+     "name": "获得28金币",
+     "pick": 1.63
+    },
+    {
+     "name": "大百宝袋",
+     "pick": 1.57
+    },
+    {
+     "name": "闪若金鳞",
+     "pick": 1.53
+    },
+    {
+     "name": "阿福的百宝袋",
+     "pick": 1.47
+    },
+    {
+     "name": "顶尖构筑",
+     "pick": 1.35
+    }
+   ],
+   "builds": {
+    "4": {
+     "win": 68.1,
+     "avg": null,
+     "top4": null,
+     "sample": 2752,
+     "heroes": [
+      {
+       "name": "纳尔",
+       "star": 1,
+       "pos": "4,1"
+      },
+      {
+       "name": "奥拉夫",
+       "star": 1,
+       "pos": "1,3"
+      },
+      {
+       "name": "安妮",
+       "star": 1,
+       "pos": "1,4"
+      },
+      {
+       "name": "卡尔萨斯",
+       "star": 1,
+       "pos": "4,2"
+      }
+     ]
+    },
+    "5": {
+     "win": 73.14,
+     "avg": null,
+     "top4": null,
+     "sample": 1374,
+     "heroes": [
+      {
+       "name": "纳尔",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "奥拉夫",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "安妮",
+       "star": 1,
+       "pos": "2,3"
+      },
+      {
+       "name": "卡尔萨斯",
+       "star": 1,
+       "pos": "4,2"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 1,
+       "pos": "4,3"
+      }
+     ]
+    },
+    "6": {
+     "win": 50.47,
+     "avg": null,
+     "top4": null,
+     "sample": 107,
+     "heroes": [
+      {
+       "name": "纳尔",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "奥拉夫",
+       "star": 2,
+       "pos": "1,5"
+      },
+      {
+       "name": "安妮",
+       "star": 1,
+       "pos": "1,4"
+      },
+      {
+       "name": "卡尔萨斯",
+       "star": 1,
+       "pos": "4,6"
+      },
+      {
+       "name": "莎弥拉",
+       "star": 1,
+       "pos": "4,5"
+      },
+      {
+       "name": "佛耶戈",
+       "star": 1,
+       "pos": "4,4"
+      }
+     ]
+    },
+    "8": {
+     "win": null,
+     "avg": 6.14,
+     "top4": 16.87,
+     "sample": 753,
+     "heroes": [
+      {
+       "name": "奥拉夫",
+       "star": 2,
+       "pos": "1,1"
+      },
+      {
+       "name": "卡尔萨斯",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "佛耶戈",
+       "star": 2,
+       "pos": "2,3"
+      },
+      {
+       "name": "盖伦",
+       "star": 2,
+       "pos": "1,5"
+      },
+      {
+       "name": "凯尔",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "梅尔",
+       "star": 2,
+       "pos": "4,5"
+      },
+      {
+       "name": "约里克",
+       "star": 2,
+       "pos": "2,7"
+      },
+      {
+       "name": "莫德凯撒",
+       "star": 1,
+       "pos": "4,6"
+      }
+     ]
+    },
+    "9": {
+     "win": null,
+     "avg": 3.53,
+     "top4": 71.86,
+     "sample": 462,
+     "heroes": [
+      {
+       "name": "奥拉夫",
+       "star": 2,
+       "pos": "1,1"
+      },
+      {
+       "name": "卡尔萨斯",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "佛耶戈",
+       "star": 2,
+       "pos": "1,3"
+      },
+      {
+       "name": "盖伦",
+       "star": 2,
+       "pos": "1,5"
+      },
+      {
+       "name": "凯尔",
+       "star": 2,
+       "pos": "4,2"
+      },
+      {
+       "name": "梅尔",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "约里克",
+       "star": 2,
+       "pos": "2,7"
+      },
+      {
+       "name": "莫德凯撒",
+       "star": 2,
+       "pos": "4,6"
+      },
+      {
+       "name": "奈德丽",
+       "star": 1,
+       "pos": "4,5"
+      }
+     ]
+    },
+    "10": {
+     "win": null,
+     "avg": 1.84,
+     "top4": 96.84,
+     "sample": 95,
+     "heroes": [
+      {
+       "name": "奥拉夫",
+       "star": 2,
+       "pos": "1,1"
+      },
+      {
+       "name": "卡尔萨斯",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "佛耶戈",
+       "star": 2,
+       "pos": "2,1"
+      },
+      {
+       "name": "盖伦",
+       "star": 2,
+       "pos": "1,5"
+      },
+      {
+       "name": "梅尔",
+       "star": 2,
+       "pos": "4,5"
+      },
+      {
+       "name": "约里克",
+       "star": 2,
+       "pos": "2,7"
+      },
+      {
+       "name": "莫德凯撒",
+       "star": 2,
+       "pos": "4,6"
+      },
+      {
+       "name": "奈德丽",
+       "star": 2,
+       "pos": "4,2"
+      },
+      {
+       "name": "芮尔",
+       "star": 2,
+       "pos": "1,2"
+      },
+      {
+       "name": "崔斯特",
+       "star": 2,
+       "pos": "4,7"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "139",
+   "name": "离子火花",
+   "tier": "B",
+   "avg": 4.4,
+   "top4": 51.58,
+   "win": 10.77,
+   "sample": 9774,
+   "traits": [
+    "离子火花",
+    "制作人",
+    "主唱",
+    "8比特",
+    "灵罗吉他"
+   ],
+   "heroes": [
+    {
+     "name": "金克丝",
+     "price": 4,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": null,
+     "pos": "4,1",
+     "starAvg": {
+      "1": 6.13,
+      "2": 4.34,
+      "3": 1.69
+     }
+    },
+    {
+     "name": "阿萝拉",
+     "price": 4,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": null,
+     "pos": "3,1",
+     "starAvg": {
+      "1": 5.48,
+      "2": 4.5,
+      "3": 1.32
+     }
+    },
+    {
+     "name": "格温",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": null,
+     "pos": "3,2",
+     "starAvg": {
+      "1": 5.15,
+      "2": 3.29,
+      "3": 1
+     }
+    },
+    {
+     "name": "希瓦娜",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": null,
+     "pos": "1,4",
+     "starAvg": {
+      "1": 6.17,
+      "2": 4.27,
+      "3": 1.13
+     }
+    },
+    {
+     "name": "厄运小姐",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,2",
+     "starAvg": {
+      "1": 5.05,
+      "2": 3.28,
+      "3": 1
+     }
+    },
+    {
+     "name": "提伯斯",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "2,1",
+     "starAvg": {
+      "1": 5.34,
+      "2": 4.24,
+      "3": 3.46
+     }
+    },
+    {
+     "name": "安妮",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "2,2",
+     "starAvg": {
+      "1": 5.32,
+      "2": 4.5,
+      "3": 4.38
+     }
+    },
+    {
+     "name": "伊莉丝",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,3",
+     "starAvg": {
+      "1": 5.1,
+      "2": 4.5,
+      "3": 4.45
+     }
+    }
+   ],
+   "items": {
+    "希瓦娜": [
+     "振奋盔甲",
+     "石像鬼石板甲",
+     "狂徒铠甲"
+    ],
+    "格温": [
+     "正义之手",
+     "珠光护手",
+     "班克斯的魔法帽"
+    ],
+    "金克丝": [
+     "最后的轻语",
+     "无尽之刃",
+     "鬼索的狂暴之刃"
+    ],
+    "阿萝拉": [
+     "虚空之杖",
+     "朔极之矛",
+     "莫雷洛秘典"
+    ]
+   },
+   "code": "【阵容码】#离子火花#MjIwMDY3MzAyODc5ODA4NTYxNzk2ODk5NTYyNzk4",
+   "hexes": [
+    {
+     "name": "夜空正被点亮",
+     "pick": 4.3
+    },
+    {
+     "name": "声浪高涨，心跳合拍！",
+     "pick": 3.85
+    },
+    {
+     "name": "各绽异彩，光芒万丈",
+     "pick": 2.61
+    },
+    {
+     "name": "四喜临门",
+     "pick": 2.19
+    },
+    {
+     "name": "纵深 II",
+     "pick": 1.98
+    },
+    {
+     "name": "厨神阿福",
+     "pick": 1.67
+    },
+    {
+     "name": "飞升",
+     "pick": 1.63
+    },
+    {
+     "name": "大百宝袋",
+     "pick": 1.61
+    },
+    {
+     "name": "兰顿之兆",
+     "pick": 1.54
+    },
+    {
+     "name": "专属定制",
+     "pick": 1.49
+    }
+   ],
+   "builds": {
+    "4": {
+     "win": 73.54,
+     "avg": null,
+     "top4": null,
+     "sample": 2271,
+     "heroes": [
+      {
+       "name": "伊莉丝",
+       "star": 1,
+       "pos": "1,4"
+      },
+      {
+       "name": "瑟提",
+       "star": 1,
+       "pos": "2,4"
+      },
+      {
+       "name": "芸阿娜",
+       "star": 1,
+       "pos": "4,1"
+      },
+      {
+       "name": "安妮",
+       "star": 1,
+       "pos": "2,3"
+      }
+     ]
+    },
+    "5": {
+     "win": 87.11,
+     "avg": null,
+     "top4": null,
+     "sample": 892,
+     "heroes": [
+      {
+       "name": "伊莉丝",
+       "star": 1,
+       "pos": "2,3"
+      },
+      {
+       "name": "芸阿娜",
+       "star": 1,
+       "pos": "4,1"
+      },
+      {
+       "name": "安妮",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "拉克丝",
+       "star": 1,
+       "pos": "4,2"
+      },
+      {
+       "name": "提伯斯",
+       "star": 1,
+       "pos": "2,4"
+      }
+     ]
+    },
+    "6": {
+     "win": 77.08,
+     "avg": null,
+     "top4": null,
+     "sample": 253,
+     "heroes": [
+      {
+       "name": "伊莉丝",
+       "star": 2,
+       "pos": "2,3"
+      },
+      {
+       "name": "芸阿娜",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "吉格斯",
+       "star": 1,
+       "pos": "4,2"
+      },
+      {
+       "name": "安妮",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "拉克丝",
+       "star": 1,
+       "pos": "4,3"
+      },
+      {
+       "name": "提伯斯",
+       "star": 1,
+       "pos": "2,4"
+      }
+     ]
+    },
+    "8": {
+     "win": null,
+     "avg": 5.52,
+     "top4": 23.96,
+     "sample": 576,
+     "heroes": [
+      {
+       "name": "伊莉丝",
+       "star": 2,
+       "pos": "2,3"
+      },
+      {
+       "name": "安妮",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "提伯斯",
+       "star": 2,
+       "pos": "2,5"
+      },
+      {
+       "name": "阿萝拉",
+       "star": 2,
+       "pos": "3,4"
+      },
+      {
+       "name": "金克丝",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "希瓦娜",
+       "star": 2,
+       "pos": "1,5"
+      },
+      {
+       "name": "霞",
+       "star": 2,
+       "pos": "4,6"
+      },
+      {
+       "name": "格温",
+       "star": 1,
+       "pos": "2,4"
+      }
+     ]
+    },
+    "9": {
+     "win": null,
+     "avg": 4.15,
+     "top4": 57.14,
+     "sample": 98,
+     "heroes": [
+      {
+       "name": "伊莉丝",
+       "star": 2,
+       "pos": "2,5"
+      },
+      {
+       "name": "安妮",
+       "star": 2,
+       "pos": "2,3"
+      },
+      {
+       "name": "提伯斯",
+       "star": 2,
+       "pos": "1,5"
+      },
+      {
+       "name": "阿萝拉",
+       "star": 2,
+       "pos": "3,4"
+      },
+      {
+       "name": "金克丝",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "希瓦娜",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "格温",
+       "star": 2,
+       "pos": "2,4"
+      },
+      {
+       "name": "厄运小姐",
+       "star": 1,
+       "pos": "4,1"
+      },
+      {
+       "name": "崔斯特",
+       "star": 1,
+       "pos": "4,6"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "159",
+   "name": "永恩亚索",
+   "tier": "B",
+   "avg": 4.55,
+   "top4": 50.42,
+   "win": 8.52,
+   "sample": 17967,
+   "traits": [
+    "舞者",
+    "编舞师",
+    "心之钢",
+    "护卫",
+    "合成器浪潮"
+   ],
+   "heroes": [
+    {
+     "name": "亚索",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,2",
+     "starAvg": {
+      "1": 6.79,
+      "2": 4.42,
+      "3": 1.28
+     }
+    },
+    {
+     "name": "永恩",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,1",
+     "starAvg": {
+      "1": 6.91,
+      "2": 4.64,
+      "3": 1
+     }
+    },
+    {
+     "name": "盖伦",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,4",
+     "starAvg": {
+      "1": 6.24,
+      "2": 4.11,
+      "3": 1.18
+     }
+    },
+    {
+     "name": "阿狸",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,7",
+     "starAvg": {
+      "1": 5.1,
+      "2": 4.28,
+      "3": 1.18
+     }
+    },
+    {
+     "name": "蕾欧娜",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,3",
+     "starAvg": {
+      "1": 5.64,
+      "2": 4.25,
+      "3": 1.05
+     }
+    },
+    {
+     "name": "奎桑提",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,5",
+     "starAvg": {
+      "1": 5.55,
+      "2": 4.33,
+      "3": 4.43
+     }
+    },
+    {
+     "name": "佛耶戈",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,6",
+     "starAvg": {
+      "1": 5.48,
+      "2": 4.29,
+      "3": 6.33
+     }
+    },
+    {
+     "name": "凯隐",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,5",
+     "starAvg": {
+      "1": 5.15,
+      "2": 4.4,
+      "3": 4.25
+     }
+    }
+   ],
+   "items": {
+    "永恩": [
+     "无尽之刃",
+     "夜之锋刃",
+     "正义之手"
+    ],
+    "亚索": [
+     "无尽之刃",
+     "夜之锋刃",
+     "正义之手"
+    ],
+    "盖伦": [
+     "石像鬼石板甲",
+     "斯特拉克的挑战护手",
+     "冕卫"
+    ],
+    "蕾欧娜": [
+     "日炎斗篷",
+     "薄暮法袍"
+    ]
+   },
+   "code": "",
+   "hexes": [
+    {
+     "name": "便携锻炉",
+     "pick": 2.87
+    },
+    {
+     "name": "四喜临门",
+     "pick": 2.85
+    },
+    {
+     "name": "光明圣物",
+     "pick": 2.17
+    },
+    {
+     "name": "三相庇护",
+     "pick": 2.03
+    },
+    {
+     "name": "大百宝袋",
+     "pick": 1.9
+    },
+    {
+     "name": "战斗机编队 II",
+     "pick": 1.79
+    },
+    {
+     "name": "扩展包++",
+     "pick": 1.76
+    },
+    {
+     "name": "大剑溢流",
+     "pick": 1.75
+    },
+    {
+     "name": "专属定制",
+     "pick": 1.69
+    },
+    {
+     "name": "存心失利",
+     "pick": 1.58
+    }
+   ],
+   "builds": {
+    "4": {
+     "win": 58.6,
+     "avg": null,
+     "top4": null,
+     "sample": 616,
+     "heroes": [
+      {
+       "name": "伊莉丝",
+       "star": 1,
+       "pos": "2,3"
+      },
+      {
+       "name": "卡特琳娜",
+       "star": 1,
+       "pos": "4,2"
+      },
+      {
+       "name": "凯隐",
+       "star": 1,
+       "pos": "4,1"
+      },
+      {
+       "name": "瑟提",
+       "star": 1,
+       "pos": "1,4"
+      }
+     ]
+    },
+    "5": {
+     "win": 74.63,
+     "avg": null,
+     "top4": null,
+     "sample": 201,
+     "heroes": [
+      {
+       "name": "伊莉丝",
+       "star": 2,
+       "pos": "1,3"
+      },
+      {
+       "name": "凯隐",
+       "star": 1,
+       "pos": "4,2"
+      },
+      {
+       "name": "瑟提",
+       "star": 1,
+       "pos": "1,4"
+      },
+      {
+       "name": "芸阿娜",
+       "star": 1,
+       "pos": "4,1"
+      },
+      {
+       "name": "贝蕾亚",
+       "star": 1,
+       "pos": "3,2"
+      }
+     ]
+    },
+    "6": {
+     "win": 46.94,
+     "avg": null,
+     "top4": null,
+     "sample": 98,
+     "heroes": [
+      {
+       "name": "卡特琳娜",
+       "star": 1,
+       "pos": "4,3"
+      },
+      {
+       "name": "凯隐",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "凯南",
+       "star": 1,
+       "pos": "1,5"
+      },
+      {
+       "name": "贝蕾亚",
+       "star": 1,
+       "pos": "2,7"
+      },
+      {
+       "name": "奎桑提",
+       "star": 1,
+       "pos": "4,4"
+      },
+      {
+       "name": "佛耶戈",
+       "star": 1,
+       "pos": "4,5"
+      }
+     ]
+    },
+    "8": {
+     "win": null,
+     "avg": 5.88,
+     "top4": 21.95,
+     "sample": 1212,
+     "heroes": [
+      {
+       "name": "凯隐",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "奎桑提",
+       "star": 2,
+       "pos": "4,5"
+      },
+      {
+       "name": "佛耶戈",
+       "star": 2,
+       "pos": "4,6"
+      },
+      {
+       "name": "盖伦",
+       "star": 2,
+       "pos": "1,5"
+      },
+      {
+       "name": "蕾欧娜",
+       "star": 2,
+       "pos": "4,4"
+      },
+      {
+       "name": "亚索",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "永恩",
+       "star": 2,
+       "pos": "4,2"
+      },
+      {
+       "name": "崔斯特",
+       "star": 1,
+       "pos": "4,3"
+      }
+     ]
+    },
+    "9": {
+     "win": null,
+     "avg": 3.43,
+     "top4": 76.29,
+     "sample": 797,
+     "heroes": [
+      {
+       "name": "凯隐",
+       "star": 2,
+       "pos": "4,3"
+      },
+      {
+       "name": "奎桑提",
+       "star": 2,
+       "pos": "2,2"
+      },
+      {
+       "name": "佛耶戈",
+       "star": 2,
+       "pos": "4,2"
+      },
+      {
+       "name": "盖伦",
+       "star": 2,
+       "pos": "1,3"
+      },
+      {
+       "name": "蕾欧娜",
+       "star": 2,
+       "pos": "4,4"
+      },
+      {
+       "name": "亚索",
+       "star": 2,
+       "pos": "4,5"
+      },
+      {
+       "name": "永恩",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "奈德丽",
+       "star": 1,
+       "pos": "4,1"
+      },
+      {
+       "name": "崔斯特",
+       "star": 2,
+       "pos": "4,6"
+      }
+     ]
+    },
+    "10": {
+     "win": null,
+     "avg": 1.68,
+     "top4": 100,
+     "sample": 63,
+     "heroes": [
+      {
+       "name": "凯隐",
+       "star": 2,
+       "pos": "1,1"
+      },
+      {
+       "name": "奎桑提",
+       "star": 2,
+       "pos": "2,1"
+      },
+      {
+       "name": "佛耶戈",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "盖伦",
+       "star": 2,
+       "pos": "1,6"
+      },
+      {
+       "name": "蕾欧娜",
+       "star": 2,
+       "pos": "3,1"
+      },
+      {
+       "name": "亚索",
+       "star": 2,
+       "pos": "2,6"
+      },
+      {
+       "name": "永恩",
+       "star": 2,
+       "pos": "1,7"
+      },
+      {
+       "name": "奈德丽",
+       "star": 2,
+       "pos": "4,6"
+      },
+      {
+       "name": "芮尔",
+       "star": 2,
+       "pos": "1,2"
+      },
+      {
+       "name": "崔斯特",
+       "star": 2,
+       "pos": "4,7"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "149",
+   "name": "国风95",
+   "tier": "B",
+   "avg": 4.39,
+   "top4": 50.22,
+   "win": 12.58,
+   "sample": 1121,
+   "traits": [
+    "国风",
+    "经纪人",
+    "护卫",
+    "天才",
+    "音乐制作人",
+    "8比特",
+    "唱片大亨",
+    "节奏大师",
+    "乐风仙子",
+    "心之钢",
+    "R&B"
+   ],
+   "heroes": [
+    {
+     "name": "霞",
+     "price": 4,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": null,
+     "pos": "4,7",
+     "starAvg": {
+      "1": 5.32,
+      "2": 4.45,
+      "3": 1.12
+     }
+    },
+    {
+     "name": "李青",
+     "price": 5,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": null,
+     "pos": "3,5",
+     "starAvg": {
+      "1": 4.52,
+      "2": 2.94,
+      "3": null
+     }
+    },
+    {
+     "name": "孙悟空",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": null,
+     "pos": "1,4",
+     "starAvg": {
+      "1": 5.81,
+      "2": 4.37,
+      "3": 1.25
+     }
+    },
+    {
+     "name": "迦娜",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,1",
+     "starAvg": {
+      "1": 5.24,
+      "2": 3.31,
+      "3": 1
+     }
+    },
+    {
+     "name": "芮尔",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,6",
+     "starAvg": {
+      "1": 4.27,
+      "2": 3.42,
+      "3": null
+     }
+    },
+    {
+     "name": "蒙多医生",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,1",
+     "starAvg": {
+      "1": 4,
+      "2": 2.74,
+      "3": null
+     }
+    },
+    {
+     "name": "厄运小姐",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,5",
+     "starAvg": {
+      "1": 4.93,
+      "2": 3.46,
+      "3": null
+     }
+    },
+    {
+     "name": "蕾欧娜",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,3",
+     "starAvg": {
+      "1": 5.28,
+      "2": 4.28,
+      "3": null
+     }
+    },
+    {
+     "name": "拉露恩",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,3",
+     "starAvg": {
+      "1": 4.81,
+      "2": 4.36,
+      "3": 8
+     }
+    },
+    {
+     "name": "奎桑提",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,2",
+     "starAvg": {
+      "1": 5.59,
+      "2": 4.36,
+      "3": null
+     }
+    }
+   ],
+   "items": {
+    "霞": [
+     "朔极之矛",
+     "无尽之刃",
+     "最后的轻语"
+    ],
+    "孙悟空": [
+     "石像鬼石板甲",
+     "振奋盔甲",
+     "狂徒铠甲"
+    ],
+    "李青": [
+     "斯特拉克的挑战护手",
+     "夜之锋刃",
+     "异兽绘卷"
+    ],
+    "迦娜": [
+     "朔极之矛",
+     "莫雷洛秘典",
+     "虚空之杖"
+    ]
+   },
+   "code": "【阵容码】#国风95#MjIwMDY3MzAyODc5ODA4NTYxNzk2Mjk4NDY0NTIw",
+   "hexes": [
+    {
+     "name": "我欲成仙",
+     "pick": 3.59
+    },
+    {
+     "name": "四喜临门",
+     "pick": 2.43
+    },
+    {
+     "name": "便携锻炉",
+     "pick": 1.73
+    },
+    {
+     "name": "光明圣物",
+     "pick": 1.67
+    },
+    {
+     "name": "盲盒 II",
+     "pick": 1.56
+    },
+    {
+     "name": "大百宝袋",
+     "pick": 1.53
+    },
+    {
+     "name": "专属定制",
+     "pick": 1.5
+    },
+    {
+     "name": "意料之中的意外",
+     "pick": 1.5
+    },
+    {
+     "name": "扩展包++",
+     "pick": 1.5
+    },
+    {
+     "name": "时间跳跃",
+     "pick": 1.41
+    }
+   ],
+   "builds": {
+    "4": {
+     "win": 77.97,
+     "avg": null,
+     "top4": null,
+     "sample": 59,
+     "heroes": [
+      {
+       "name": "伊莉丝",
+       "star": 1,
+       "pos": "1,4"
+      },
+      {
+       "name": "瑟提",
+       "star": 1,
+       "pos": "2,3"
+      },
+      {
+       "name": "芸阿娜",
+       "star": 1,
+       "pos": "4,1"
+      },
+      {
+       "name": "安妮",
+       "star": 1,
+       "pos": "2,4"
+      }
+     ]
+    },
+    "5": {
+     "win": 84.06,
+     "avg": null,
+     "top4": null,
+     "sample": 69,
+     "heroes": [
+      {
+       "name": "伊莉丝",
+       "star": 1,
+       "pos": "1,5"
+      },
+      {
+       "name": "瑟提",
+       "star": 2,
+       "pos": "2,4"
+      },
+      {
+       "name": "芸阿娜",
+       "star": 1,
+       "pos": "4,7"
+      },
+      {
+       "name": "吉格斯",
+       "star": 1,
+       "pos": "4,6"
+      },
+      {
+       "name": "安妮",
+       "star": 1,
+       "pos": "2,5"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "153",
+   "name": "爵士天使",
+   "tier": "B",
+   "avg": 4.48,
+   "top4": 50.15,
+   "win": 11.7,
+   "sample": 25121,
+   "traits": [
+    "五杀乐队",
+    "迅击鼓手",
+    "摇滚恶魔",
+    "法师",
+    "爵士乐",
+    "主唱",
+    "主宰",
+    "R&B"
+   ],
+   "heroes": [
+    {
+     "name": "凯尔",
+     "price": 4,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": null,
+     "pos": "4,1",
+     "starAvg": {
+      "1": 6.51,
+      "2": 4.2,
+      "3": 1.18
+     }
+    },
+    {
+     "name": "梅尔",
+     "price": 4,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": null,
+     "pos": "4,3",
+     "starAvg": {
+      "1": 5.87,
+      "2": 4.06,
+      "3": 1
+     }
+    },
+    {
+     "name": "约里克",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": null,
+     "pos": "1,2",
+     "starAvg": {
+      "1": 6.04,
+      "2": 4.06,
+      "3": 1.18
+     }
+    },
+    {
+     "name": "洛克",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,3",
+     "starAvg": {
+      "1": 5.62,
+      "2": 4.17,
+      "3": 1.28
+     }
+    },
+    {
+     "name": "巴德",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,7",
+     "starAvg": {
+      "1": 5.14,
+      "2": 4.32,
+      "3": 3.8
+     }
+    },
+    {
+     "name": "斯维因",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,5",
+     "starAvg": {
+      "1": 5.4,
+      "2": 4.32,
+      "3": 3.83
+     }
+    },
+    {
+     "name": "加里奥",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,6",
+     "starAvg": {
+      "1": 5.4,
+      "2": 4.33,
+      "3": 3.75
+     }
+    },
+    {
+     "name": "奥拉夫",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,7",
+     "starAvg": {
+      "1": 4.95,
+      "2": 4.33,
+      "3": 4.24
+     }
+    },
+    {
+     "name": "地狱偶像",
+     "price": 0,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,4"
+    }
+   ],
+   "items": {
+    "约里克": [
+     "狂徒铠甲",
+     "振奋盔甲",
+     "石像鬼石板甲"
+    ],
+    "凯尔": [
+     "班克斯的魔法帽",
+     "珠光护手",
+     "鬼索的狂暴之刃"
+    ],
+    "梅尔": [
+     "莫雷洛秘典",
+     "虚空之杖",
+     "朔极之矛"
+    ]
+   },
+   "code": "【阵容码】#爵士天使#MjIwMDY3MzAyODc5ODA4NTYxNzk2ODk3ODk2MDEz",
+   "hexes": [
+    {
+     "name": "闪若金鳞",
+     "pick": 3.05
+    },
+    {
+     "name": "四喜临门",
+     "pick": 2.67
+    },
+    {
+     "name": "千刀万剐",
+     "pick": 2.48
+    },
+    {
+     "name": "便携锻炉",
+     "pick": 2.3
+    },
+    {
+     "name": "大百宝袋",
+     "pick": 2
+    },
+    {
+     "name": "扩展包++",
+     "pick": 1.96
+    },
+    {
+     "name": "飞升",
+     "pick": 1.91
+    },
+    {
+     "name": "专属定制",
+     "pick": 1.78
+    },
+    {
+     "name": "获得28金币",
+     "pick": 1.66
+    },
+    {
+     "name": "光明圣物",
+     "pick": 1.61
+    }
+   ],
+   "builds": {
+    "4": {
+     "win": 65.9,
+     "avg": null,
+     "top4": null,
+     "sample": 2566,
+     "heroes": [
+      {
+       "name": "纳尔",
+       "star": 1,
+       "pos": "4,1"
+      },
+      {
+       "name": "奥拉夫",
+       "star": 1,
+       "pos": "2,3"
+      },
+      {
+       "name": "安妮",
+       "star": 1,
+       "pos": "1,4"
+      },
+      {
+       "name": "卡尔萨斯",
+       "star": 1,
+       "pos": "4,2"
+      }
+     ]
+    },
+    "5": {
+     "win": 79.23,
+     "avg": null,
+     "top4": null,
+     "sample": 443,
+     "heroes": [
+      {
+       "name": "伊莉丝",
+       "star": 1,
+       "pos": "1,4"
+      },
+      {
+       "name": "可酷伯",
+       "star": 1,
+       "pos": "2,4"
+      },
+      {
+       "name": "芸阿娜",
+       "star": 1,
+       "pos": "4,2"
+      },
+      {
+       "name": "吉格斯",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "安妮",
+       "star": 1,
+       "pos": "2,3"
+      }
+     ]
+    },
+    "6": {
+     "win": 65.02,
+     "avg": null,
+     "top4": null,
+     "sample": 203,
+     "heroes": [
+      {
+       "name": "伊莉丝",
+       "star": 1,
+       "pos": "1,3"
+      },
+      {
+       "name": "可酷伯",
+       "star": 1,
+       "pos": "1,4"
+      },
+      {
+       "name": "奥拉夫",
+       "star": 1,
+       "pos": "1,6"
+      },
+      {
+       "name": "芸阿娜",
+       "star": 2,
+       "pos": "4,2"
+      },
+      {
+       "name": "吉格斯",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "安妮",
+       "star": 1,
+       "pos": "1,5"
+      }
+     ]
+    },
+    "8": {
+     "win": null,
+     "avg": 6.09,
+     "top4": 16.2,
+     "sample": 5795,
+     "heroes": [
+      {
+       "name": "奥拉夫",
+       "star": 2,
+       "pos": "1,1"
+      },
+      {
+       "name": "巴德",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "加里奥",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "斯维因",
+       "star": 2,
+       "pos": "1,3"
+      },
+      {
+       "name": "凯尔",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "洛克",
+       "star": 2,
+       "pos": "1,5"
+      },
+      {
+       "name": "梅尔",
+       "star": 2,
+       "pos": "4,6"
+      },
+      {
+       "name": "约里克",
+       "star": 2,
+       "pos": "1,6"
+      }
+     ]
+    },
+    "9": {
+     "win": null,
+     "avg": 3.35,
+     "top4": 75.86,
+     "sample": 406,
+     "heroes": [
+      {
+       "name": "奥拉夫",
+       "star": 2,
+       "pos": "1,6"
+      },
+      {
+       "name": "加里奥",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "斯维因",
+       "star": 2,
+       "pos": "1,5"
+      },
+      {
+       "name": "凯尔",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "洛克",
+       "star": 2,
+       "pos": "1,3"
+      },
+      {
+       "name": "梅尔",
+       "star": 2,
+       "pos": "4,2"
+      },
+      {
+       "name": "约里克",
+       "star": 2,
+       "pos": "1,2"
+      },
+      {
+       "name": "永恩",
+       "star": 1,
+       "pos": "4,7"
+      },
+      {
+       "name": "史密奇",
+       "star": 1,
+       "pos": "3,1"
+      }
+     ]
+    },
+    "10": {
+     "win": null,
+     "avg": 1.79,
+     "top4": 97.16,
+     "sample": 211,
+     "heroes": [
+      {
+       "name": "奥拉夫",
+       "star": 2,
+       "pos": "1,1"
+      },
+      {
+       "name": "巴德",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "加里奥",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "斯维因",
+       "star": 2,
+       "pos": "1,2"
+      },
+      {
+       "name": "凯尔",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "洛克",
+       "star": 2,
+       "pos": "1,5"
+      },
+      {
+       "name": "梅尔",
+       "star": 2,
+       "pos": "4,5"
+      },
+      {
+       "name": "约里克",
+       "star": 2,
+       "pos": "1,6"
+      },
+      {
+       "name": "史密奇",
+       "star": 2,
+       "pos": "4,6"
+      },
+      {
+       "name": "洛",
+       "star": 1,
+       "pos": "2,5"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "154",
+   "name": "月男璐璐",
+   "tier": "C",
+   "avg": 4.71,
+   "top4": 45.83,
+   "win": 20.83,
+   "sample": 24,
+   "traits": [
+    "经纪人",
+    "心之钢",
+    "编舞师",
+    "护卫",
+    "唱片大亨",
+    "合成器浪潮",
+    "节奏大师",
+    "探戈",
+    "R&B"
+   ],
+   "heroes": [
+    {
+     "name": "厄斐琉斯",
+     "price": 5,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": null
+    },
+    {
+     "name": "璐璐",
+     "price": 2,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": null
+    },
+    {
+     "name": "蒙多医生",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "芮尔",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "崔斯特",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "蕾欧娜",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "盖伦",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "拉露恩",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "奎桑提",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    }
+   ],
+   "items": {
+    "厄斐琉斯": [
+     "鬼索的狂暴之刃",
+     "无尽之刃",
+     "海妖之怒"
+    ],
+    "璐璐": [
+     "蓝霸符",
+     "朔极之矛",
+     "班克斯的魔法帽"
+    ],
+    "盖伦": [
+     "石像鬼石板甲",
+     "斯特拉克的挑战护手",
+     "冕卫"
+    ],
+    "奎桑提": [
+     "薄暮法袍"
+    ]
+   }
+  },
+  {
+   "id": "132",
+   "name": "爵士金克丝",
+   "tier": "C",
+   "avg": 4.77,
+   "top4": 44.31,
+   "win": 7.87,
+   "sample": 6646,
+   "traits": [
+    "爵士乐",
+    "离子火花",
+    "安可",
+    "大触打击乐",
+    "法师",
+    "制作人",
+    "主唱",
+    "主宰",
+    "R&B"
+   ],
+   "heroes": [
+    {
+     "name": "金克丝",
+     "price": 4,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": null,
+     "pos": "4,7",
+     "starAvg": {
+      "1": 6.77,
+      "2": 4.65,
+      "3": 1.85
+     }
+    },
+    {
+     "name": "梅尔",
+     "price": 4,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": null,
+     "pos": "4,5",
+     "starAvg": {
+      "1": 5.68,
+      "2": 4.36,
+      "3": 1.14
+     }
+    },
+    {
+     "name": "希瓦娜",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": null,
+     "pos": "1,5",
+     "starAvg": {
+      "1": 6.5,
+      "2": 4.57,
+      "3": 1.19
+     }
+    },
+    {
+     "name": "史密奇",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,4",
+     "starAvg": {
+      "1": 4.24,
+      "2": 2.56,
+      "3": null
+     }
+    },
+    {
+     "name": "悠米",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,3",
+     "starAvg": {
+      "1": 5.81,
+      "2": 4.55,
+      "3": 1.6
+     }
+    },
+    {
+     "name": "布隆",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,3",
+     "starAvg": {
+      "1": 5.52,
+      "2": 4.57,
+      "3": null
+     }
+    },
+    {
+     "name": "加里奥",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,1",
+     "starAvg": {
+      "1": 5.54,
+      "2": 4.62,
+      "3": 6.75
+     }
+    },
+    {
+     "name": "卢锡安",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,1",
+     "starAvg": {
+      "1": 5.2,
+      "2": 4.52,
+      "3": 6.07
+     }
+    },
+    {
+     "name": "安妮",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,2",
+     "starAvg": {
+      "1": 5.53,
+      "2": 4.58,
+      "3": 3.92
+     }
+    }
+   ],
+   "items": {
+    "金克丝": [
+     "最后的轻语",
+     "无尽之刃",
+     "鬼索的狂暴之刃"
+    ],
+    "梅尔": [
+     "朔极之矛",
+     "莫雷洛秘典",
+     "虚空之杖"
+    ],
+    "希瓦娜": [
+     "冕卫",
+     "狂徒铠甲",
+     "石像鬼石板甲"
+    ],
+    "史密奇": [
+     "泰坦的坚决",
+     "汲取剑",
+     "斯特拉克的挑战护手"
+    ]
+   },
+   "code": "【阵容码】#爵士金克丝#MjIwMDY3MzAyODc5ODA4NTYxNzk2Mjk4ODA5MjQx",
+   "hexes": [
+    {
+     "name": "四喜临门",
+     "pick": 2.38
+    },
+    {
+     "name": "大百宝袋",
+     "pick": 2.1
+    },
+    {
+     "name": "便携锻炉",
+     "pick": 2.03
+    },
+    {
+     "name": "飞升",
+     "pick": 1.81
+    },
+    {
+     "name": "扩展包++",
+     "pick": 1.75
+    },
+    {
+     "name": "闪若金鳞",
+     "pick": 1.66
+    },
+    {
+     "name": "光明圣物",
+     "pick": 1.65
+    },
+    {
+     "name": "男爵幻域",
+     "pick": 1.57
+    },
+    {
+     "name": "专属定制",
+     "pick": 1.5
+    },
+    {
+     "name": "双城赢家",
+     "pick": 1.5
+    }
+   ],
+   "builds": {
+    "4": {
+     "win": 71.21,
+     "avg": null,
+     "top4": null,
+     "sample": 514,
+     "heroes": [
+      {
+       "name": "伊莉丝",
+       "star": 1,
+       "pos": "1,4"
+      },
+      {
+       "name": "瑟提",
+       "star": 1,
+       "pos": "2,3"
+      },
+      {
+       "name": "芸阿娜",
+       "star": 1,
+       "pos": "4,1"
+      },
+      {
+       "name": "安妮",
+       "star": 1,
+       "pos": "2,4"
+      }
+     ]
+    },
+    "5": {
+     "win": 79.23,
+     "avg": null,
+     "top4": null,
+     "sample": 207,
+     "heroes": [
+      {
+       "name": "伊莉丝",
+       "star": 2,
+       "pos": "1,3"
+      },
+      {
+       "name": "可酷伯",
+       "star": 1,
+       "pos": "1,5"
+      },
+      {
+       "name": "芸阿娜",
+       "star": 1,
+       "pos": "4,1"
+      },
+      {
+       "name": "吉格斯",
+       "star": 2,
+       "pos": "4,2"
+      },
+      {
+       "name": "安妮",
+       "star": 1,
+       "pos": "1,4"
+      }
+     ]
+    },
+    "6": {
+     "win": 71.78,
+     "avg": null,
+     "top4": null,
+     "sample": 163,
+     "heroes": [
+      {
+       "name": "伊莉丝",
+       "star": 1,
+       "pos": "3,1"
+      },
+      {
+       "name": "塔里克",
+       "star": 2,
+       "pos": "3,3"
+      },
+      {
+       "name": "芸阿娜",
+       "star": 1,
+       "pos": "4,1"
+      },
+      {
+       "name": "安妮",
+       "star": 1,
+       "pos": "2,2"
+      },
+      {
+       "name": "艾希",
+       "star": 1,
+       "pos": "4,2"
+      },
+      {
+       "name": "雷克顿",
+       "star": 1,
+       "pos": "2,1"
+      }
+     ]
+    },
+    "8": {
+     "win": null,
+     "avg": 6.11,
+     "top4": 15.08,
+     "sample": 2235,
+     "heroes": [
+      {
+       "name": "安妮",
+       "star": 2,
+       "pos": "1,3"
+      },
+      {
+       "name": "卢锡安",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "布隆",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "加里奥",
+       "star": 2,
+       "pos": "1,2"
+      },
+      {
+       "name": "悠米",
+       "star": 2,
+       "pos": "4,3"
+      },
+      {
+       "name": "金克丝",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "梅尔",
+       "star": 2,
+       "pos": "4,5"
+      },
+      {
+       "name": "希瓦娜",
+       "star": 2,
+       "pos": "1,5"
+      }
+     ]
+    },
+    "9": {
+     "win": null,
+     "avg": 3.91,
+     "top4": 65.41,
+     "sample": 2041,
+     "heroes": [
+      {
+       "name": "安妮",
+       "star": 2,
+       "pos": "1,3"
+      },
+      {
+       "name": "卢锡安",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "布隆",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "加里奥",
+       "star": 2,
+       "pos": "1,2"
+      },
+      {
+       "name": "悠米",
+       "star": 2,
+       "pos": "4,3"
+      },
+      {
+       "name": "金克丝",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "梅尔",
+       "star": 2,
+       "pos": "4,5"
+      },
+      {
+       "name": "希瓦娜",
+       "star": 2,
+       "pos": "1,5"
+      },
+      {
+       "name": "史密奇",
+       "star": 1,
+       "pos": "4,6"
+      }
+     ]
+    },
+    "10": {
+     "win": null,
+     "avg": 1.76,
+     "top4": 98.91,
+     "sample": 92,
+     "heroes": [
+      {
+       "name": "安妮",
+       "star": 2,
+       "pos": "1,1"
+      },
+      {
+       "name": "卢锡安",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "布隆",
+       "star": 2,
+       "pos": "1,2"
+      },
+      {
+       "name": "加里奥",
+       "star": 2,
+       "pos": "1,3"
+      },
+      {
+       "name": "悠米",
+       "star": 2,
+       "pos": "4,3"
+      },
+      {
+       "name": "金克丝",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "梅尔",
+       "star": 2,
+       "pos": "4,6"
+      },
+      {
+       "name": "希瓦娜",
+       "star": 2,
+       "pos": "1,5"
+      },
+      {
+       "name": "史密奇",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "洛",
+       "star": 1,
+       "pos": "3,5"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "157",
+   "name": "赌死歌",
+   "tier": "D",
+   "avg": 4.95,
+   "top4": 43.84,
+   "win": 4.47,
+   "sample": 828,
+   "traits": [
+    "主宰",
+    "五杀乐队",
+    "法师",
+    "独立音乐人"
+   ],
+   "heroes": [
+    {
+     "name": "卡尔萨斯",
+     "price": 2,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": 3,
+     "pos": "4,1",
+     "starAvg": {
+      "1": null,
+      "2": 7,
+      "3": 4.85
+     }
+    },
+    {
+     "name": "萨勒芬妮",
+     "price": 2,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": 3,
+     "pos": "4,3",
+     "starAvg": {
+      "1": 8,
+      "2": 6.43,
+      "3": 7.07
+     }
+    },
+    {
+     "name": "安妮",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": 3,
+     "pos": "1,2",
+     "starAvg": {
+      "1": 6.44,
+      "2": 5.92,
+      "3": 4.78
+     }
+    },
+    {
+     "name": "古拉加斯",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": 3,
+     "pos": "1,5",
+     "starAvg": {
+      "1": 6.05,
+      "2": 5.61,
+      "3": 4.76
+     }
+    },
+    {
+     "name": "奥拉夫",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": 3,
+     "pos": "1,7",
+     "starAvg": {
+      "1": null,
+      "2": 7,
+      "3": 4.26
+     }
+    },
+    {
+     "name": "扎克",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,4",
+     "starAvg": {
+      "1": 4.82,
+      "2": 3.43,
+      "3": 2
+     }
+    },
+    {
+     "name": "约里克",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,3",
+     "starAvg": {
+      "1": 5.36,
+      "2": 3.37,
+      "3": null
+     }
+    },
+    {
+     "name": "布隆",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,6",
+     "starAvg": {
+      "1": 5.49,
+      "2": 4.5,
+      "3": 3
+     }
+    }
+   ],
+   "items": {
+    "安妮": [
+     "石像鬼石板甲",
+     "狂徒铠甲",
+     "振奋盔甲"
+    ],
+    "卡尔萨斯": [
+     "大天使之杖",
+     "大天使之杖",
+     "珠光护手"
+    ],
+    "萨勒芬妮": [
+     "朔极之矛",
+     "虚空之杖",
+     "莫雷洛秘典"
+    ],
+    "约里克": [
+     "石像鬼石板甲",
+     "圣盾使的誓约",
+     "狂徒铠甲"
+    ]
+   },
+   "code": "",
+   "hexes": [
+    {
+     "name": "更要命的帽子",
+     "pick": 9.96
+    },
+    {
+     "name": "炽天使之拥",
+     "pick": 4.4
+    },
+    {
+     "name": "便携锻炉",
+     "pick": 3.09
+    },
+    {
+     "name": "光明圣物",
+     "pick": 2.47
+    },
+    {
+     "name": "法杖溢流",
+     "pick": 2.12
+    },
+    {
+     "name": "棱彩门票",
+     "pick": 1.78
+    },
+    {
+     "name": "大百宝袋",
+     "pick": 1.66
+    },
+    {
+     "name": "获得28金币",
+     "pick": 1.62
+    },
+    {
+     "name": "专属定制",
+     "pick": 1.54
+    },
+    {
+     "name": "法师学徒",
+     "pick": 1.51
+    }
+   ],
+   "builds": {
+    "4": {
+     "win": 51.4,
+     "avg": null,
+     "top4": null,
+     "sample": 179,
+     "heroes": [
+      {
+       "name": "奥拉夫",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "塔里克",
+       "star": 2,
+       "pos": "1,3"
+      },
+      {
+       "name": "卡尔萨斯",
+       "star": 1,
+       "pos": "4,1"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 1,
+       "pos": "4,2"
+      }
+     ]
+    },
+    "5": {
+     "win": 69.27,
+     "avg": null,
+     "top4": null,
+     "sample": 218,
+     "heroes": [
+      {
+       "name": "纳尔",
+       "star": 1,
+       "pos": "4,2"
+      },
+      {
+       "name": "奥拉夫",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "安妮",
+       "star": 1,
+       "pos": "2,3"
+      },
+      {
+       "name": "卡尔萨斯",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 1,
+       "pos": "4,3"
+      }
+     ]
+    },
+    "6": {
+     "win": 73.41,
+     "avg": null,
+     "top4": null,
+     "sample": 252,
+     "heroes": [
+      {
+       "name": "奥拉夫",
+       "star": 2,
+       "pos": "1,3"
+      },
+      {
+       "name": "安妮",
+       "star": 2,
+       "pos": "1,6"
+      },
+      {
+       "name": "古拉加斯",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "卡尔萨斯",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 2,
+       "pos": "4,6"
+      },
+      {
+       "name": "约里克",
+       "star": 1,
+       "pos": "1,5"
+      }
+     ]
+    },
+    "8": {
+     "win": null,
+     "avg": 4.02,
+     "top4": 63.16,
+     "sample": 57,
+     "heroes": [
+      {
+       "name": "奥拉夫",
+       "star": 3,
+       "pos": "1,1"
+      },
+      {
+       "name": "塔里克",
+       "star": 2,
+       "pos": "1,2"
+      },
+      {
+       "name": "安妮",
+       "star": 3,
+       "pos": "1,3"
+      },
+      {
+       "name": "古拉加斯",
+       "star": 3,
+       "pos": "1,6"
+      },
+      {
+       "name": "卡尔萨斯",
+       "star": 3,
+       "pos": "4,7"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 2,
+       "pos": "4,6"
+      },
+      {
+       "name": "约里克",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "扎克",
+       "star": 2,
+       "pos": "1,5"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "144",
+   "name": "狂斧渐强音",
+   "tier": "D",
+   "avg": 4.98,
+   "top4": 43.4,
+   "win": 1.89,
+   "sample": 53,
+   "traits": [
+    "主宰",
+    "海之歌",
+    "五杀乐队",
+    "法师"
+   ],
+   "heroes": [
+    {
+     "name": "奥拉夫",
+     "price": 1,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "卡尔萨斯",
+     "price": 2,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "塔里克",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "约里克",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "扎克",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "格雷福斯",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "布隆",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "安妮",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    }
+   ],
+   "items": {
+    "奥拉夫": [
+     "海妖之怒",
+     "无尽之刃",
+     "鬼索的狂暴之刃"
+    ],
+    "塔里克": [
+     "狂徒铠甲",
+     "薄暮法袍",
+     "日炎斗篷"
+    ],
+    "卡尔萨斯": [
+     "虚空之杖",
+     "朔极之矛",
+     "珠光护手"
+    ]
+   }
+  },
+  {
+   "id": "124",
+   "name": "高能流行",
+   "tier": "C",
+   "avg": 4.77,
+   "top4": 42.94,
+   "win": 12.98,
+   "sample": 5123,
+   "traits": [
+    "高能流行",
+    "编舞师",
+    "法师",
+    "主唱",
+    "独立音乐人",
+    "合成器浪潮",
+    "马里亚奇",
+    "气氛大王"
+   ],
+   "heroes": [
+    {
+     "name": "吉格斯",
+     "price": 1,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": 3,
+     "pos": "4,1",
+     "starAvg": {
+      "1": 2,
+      "2": 7.92,
+      "3": 4.77
+     }
+    },
+    {
+     "name": "提莫",
+     "price": 5,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": 3,
+     "pos": "4,3",
+     "starAvg": {
+      "1": 5.35,
+      "2": 2.27,
+      "3": null
+     }
+    },
+    {
+     "name": "萨勒芬妮",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": 3,
+     "pos": "4,2",
+     "starAvg": {
+      "1": 8,
+      "2": 7.05,
+      "3": 7.11
+     }
+    },
+    {
+     "name": "可酷伯",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": 3,
+     "pos": "1,4",
+     "starAvg": {
+      "1": 6.67,
+      "2": 7.39,
+      "3": 4.76
+     }
+    },
+    {
+     "name": "奈德丽",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,6",
+     "starAvg": {
+      "1": 3.36,
+      "2": 1.92,
+      "3": null
+     }
+    },
+    {
+     "name": "盖伦",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "2,4",
+     "starAvg": {
+      "1": 5.29,
+      "2": 3.18,
+      "3": 1
+     }
+    },
+    {
+     "name": "斯维因",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "2,3",
+     "starAvg": {
+      "1": 6.3,
+      "2": 4.81,
+      "3": 4.03
+     }
+    },
+    {
+     "name": "崔丝塔娜",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,7",
+     "starAvg": {
+      "1": 6.03,
+      "2": 5.38,
+      "3": 4.67
+     }
+    },
+    {
+     "name": "璐璐",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,5",
+     "starAvg": {
+      "1": 6.73,
+      "2": 5.29,
+      "3": 4.69
+     }
+    }
+   ],
+   "items": {
+    "吉格斯": [
+     "鬼索的狂暴之刃",
+     "珠光护手",
+     "强袭者的链枷"
+    ],
+    "可酷伯": [
+     "石像鬼石板甲",
+     "狂徒铠甲",
+     "振奋盔甲"
+    ],
+    "萨勒芬妮": [
+     "虚空之杖",
+     "莫雷洛秘典",
+     "朔极之矛"
+    ],
+    "提莫": [
+     "朔极之矛",
+     "珠光护手",
+     "班克斯的魔法帽"
+    ]
+   },
+   "code": "【阵容码】#高能流行#MjIwMDY3MzAyODc5ODA4NTYxNzk2Mjk4Njk4NDE4",
+   "hexes": [
+    {
+     "name": "刷新.exe",
+     "pick": 6.11
+    },
+    {
+     "name": "大百宝袋",
+     "pick": 2.33
+    },
+    {
+     "name": "便携锻炉",
+     "pick": 2.22
+    },
+    {
+     "name": "专属定制",
+     "pick": 2.02
+    },
+    {
+     "name": "能量圣杯",
+     "pick": 1.95
+    },
+    {
+     "name": "嘀嘀街区",
+     "pick": 1.84
+    },
+    {
+     "name": "光明圣物",
+     "pick": 1.83
+    },
+    {
+     "name": "英勇福袋++",
+     "pick": 1.55
+    },
+    {
+     "name": "杖之工匠",
+     "pick": 1.55
+    },
+    {
+     "name": "单身板甲",
+     "pick": 1.41
+    }
+   ],
+   "builds": {
+    "4": {
+     "win": 53.09,
+     "avg": null,
+     "top4": null,
+     "sample": 1569,
+     "heroes": [
+      {
+       "name": "可酷伯",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "吉格斯",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 1,
+       "pos": "4,2"
+      },
+      {
+       "name": "斯维因",
+       "star": 1,
+       "pos": "2,3"
+      }
+     ]
+    },
+    "5": {
+     "win": 73.07,
+     "avg": null,
+     "top4": null,
+     "sample": 1062,
+     "heroes": [
+      {
+       "name": "可酷伯",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "吉格斯",
+       "star": 3,
+       "pos": "4,1"
+      },
+      {
+       "name": "璐璐",
+       "star": 2,
+       "pos": "4,3"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 2,
+       "pos": "4,2"
+      },
+      {
+       "name": "斯维因",
+       "star": 1,
+       "pos": "2,3"
+      }
+     ]
+    },
+    "6": {
+     "win": 77.2,
+     "avg": null,
+     "top4": null,
+     "sample": 11638,
+     "heroes": [
+      {
+       "name": "可酷伯",
+       "star": 3,
+       "pos": "1,4"
+      },
+      {
+       "name": "吉格斯",
+       "star": 3,
+       "pos": "4,1"
+      },
+      {
+       "name": "璐璐",
+       "star": 2,
+       "pos": "4,3"
+      },
+      {
+       "name": "崔丝塔娜",
+       "star": 2,
+       "pos": "4,4"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 2,
+       "pos": "4,2"
+      },
+      {
+       "name": "斯维因",
+       "star": 1,
+       "pos": "2,3"
+      }
+     ]
+    },
+    "7": {
+     "win": null,
+     "avg": 6.77,
+     "top4": 3.53,
+     "sample": 567,
+     "heroes": [
+      {
+       "name": "可酷伯",
+       "star": 3,
+       "pos": "1,4"
+      },
+      {
+       "name": "吉格斯",
+       "star": 3,
+       "pos": "4,6"
+      },
+      {
+       "name": "璐璐",
+       "star": 3,
+       "pos": "4,2"
+      },
+      {
+       "name": "崔丝塔娜",
+       "star": 3,
+       "pos": "4,1"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 3,
+       "pos": "4,7"
+      },
+      {
+       "name": "斯维因",
+       "star": 2,
+       "pos": "2,4"
+      },
+      {
+       "name": "提莫",
+       "star": 1,
+       "pos": "4,4"
+      }
+     ]
+    },
+    "8": {
+     "win": null,
+     "avg": 5.33,
+     "top4": 28.74,
+     "sample": 1437,
+     "heroes": [
+      {
+       "name": "可酷伯",
+       "star": 3,
+       "pos": "1,4"
+      },
+      {
+       "name": "吉格斯",
+       "star": 3,
+       "pos": "4,2"
+      },
+      {
+       "name": "璐璐",
+       "star": 3,
+       "pos": "4,6"
+      },
+      {
+       "name": "崔丝塔娜",
+       "star": 3,
+       "pos": "4,1"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 3,
+       "pos": "4,7"
+      },
+      {
+       "name": "斯维因",
+       "star": 2,
+       "pos": "2,4"
+      },
+      {
+       "name": "盖伦",
+       "star": 1,
+       "pos": "2,3"
+      },
+      {
+       "name": "提莫",
+       "star": 1,
+       "pos": "4,4"
+      }
+     ]
+    },
+    "9": {
+     "win": null,
+     "avg": 2.51,
+     "top4": 90.73,
+     "sample": 507,
+     "heroes": [
+      {
+       "name": "可酷伯",
+       "star": 3,
+       "pos": "1,3"
+      },
+      {
+       "name": "吉格斯",
+       "star": 3,
+       "pos": "4,1"
+      },
+      {
+       "name": "璐璐",
+       "star": 3,
+       "pos": "4,5"
+      },
+      {
+       "name": "崔丝塔娜",
+       "star": 3,
+       "pos": "4,2"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 3,
+       "pos": "4,7"
+      },
+      {
+       "name": "斯维因",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "盖伦",
+       "star": 2,
+       "pos": "1,5"
+      },
+      {
+       "name": "奈德丽",
+       "star": 1,
+       "pos": "4,3"
+      },
+      {
+       "name": "提莫",
+       "star": 2,
+       "pos": "4,6"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "134",
+   "name": "编舞永恩",
+   "tier": "C",
+   "avg": 4.86,
+   "top4": 42.47,
+   "win": 14.25,
+   "sample": 2877,
+   "traits": [
+    "编舞师",
+    "心之钢",
+    "护卫",
+    "经纪人",
+    "天才",
+    "舞者",
+    "合成器浪潮",
+    "作曲家"
+   ],
+   "heroes": [
+    {
+     "name": "阿狸",
+     "price": 4,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": null,
+     "pos": "4,5",
+     "starAvg": {
+      "1": 6.11,
+      "2": 4.87,
+      "3": 1.11
+     }
+    },
+    {
+     "name": "永恩",
+     "price": 4,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": null,
+     "pos": "4,7",
+     "starAvg": {
+      "1": 5.36,
+      "2": 4.4,
+      "3": 1.07
+     }
+    },
+    {
+     "name": "蕾欧娜",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": null,
+     "pos": "2,4",
+     "starAvg": {
+      "1": 6.25,
+      "2": 4.61,
+      "3": 1
+     }
+    },
+    {
+     "name": "盖伦",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": null,
+     "pos": "1,4",
+     "starAvg": {
+      "1": 6.42,
+      "2": 4.39,
+      "3": 1.36
+     }
+    },
+    {
+     "name": "拉露恩",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,1",
+     "starAvg": {
+      "1": 5.89,
+      "2": 5.22,
+      "3": 3.67
+     }
+    },
+    {
+     "name": "奎桑提",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "2,3",
+     "starAvg": {
+      "1": 5.89,
+      "2": 4.79,
+      "3": null
+     }
+    },
+    {
+     "name": "佛耶戈",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,2",
+     "starAvg": {
+      "1": 5.67,
+      "2": 4.6,
+      "3": 5.5
+     }
+    },
+    {
+     "name": "玛尔扎哈",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,6",
+     "starAvg": {
+      "1": 6.06,
+      "2": 5.15,
+      "3": 6
+     }
+    }
+   ],
+   "items": {
+    "蕾欧娜": [
+     "狂徒铠甲",
+     "石像鬼石板甲",
+     "振奋盔甲"
+    ],
+    "盖伦": [
+     "石像鬼石板甲",
+     "狂徒铠甲",
+     "斯特拉克的挑战护手"
+    ],
+    "阿狸": [
+     "虚空之杖",
+     "莫雷洛秘典",
+     "朔极之矛"
+    ],
+    "永恩": [
+     "珠光护手",
+     "正义之手",
+     "班克斯的魔法帽"
+    ]
+   },
+   "code": "【阵容码】#编舞永恩#MjIwMDY3MzAyODc5ODA4NTYxNzk2ODk5NDQzMTkz",
+   "hexes": [
+    {
+     "name": "四喜临门",
+     "pick": 3.38
+    },
+    {
+     "name": "扩展包++",
+     "pick": 2.26
+    },
+    {
+     "name": "便携锻炉",
+     "pick": 2.25
+    },
+    {
+     "name": "获得28金币",
+     "pick": 2.02
+    },
+    {
+     "name": "光明圣物",
+     "pick": 1.8
+    },
+    {
+     "name": "投资+",
+     "pick": 1.76
+    },
+    {
+     "name": "大百宝袋",
+     "pick": 1.61
+    },
+    {
+     "name": "闪若金鳞",
+     "pick": 1.5
+    },
+    {
+     "name": "专属定制",
+     "pick": 1.48
+    },
+    {
+     "name": "升级咯！",
+     "pick": 1.32
+    }
+   ],
+   "builds": {
+    "4": {
+     "win": 64.95,
+     "avg": null,
+     "top4": null,
+     "sample": 97,
+     "heroes": [
+      {
+       "name": "纳尔",
+       "star": 1,
+       "pos": "4,1"
+      },
+      {
+       "name": "奥拉夫",
+       "star": 1,
+       "pos": "1,4"
+      },
+      {
+       "name": "塔里克",
+       "star": 1,
+       "pos": "2,3"
+      },
+      {
+       "name": "卡尔萨斯",
+       "star": 1,
+       "pos": "4,2"
+      }
+     ]
+    },
+    "5": {
+     "win": 69.7,
+     "avg": null,
+     "top4": null,
+     "sample": 66,
+     "heroes": [
+      {
+       "name": "伊莉丝",
+       "star": 1,
+       "pos": "2,4"
+      },
+      {
+       "name": "瑟提",
+       "star": 1,
+       "pos": "1,4"
+      },
+      {
+       "name": "芸阿娜",
+       "star": 1,
+       "pos": "4,1"
+      },
+      {
+       "name": "吉格斯",
+       "star": 1,
+       "pos": "4,2"
+      },
+      {
+       "name": "安妮",
+       "star": 1,
+       "pos": "2,3"
+      }
+     ]
+    },
+    "8": {
+     "win": null,
+     "avg": 6.2,
+     "top4": 15.05,
+     "sample": 299,
+     "heroes": [
+      {
+       "name": "拉露恩",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "奎桑提",
+       "star": 2,
+       "pos": "2,2"
+      },
+      {
+       "name": "玛尔扎哈",
+       "star": 2,
+       "pos": "4,5"
+      },
+      {
+       "name": "佛耶戈",
+       "star": 2,
+       "pos": "2,3"
+      },
+      {
+       "name": "阿狸",
+       "star": 2,
+       "pos": "4,6"
+      },
+      {
+       "name": "盖伦",
+       "star": 2,
+       "pos": "1,5"
+      },
+      {
+       "name": "蕾欧娜",
+       "star": 2,
+       "pos": "2,4"
+      },
+      {
+       "name": "永恩",
+       "star": 2,
+       "pos": "4,7"
+      }
+     ]
+    },
+    "9": {
+     "win": null,
+     "avg": 3.46,
+     "top4": 82.14,
+     "sample": 56,
+     "heroes": [
+      {
+       "name": "拉露恩",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "奎桑提",
+       "star": 2,
+       "pos": "1,2"
+      },
+      {
+       "name": "玛尔扎哈",
+       "star": 2,
+       "pos": "4,3"
+      },
+      {
+       "name": "佛耶戈",
+       "star": 2,
+       "pos": "4,5"
+      },
+      {
+       "name": "阿狸",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "盖伦",
+       "star": 2,
+       "pos": "1,3"
+      },
+      {
+       "name": "蕾欧娜",
+       "star": 2,
+       "pos": "1,1"
+      },
+      {
+       "name": "永恩",
+       "star": 2,
+       "pos": "4,6"
+      },
+      {
+       "name": "奈德丽",
+       "star": 1,
+       "pos": "4,4"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "145",
+   "name": "他是电 他是光",
+   "tier": "D",
+   "avg": 4.93,
+   "top4": 41.73,
+   "win": 9.47,
+   "sample": 834,
+   "traits": [
+    "护卫",
+    "真实伤害",
+    "心之钢"
+   ],
+   "heroes": [
+    {
+     "name": "凯南",
+     "price": 1,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": 3,
+     "pos": "1,1",
+     "starAvg": {
+      "1": null,
+      "2": 6.9,
+      "3": 4.91
+     }
+    },
+    {
+     "name": "蕾欧娜",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,2",
+     "starAvg": {
+      "1": 4.9,
+      "2": 3.23,
+      "3": 1
+     }
+    },
+    {
+     "name": "赛娜",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,1",
+     "starAvg": {
+      "1": 6.08,
+      "2": 5.29,
+      "3": 2
+     }
+    },
+    {
+     "name": "艾克",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,4",
+     "starAvg": {
+      "1": 5,
+      "2": 5.59,
+      "3": null
+     }
+    },
+    {
+     "name": "奎桑提",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,5",
+     "starAvg": {
+      "1": 6.15,
+      "2": 4.45,
+      "3": 4.07
+     }
+    },
+    {
+     "name": "贾克斯",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,3",
+     "starAvg": {
+      "1": 5.46,
+      "2": 4.53,
+      "3": 4.87
+     }
+    },
+    {
+     "name": "内瑟斯",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,6",
+     "starAvg": {
+      "1": 6.71,
+      "2": 6.53,
+      "3": 4.48
+     }
+    },
+    {
+     "name": "莉莉娅",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,6",
+     "starAvg": {
+      "1": 2,
+      "2": 6.81,
+      "3": 4.8
+     }
+    }
+   ],
+   "items": {
+    "凯南": [
+     "强袭者的链枷",
+     "珠光护手",
+     "正义之手"
+    ],
+    "蕾欧娜": [
+     "振奋盔甲",
+     "石像鬼石板甲",
+     "狂徒铠甲"
+    ]
+   },
+   "code": "【阵容码】#他是电 他是光#MjIwMDY3MzAyODc5ODA4NTYxNzk2ODk4NTk3ODkx",
+   "hexes": [
+    {
+     "name": "他是电 他是光",
+     "pick": 32.33
+    },
+    {
+     "name": "便携锻炉",
+     "pick": 3.41
+    },
+    {
+     "name": "大百宝袋",
+     "pick": 1.98
+    },
+    {
+     "name": "黄金赌约++",
+     "pick": 1.98
+    },
+    {
+     "name": "光明圣物",
+     "pick": 1.82
+    },
+    {
+     "name": "嘀嘀街区加强版",
+     "pick": 1.71
+    },
+    {
+     "name": "冲进舞池",
+     "pick": 1.67
+    },
+    {
+     "name": "英勇福袋++",
+     "pick": 1.55
+    },
+    {
+     "name": "专属定制",
+     "pick": 1.43
+    },
+    {
+     "name": "嘀个痛快！ I",
+     "pick": 1.32
+    }
+   ],
+   "builds": {
+    "4": {
+     "win": 41.62,
+     "avg": null,
+     "top4": null,
+     "sample": 358,
+     "heroes": [
+      {
+       "name": "凯南",
+       "star": 2,
+       "pos": "1,5"
+      },
+      {
+       "name": "莉莉娅",
+       "star": 2,
+       "pos": "1,6"
+      },
+      {
+       "name": "凯南",
+       "star": 2,
+       "pos": "1,7"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 1,
+       "pos": "4,7"
+      }
+     ]
+    },
+    "5": {
+     "win": 76.91,
+     "avg": null,
+     "top4": null,
+     "sample": 576,
+     "heroes": [
+      {
+       "name": "莉莉娅",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "凯南",
+       "star": 3,
+       "pos": "1,7"
+      },
+      {
+       "name": "贾克斯",
+       "star": 1,
+       "pos": "1,5"
+      },
+      {
+       "name": "内瑟斯",
+       "star": 2,
+       "pos": "1,6"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 2,
+       "pos": "4,7"
+      }
+     ]
+    },
+    "6": {
+     "win": 79.83,
+     "avg": null,
+     "top4": null,
+     "sample": 238,
+     "heroes": [
+      {
+       "name": "莉莉娅",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "凯南",
+       "star": 3,
+       "pos": "1,7"
+      },
+      {
+       "name": "贾克斯",
+       "star": 1,
+       "pos": "1,5"
+      },
+      {
+       "name": "内瑟斯",
+       "star": 2,
+       "pos": "1,6"
+      },
+      {
+       "name": "烈娜塔·戈拉斯克",
+       "star": 2,
+       "pos": "4,6"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 2,
+       "pos": "4,7"
+      }
+     ]
+    },
+    "8": {
+     "win": null,
+     "avg": 3.09,
+     "top4": 83.15,
+     "sample": 89,
+     "heroes": [
+      {
+       "name": "莉莉娅",
+       "star": 3,
+       "pos": "1,1"
+      },
+      {
+       "name": "凯南",
+       "star": 3,
+       "pos": "1,2"
+      },
+      {
+       "name": "贾克斯",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "内瑟斯",
+       "star": 3,
+       "pos": "1,3"
+      },
+      {
+       "name": "烈娜塔·戈拉斯克",
+       "star": 3,
+       "pos": "4,2"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 3,
+       "pos": "4,1"
+      },
+      {
+       "name": "奎桑提",
+       "star": 2,
+       "pos": "1,5"
+      },
+      {
+       "name": "蕾欧娜",
+       "star": 1,
+       "pos": "1,6"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "155",
+   "name": "心之钢",
+   "tier": "D",
+   "avg": 4.95,
+   "top4": 41.7,
+   "win": 11.05,
+   "sample": 3096,
+   "traits": [
+    "心之钢",
+    "经纪人",
+    "护卫",
+    "舞者",
+    "唱片大亨"
+   ],
+   "heroes": [
+    {
+     "name": "厄斐琉斯",
+     "price": 5,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": null,
+     "pos": "4,7",
+     "starAvg": {
+      "1": 6.19,
+      "2": 3.11,
+      "3": 1
+     }
+    },
+    {
+     "name": "拉露恩",
+     "price": 4,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": null,
+     "pos": "4,5",
+     "starAvg": {
+      "1": 5.41,
+      "2": 4.85,
+      "3": 2.88
+     }
+    },
+    {
+     "name": "蒙多医生",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,5",
+     "starAvg": {
+      "1": 4.11,
+      "2": 2.53,
+      "3": 1
+     }
+    },
+    {
+     "name": "永恩",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,6",
+     "starAvg": {
+      "1": 6.85,
+      "2": 4.89,
+      "3": 1
+     }
+    },
+    {
+     "name": "蕾欧娜",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,1",
+     "starAvg": {
+      "1": 6.08,
+      "2": 4.5,
+      "3": null
+     }
+    },
+    {
+     "name": "奎桑提",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,3",
+     "starAvg": {
+      "1": 6.05,
+      "2": 4.73,
+      "3": 5.22
+     }
+    },
+    {
+     "name": "伊泽瑞尔",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,1",
+     "starAvg": {
+      "1": 5.34,
+      "2": 4.64,
+      "3": null
+     }
+    },
+    {
+     "name": "瑟提",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,2",
+     "starAvg": {
+      "1": null,
+      "2": 6.25,
+      "3": 4.2
+     }
+    },
+    {
+     "name": "凯隐",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,4",
+     "starAvg": {
+      "1": 5.33,
+      "2": 4.74,
+      "3": 4.07
+     }
+    }
+   ],
+   "items": {
+    "厄斐琉斯": [
+     "最后的轻语",
+     "无尽之刃",
+     "鬼索的狂暴之刃"
+    ],
+    "拉露恩": [
+     "蓝霸符",
+     "莫雷洛秘典",
+     "虚空之杖"
+    ],
+    "永恩": [
+     "秘法手套"
+    ],
+    "蒙多医生": [
+     "振奋盔甲",
+     "石像鬼石板甲",
+     "狂徒铠甲"
+    ]
+   },
+   "code": "【阵容码】##MjIwMDY3MzAyODc5ODA4NTYxNzk2ODQ2MTQ1ODg3",
+   "hexes": [
+    {
+     "name": "一枝独秀",
+     "pick": 3.09
+    },
+    {
+     "name": "四喜临门",
+     "pick": 3.01
+    },
+    {
+     "name": "扩展包++",
+     "pick": 1.97
+    },
+    {
+     "name": "便携锻炉",
+     "pick": 1.87
+    },
+    {
+     "name": "获得28金币",
+     "pick": 1.84
+    },
+    {
+     "name": "盗宗逆徒",
+     "pick": 1.57
+    },
+    {
+     "name": "爆梗重拳",
+     "pick": 1.55
+    },
+    {
+     "name": "光明圣物",
+     "pick": 1.49
+    },
+    {
+     "name": "大百宝袋",
+     "pick": 1.48
+    },
+    {
+     "name": "闪若金鳞",
+     "pick": 1.45
+    }
+   ],
+   "builds": {
+    "4": {
+     "win": 51.92,
+     "avg": null,
+     "top4": null,
+     "sample": 104,
+     "heroes": [
+      {
+       "name": "伊莉丝",
+       "star": 1,
+       "pos": "1,3"
+      },
+      {
+       "name": "瑟提",
+       "star": 1,
+       "pos": "1,4"
+      },
+      {
+       "name": "芸阿娜",
+       "star": 1,
+       "pos": "4,1"
+      },
+      {
+       "name": "吉格斯",
+       "star": 1,
+       "pos": "4,2"
+      }
+     ]
+    },
+    "5": {
+     "win": 86.36,
+     "avg": null,
+     "top4": null,
+     "sample": 66,
+     "heroes": [
+      {
+       "name": "伊莉丝",
+       "star": 3,
+       "pos": "1,6"
+      },
+      {
+       "name": "凯隐",
+       "star": 2,
+       "pos": "2,5"
+      },
+      {
+       "name": "瑟提",
+       "star": 3,
+       "pos": "1,7"
+      },
+      {
+       "name": "伊泽瑞尔",
+       "star": 1,
+       "pos": "4,6"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 2,
+       "pos": "4,7"
+      }
+     ]
+    },
+    "8": {
+     "win": null,
+     "avg": 6.89,
+     "top4": 0,
+     "sample": 54,
+     "heroes": [
+      {
+       "name": "凯隐",
+       "star": 2,
+       "pos": "1,1"
+      },
+      {
+       "name": "拉露恩",
+       "star": 2,
+       "pos": "4,6"
+      },
+      {
+       "name": "奎桑提",
+       "star": 2,
+       "pos": "2,2"
+      },
+      {
+       "name": "阿狸",
+       "star": 2,
+       "pos": "4,4"
+      },
+      {
+       "name": "盖伦",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "蕾欧娜",
+       "star": 2,
+       "pos": "2,3"
+      },
+      {
+       "name": "永恩",
+       "star": 2,
+       "pos": "4,5"
+      },
+      {
+       "name": "厄斐琉斯",
+       "star": 1,
+       "pos": "4,7"
+      }
+     ]
+    },
+    "9": {
+     "win": null,
+     "avg": 4.12,
+     "top4": 61.84,
+     "sample": 76,
+     "heroes": [
+      {
+       "name": "凯隐",
+       "star": 2,
+       "pos": "4,3"
+      },
+      {
+       "name": "瑟提",
+       "star": 2,
+       "pos": "2,3"
+      },
+      {
+       "name": "伊泽瑞尔",
+       "star": 2,
+       "pos": "4,2"
+      },
+      {
+       "name": "拉露恩",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "奎桑提",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "蕾欧娜",
+       "star": 2,
+       "pos": "3,6"
+      },
+      {
+       "name": "永恩",
+       "star": 2,
+       "pos": "4,6"
+      },
+      {
+       "name": "厄斐琉斯",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "努努和威朗普",
+       "star": 1,
+       "pos": "4,4"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "141",
+   "name": "泽丽95",
+   "tier": "D",
+   "avg": 4.88,
+   "top4": 41.48,
+   "win": 15.06,
+   "sample": 405,
+   "traits": [
+    "爵士乐",
+    "迅击鼓手",
+    "电子舞曲",
+    "护卫",
+    "经纪人",
+    "主唱",
+    "唱片大亨",
+    "迪斯科",
+    "哥特"
+   ],
+   "heroes": [
+    {
+     "name": "泽丽",
+     "price": 5,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": null,
+     "pos": "4,7",
+     "starAvg": {
+      "1": 6.03,
+      "2": 4,
+      "3": 1
+     }
+    },
+    {
+     "name": "史密奇",
+     "price": 5,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": null,
+     "pos": "2,4",
+     "starAvg": {
+      "1": 6.89,
+      "2": 3.62,
+      "3": null
+     }
+    },
+    {
+     "name": "蒙多医生",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": null,
+     "pos": "1,4",
+     "starAvg": {
+      "1": 6.64,
+      "2": 5.92,
+      "3": null
+     }
+    },
+    {
+     "name": "努努和威朗普",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "2,3",
+     "starAvg": {
+      "1": 5.7,
+      "2": 3.59,
+      "3": null
+     }
+    },
+    {
+     "name": "蔚",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,5",
+     "starAvg": {
+      "1": 6.61,
+      "2": 4.49,
+      "3": null
+     }
+    },
+    {
+     "name": "蕾欧娜",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,1",
+     "starAvg": {
+      "1": 6.47,
+      "2": 4.6,
+      "3": null
+     }
+    },
+    {
+     "name": "巴德",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,1",
+     "starAvg": {
+      "1": 5.52,
+      "2": 4.15,
+      "3": 4.33
+     }
+    },
+    {
+     "name": "加里奥",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,7",
+     "starAvg": {
+      "1": 6.09,
+      "2": 4.21,
+      "3": 2
+     }
+    },
+    {
+     "name": "贾克斯",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,2",
+     "starAvg": {
+      "1": 5.81,
+      "2": 4.87,
+      "3": 2
+     }
+    }
+   ],
+   "items": {
+    "蒙多医生": [
+     "振奋盔甲",
+     "狂徒铠甲",
+     "石像鬼石板甲"
+    ],
+    "泽丽": [
+     "最后的轻语",
+     "无尽之刃",
+     "朔极之矛"
+    ],
+    "努努和威朗普": [
+     "莫雷洛秘典"
+    ],
+    "史密奇": [
+     "泰坦的坚决",
+     "汲取剑",
+     "斯特拉克的挑战护手"
+    ],
+    "蔚": [
+     "秘法手套"
+    ]
+   },
+   "code": "【阵容码】#泽丽95#MjIwMDY3MzAyODc5ODA4NTYxNzk2Mjc1NTQzMjQw",
+   "hexes": [
+    {
+     "name": "扩展包++",
+     "pick": 2.79
+    },
+    {
+     "name": "投资+",
+     "pick": 2.55
+    },
+    {
+     "name": "闪若金鳞",
+     "pick": 2.08
+    },
+    {
+     "name": "升级咯！",
+     "pick": 2
+    },
+    {
+     "name": "生日聚会",
+     "pick": 1.84
+    },
+    {
+     "name": "知识下载 II",
+     "pick": 1.52
+    },
+    {
+     "name": "便携锻炉",
+     "pick": 1.52
+    },
+    {
+     "name": "奢侈品订购",
+     "pick": 1.52
+    },
+    {
+     "name": "四喜临门",
+     "pick": 1.44
+    },
+    {
+     "name": "大百宝袋",
+     "pick": 1.36
+    }
+   ],
+   "builds": {
+    "4": {
+     "win": 58.43,
+     "avg": null,
+     "top4": null,
+     "sample": 89,
+     "heroes": [
+      {
+       "name": "伊莉丝",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "瑟提",
+       "star": 2,
+       "pos": "1,3"
+      },
+      {
+       "name": "芸阿娜",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 1,
+       "pos": "4,2"
+      }
+     ]
+    },
+    "5": {
+     "win": 84.38,
+     "avg": null,
+     "top4": null,
+     "sample": 64,
+     "heroes": [
+      {
+       "name": "伊莉丝",
+       "star": 3,
+       "pos": "1,4"
+      },
+      {
+       "name": "可酷伯",
+       "star": 2,
+       "pos": "2,3"
+      },
+      {
+       "name": "芸阿娜",
+       "star": 3,
+       "pos": "4,1"
+      },
+      {
+       "name": "吉格斯",
+       "star": 2,
+       "pos": "4,2"
+      },
+      {
+       "name": "萨勒芬妮",
+       "star": 2,
+       "pos": "4,3"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "152",
+   "name": "主宰花射",
+   "tier": "D",
+   "avg": 4.93,
+   "top4": 41.36,
+   "win": 7.28,
+   "sample": 4998,
+   "traits": [
+    "花式射手",
+    "主宰",
+    "五杀乐队",
+    "大触打击乐",
+    "探戈"
+   ],
+   "heroes": [
+    {
+     "name": "薇恩",
+     "price": 4,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": null,
+     "pos": "4,7",
+     "starAvg": {
+      "1": 7.1,
+      "2": 4.84,
+      "3": 1.29
+     }
+    },
+    {
+     "name": "扎克",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": null,
+     "pos": "1,5",
+     "starAvg": {
+      "1": 6.84,
+      "2": 4.82,
+      "3": 1.27
+     }
+    },
+    {
+     "name": "约里克",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": null,
+     "pos": "1,4",
+     "starAvg": {
+      "1": 5.97,
+      "2": 4.32,
+      "3": 1.1
+     }
+    },
+    {
+     "name": "崔斯特",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,6",
+     "starAvg": {
+      "1": 5.28,
+      "2": 3.13,
+      "3": 1
+     }
+    },
+    {
+     "name": "布隆",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,3",
+     "starAvg": {
+      "1": 6.15,
+      "2": 4.75,
+      "3": 4.73
+     }
+    },
+    {
+     "name": "德莱文",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,4",
+     "starAvg": {
+      "1": 5.97,
+      "2": 4.83,
+      "3": null
+     }
+    },
+    {
+     "name": "奥拉夫",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,2",
+     "starAvg": {
+      "1": 5.65,
+      "2": 4.74,
+      "3": 4.54
+     }
+    },
+    {
+     "name": "纳尔",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,1",
+     "starAvg": {
+      "1": 5.54,
+      "2": 4.78,
+      "3": 4.28
+     }
+    }
+   ],
+   "items": {
+    "扎克": [
+     "石像鬼石板甲",
+     "振奋盔甲",
+     "狂徒铠甲"
+    ],
+    "约里克": [
+     "石像鬼石板甲",
+     "狂徒铠甲",
+     "振奋盔甲"
+    ],
+    "薇恩": [
+     "鬼索的狂暴之刃",
+     "无尽之刃",
+     "最后的轻语"
+    ]
+   },
+   "code": "【阵容码】#主宰花射#MjIwMDY3MzAyODc5ODA4NTYxNzk2ODk3OTg1OTQ3",
+   "hexes": [
+    {
+     "name": "四喜临门",
+     "pick": 2.31
+    },
+    {
+     "name": "便携锻炉",
+     "pick": 2.24
+    },
+    {
+     "name": "闪若金鳞",
+     "pick": 2.13
+    },
+    {
+     "name": "飞升",
+     "pick": 2.02
+    },
+    {
+     "name": "扩展包++",
+     "pick": 1.99
+    },
+    {
+     "name": "大百宝袋",
+     "pick": 1.98
+    },
+    {
+     "name": "光明圣物",
+     "pick": 1.85
+    },
+    {
+     "name": "男爵幻域",
+     "pick": 1.69
+    },
+    {
+     "name": "专属定制",
+     "pick": 1.55
+    },
+    {
+     "name": "双排",
+     "pick": 1.43
+    }
+   ],
+   "builds": {
+    "4": {
+     "win": 68.61,
+     "avg": null,
+     "top4": null,
+     "sample": 446,
+     "heroes": [
+      {
+       "name": "纳尔",
+       "star": 1,
+       "pos": "4,1"
+      },
+      {
+       "name": "奥拉夫",
+       "star": 1,
+       "pos": "1,3"
+      },
+      {
+       "name": "安妮",
+       "star": 1,
+       "pos": "1,4"
+      },
+      {
+       "name": "卡尔萨斯",
+       "star": 1,
+       "pos": "4,2"
+      }
+     ]
+    },
+    "5": {
+     "win": 75.42,
+     "avg": null,
+     "top4": null,
+     "sample": 179,
+     "heroes": [
+      {
+       "name": "纳尔",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "奥拉夫",
+       "star": 1,
+       "pos": "1,5"
+      },
+      {
+       "name": "安妮",
+       "star": 1,
+       "pos": "2,5"
+      },
+      {
+       "name": "卡尔萨斯",
+       "star": 1,
+       "pos": "4,6"
+      },
+      {
+       "name": "莎弥拉",
+       "star": 1,
+       "pos": "4,5"
+      }
+     ]
+    },
+    "6": {
+     "win": 52.54,
+     "avg": null,
+     "top4": null,
+     "sample": 118,
+     "heroes": [
+      {
+       "name": "纳尔",
+       "star": 2,
+       "pos": "4,2"
+      },
+      {
+       "name": "奥拉夫",
+       "star": 2,
+       "pos": "4,5"
+      },
+      {
+       "name": "卡尔萨斯",
+       "star": 1,
+       "pos": "4,3"
+      },
+      {
+       "name": "莎弥拉",
+       "star": 1,
+       "pos": "4,4"
+      },
+      {
+       "name": "布隆",
+       "star": 1,
+       "pos": "1,4"
+      },
+      {
+       "name": "德莱文",
+       "star": 1,
+       "pos": "4,1"
+      }
+     ]
+    },
+    "8": {
+     "win": null,
+     "avg": 6,
+     "top4": 15.61,
+     "sample": 692,
+     "heroes": [
+      {
+       "name": "纳尔",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "奥拉夫",
+       "star": 2,
+       "pos": "1,2"
+      },
+      {
+       "name": "布隆",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "德莱文",
+       "star": 2,
+       "pos": "4,5"
+      },
+      {
+       "name": "薇恩",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "约里克",
+       "star": 2,
+       "pos": "1,3"
+      },
+      {
+       "name": "扎克",
+       "star": 2,
+       "pos": "1,5"
+      },
+      {
+       "name": "崔斯特",
+       "star": 1,
+       "pos": "4,6"
+      }
+     ]
+    },
+    "9": {
+     "win": null,
+     "avg": 3.9,
+     "top4": 64.71,
+     "sample": 272,
+     "heroes": [
+      {
+       "name": "纳尔",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "奥拉夫",
+       "star": 2,
+       "pos": "1,1"
+      },
+      {
+       "name": "布隆",
+       "star": 2,
+       "pos": "1,2"
+      },
+      {
+       "name": "德莱文",
+       "star": 2,
+       "pos": "4,2"
+      },
+      {
+       "name": "薇恩",
+       "star": 2,
+       "pos": "4,6"
+      },
+      {
+       "name": "约里克",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "扎克",
+       "star": 2,
+       "pos": "1,5"
+      },
+      {
+       "name": "崔斯特",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "蔚",
+       "star": 2,
+       "pos": "1,3"
+      }
+     ]
+    },
+    "10": {
+     "win": null,
+     "avg": 2.22,
+     "top4": 90,
+     "sample": 50,
+     "heroes": [
+      {
+       "name": "纳尔",
+       "star": 2,
+       "pos": "1,1"
+      },
+      {
+       "name": "奥拉夫",
+       "star": 2,
+       "pos": "1,4"
+      },
+      {
+       "name": "安妮",
+       "star": 1,
+       "pos": "1,3"
+      },
+      {
+       "name": "布隆",
+       "star": 2,
+       "pos": "1,2"
+      },
+      {
+       "name": "德莱文",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "薇恩",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "约里克",
+       "star": 2,
+       "pos": "1,5"
+      },
+      {
+       "name": "扎克",
+       "star": 2,
+       "pos": "1,6"
+      },
+      {
+       "name": "崔斯特",
+       "star": 2,
+       "pos": "4,6"
+      },
+      {
+       "name": "蔚",
+       "star": 2,
+       "pos": "1,7"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "142",
+   "name": "爆梗重拳",
+   "tier": "C",
+   "avg": 4.71,
+   "top4": 41.18,
+   "win": 11.76,
+   "sample": 17,
+   "traits": [
+    "心之钢",
+    "护卫",
+    "经纪人",
+    "舞者"
+   ],
+   "heroes": [
+    {
+     "name": "瑟提",
+     "price": 1,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "厄斐琉斯",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "蕾欧娜",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "拉露恩",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "永恩",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "奎桑提",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "伊泽瑞尔",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "凯隐",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    }
+   ],
+   "items": {
+    "瑟提": [
+     "无尽之刃",
+     "正义之手",
+     "强袭者的链枷"
+    ],
+    "蕾欧娜": [
+     "石像鬼石板甲",
+     "狂徒铠甲",
+     "振奋盔甲"
+    ],
+    "厄斐琉斯": [
+     "鬼索的狂暴之刃",
+     "最后的轻语",
+     "红霸符"
+    ]
+   }
+  },
+  {
+   "id": "151",
+   "name": "真实伤害",
+   "tier": "D",
+   "avg": 5.04,
+   "top4": 39.75,
+   "win": 11.67,
+   "sample": 1268,
+   "traits": [
+    "真实伤害",
+    "护卫",
+    "经纪人",
+    "舞者",
+    "音乐制作人",
+    "8比特",
+    "唱片大亨",
+    "说唱女王",
+    "心之钢"
+   ],
+   "heroes": [
+    {
+     "name": "阿卡丽",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,5"
+    },
+    {
+     "name": "蒙多医生",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,6",
+     "starAvg": {
+      "1": null,
+      "2": 2.65,
+      "3": null
+     }
+    },
+    {
+     "name": "厄运小姐",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,7",
+     "starAvg": {
+      "1": 5.68,
+      "2": 3.83,
+      "3": null
+     }
+    },
+    {
+     "name": "蕾欧娜",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,3",
+     "starAvg": {
+      "1": 6.28,
+      "2": 4.37,
+      "3": 1
+     }
+    },
+    {
+     "name": "亚索",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,1",
+     "starAvg": {
+      "1": 7.07,
+      "2": 4.55,
+      "3": 1.29
+     }
+    },
+    {
+     "name": "永恩",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,2",
+     "starAvg": {
+      "1": 6.92,
+      "2": 4.81,
+      "3": 1
+     }
+    },
+    {
+     "name": "艾克",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,4",
+     "starAvg": {
+      "1": 6.73,
+      "2": 5.58,
+      "3": 4.85
+     }
+    },
+    {
+     "name": "赛娜",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,1",
+     "starAvg": {
+      "1": 6.38,
+      "2": 5.38,
+      "3": 5.44
+     }
+    },
+    {
+     "name": "凯南",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "1,7",
+     "starAvg": {
+      "1": 5.59,
+      "2": 5.12,
+      "3": 5.25
+     }
+    }
+   ],
+   "items": {
+    "蕾欧娜": [
+     "冕卫",
+     "薄暮法袍",
+     "日炎斗篷"
+    ],
+    "亚索": [
+     "斯特拉克的挑战护手",
+     "泰坦的坚决",
+     "无尽之刃"
+    ],
+    "阿卡丽": [
+     "夜之锋刃",
+     "珠光护手",
+     "正义之手"
+    ],
+    "永恩": [
+     "秘法手套"
+    ]
+   },
+   "code": "【阵容码】#真实伤害#MjIwMDY3MzAyODc5ODA4NTYxNzk2ODk4MDkxMjY0",
+   "hexes": [
+    {
+     "name": "化痛苦为激情",
+     "pick": 3.69
+    },
+    {
+     "name": "真实伤害之冕",
+     "pick": 2.73
+    },
+    {
+     "name": "丶掷骰犭王人灬",
+     "pick": 2.4
+    },
+    {
+     "name": "四喜临门",
+     "pick": 2.27
+    },
+    {
+     "name": "扩展包++",
+     "pick": 2.25
+    },
+    {
+     "name": "便携锻炉",
+     "pick": 2.12
+    },
+    {
+     "name": "光明圣物",
+     "pick": 1.95
+    },
+    {
+     "name": "战斗机编队 II",
+     "pick": 1.67
+    },
+    {
+     "name": "蔓延之根",
+     "pick": 1.57
+    },
+    {
+     "name": "大百宝袋",
+     "pick": 1.42
+    }
+   ],
+   "builds": {
+    "4": {
+     "win": 10.77,
+     "avg": null,
+     "top4": null,
+     "sample": 130,
+     "heroes": [
+      {
+       "name": "凯隐",
+       "star": 1,
+       "pos": "4,5"
+      },
+      {
+       "name": "凯南",
+       "star": 1,
+       "pos": "1,5"
+      },
+      {
+       "name": "奇亚娜",
+       "star": 1,
+       "pos": "4,6"
+      },
+      {
+       "name": "赛娜",
+       "star": 1,
+       "pos": "4,7"
+      }
+     ]
+    },
+    "6": {
+     "win": 54.44,
+     "avg": null,
+     "top4": null,
+     "sample": 90,
+     "heroes": [
+      {
+       "name": "凯南",
+       "star": 2,
+       "pos": "2,7"
+      },
+      {
+       "name": "古拉加斯",
+       "star": 2,
+       "pos": "1,6"
+      },
+      {
+       "name": "奇亚娜",
+       "star": 2,
+       "pos": "1,7"
+      },
+      {
+       "name": "莎弥拉",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "艾克",
+       "star": 1,
+       "pos": "2,6"
+      },
+      {
+       "name": "伊芙琳",
+       "star": 2,
+       "pos": "3,7"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "131",
+   "name": "古典乐烬",
+   "tier": "D",
+   "avg": 5.09,
+   "top4": 38.87,
+   "win": 8.17,
+   "sample": 355,
+   "traits": [
+    "古典乐",
+    "爵士乐",
+    "安可",
+    "法师",
+    "护卫",
+    "主唱",
+    "心之钢",
+    "R&B"
+   ],
+   "heroes": [
+    {
+     "name": "烬",
+     "price": 4,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": null,
+     "pos": "4,7",
+     "starAvg": {
+      "1": 5.31,
+      "2": 5.14,
+      "3": 2.11
+     }
+    },
+    {
+     "name": "弗拉基米尔",
+     "price": 5,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": null,
+     "pos": "3,5",
+     "starAvg": {
+      "1": 5.92,
+      "2": 3.41,
+      "3": null
+     }
+    },
+    {
+     "name": "锤石",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": null,
+     "pos": "1,5",
+     "starAvg": {
+      "1": 6.89,
+      "2": 5.26,
+      "3": 1
+     }
+    },
+    {
+     "name": "史密奇",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,4",
+     "starAvg": {
+      "1": 4.4,
+      "2": 2.39,
+      "3": null
+     }
+    },
+    {
+     "name": "梅尔",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,4",
+     "starAvg": {
+      "1": 6.12,
+      "2": 4.85,
+      "3": 1
+     }
+    },
+    {
+     "name": "奎桑提",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,6",
+     "starAvg": {
+      "1": 5.78,
+      "2": 4.78,
+      "3": 1
+     }
+    },
+    {
+     "name": "加里奥",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,1",
+     "starAvg": {
+      "1": 6.19,
+      "2": 5.17,
+      "3": null
+     }
+    },
+    {
+     "name": "卢锡安",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "4,1",
+     "starAvg": {
+      "1": 5.78,
+      "2": 4.99,
+      "3": null
+     }
+    },
+    {
+     "name": "内瑟斯",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null,
+     "pos": "3,3",
+     "starAvg": {
+      "1": 6.3,
+      "2": 5.16,
+      "3": 2.6
+     }
+    }
+   ],
+   "items": {
+    "锤石": [
+     "冕卫",
+     "狂徒铠甲",
+     "石像鬼石板甲"
+    ],
+    "烬": [
+     "锐利之刃",
+     "最后的轻语",
+     "无尽之刃"
+    ],
+    "弗拉基米尔": [
+     "虚空之杖",
+     "蓝霸符",
+     "莫雷洛秘典"
+    ]
+   },
+   "code": "【阵容码】#古典乐烬#MjIwMDY3MzAyODc5ODA4NTYxNzk2Mjk5MDM5ODc1",
+   "hexes": [
+    {
+     "name": "在剧院中永生",
+     "pick": 3.27
+    },
+    {
+     "name": "蔓延之根",
+     "pick": 2.74
+    },
+    {
+     "name": "四喜临门",
+     "pick": 2.65
+    },
+    {
+     "name": "古典乐之冕",
+     "pick": 2.04
+    },
+    {
+     "name": "大百宝袋",
+     "pick": 1.95
+    },
+    {
+     "name": "扩展包++",
+     "pick": 1.95
+    },
+    {
+     "name": "获得28金币",
+     "pick": 1.77
+    },
+    {
+     "name": "便携锻炉",
+     "pick": 1.59
+    },
+    {
+     "name": "四之力",
+     "pick": 1.5
+    },
+    {
+     "name": "专属定制",
+     "pick": 1.42
+    }
+   ],
+   "builds": {
+    "8": {
+     "win": null,
+     "avg": 6.6,
+     "top4": 6.67,
+     "sample": 60,
+     "heroes": [
+      {
+       "name": "卢锡安",
+       "star": 2,
+       "pos": "1,1"
+      },
+      {
+       "name": "内瑟斯",
+       "star": 2,
+       "pos": "1,3"
+      },
+      {
+       "name": "加里奥",
+       "star": 2,
+       "pos": "1,2"
+      },
+      {
+       "name": "奎桑提",
+       "star": 2,
+       "pos": "1,7"
+      },
+      {
+       "name": "烬",
+       "star": 2,
+       "pos": "4,7"
+      },
+      {
+       "name": "梅尔",
+       "star": 2,
+       "pos": "4,1"
+      },
+      {
+       "name": "锤石",
+       "star": 2,
+       "pos": "1,5"
+      },
+      {
+       "name": "弗拉基米尔",
+       "star": 1,
+       "pos": "1,6"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "130",
+   "name": "天才玛尔扎哈",
+   "tier": "D",
+   "avg": 5.14,
+   "top4": 36.35,
+   "win": 5.49,
+   "sample": 729,
+   "traits": [
+    "天才",
+    "主宰",
+    "心之钢",
+    "一只怪乐团",
+    "作曲家"
+   ],
+   "heroes": [
+    {
+     "name": "玛尔扎哈",
+     "price": 3,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "拉露恩",
+     "price": 4,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": null
+    },
+    {
+     "name": "艾克",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "布隆",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "纳什男爵",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "拉克丝",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "妮蔻",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    }
+   ],
+   "items": {
+    "艾克": [
+     "冕卫",
+     "狂徒铠甲",
+     "石像鬼石板甲"
+    ],
+    "玛尔扎哈": [
+     "班克斯的魔法帽",
+     "强袭者的链枷",
+     "珠光护手"
+    ],
+    "拉露恩": [
+     "朔极之矛",
+     "莫雷洛秘典",
+     "虚空之杖"
+    ],
+    "纳什男爵": [
+     "汲取剑",
+     "斯特拉克的挑战护手",
+     "无尽之刃"
+    ]
+   }
+  },
+  {
+   "id": "148",
+   "name": "举高点，提伯斯！我看不到舞台",
+   "tier": "D",
+   "avg": 5.12,
+   "top4": 36.14,
+   "win": 5.42,
+   "sample": 166,
+   "traits": [
+    "离子火花",
+    "护卫",
+    "主唱",
+    "灵罗吉他",
+    "心之钢"
+   ],
+   "heroes": [
+    {
+     "name": "安妮",
+     "price": 2,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "提伯斯",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "格温",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "希瓦娜",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "阿萝拉",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "金克丝",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "奎桑提",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "伊莉丝",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    }
+   ],
+   "items": {
+    "安妮": [
+     "朔极之矛",
+     "珠光护手",
+     "海克斯科技枪刃"
+    ],
+    "提伯斯": [
+     "石像鬼石板甲",
+     "狂徒铠甲",
+     "振奋盔甲"
+    ],
+    "格温": [
+     "莫雷洛秘典",
+     "虚空之杖",
+     "珠光护手"
+    ],
+    "希瓦娜": [
+     "狂徒铠甲",
+     "石像鬼石板甲",
+     "圣盾使的誓约"
+    ]
+   }
+  },
+  {
+   "id": "136",
+   "name": "摇滚VN",
+   "tier": "D",
+   "avg": 5.28,
+   "top4": 34.16,
+   "win": 2.48,
+   "sample": 161,
+   "traits": [
+    "摇滚恶魔",
+    "五杀乐队",
+    "花式射手",
+    "主宰"
+   ],
+   "heroes": [
+    {
+     "name": "薇恩",
+     "price": 4,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": null
+    },
+    {
+     "name": "洛克",
+     "price": 4,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": null
+    },
+    {
+     "name": "派克",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": null
+    },
+    {
+     "name": "约里克",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": null
+    },
+    {
+     "name": "斯维因",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "卡蜜尔",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "韦鲁斯",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "纳尔",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "奥拉夫",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "炼狱偶像",
+     "price": 0,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    }
+   ],
+   "items": {
+    "薇恩": [
+     "鬼索的狂暴之刃",
+     "最后的轻语",
+     "无尽之刃"
+    ],
+    "约里克": [
+     "狂徒铠甲",
+     "日炎斗篷",
+     "石像鬼石板甲"
+    ],
+    "洛克": [
+     "离子火花",
+     "正义之手",
+     "珠光护手"
+    ],
+    "派克": [
+     "夜之锋刃",
+     "无尽之刃",
+     "汲取剑"
+    ]
+   }
+  },
+  {
+   "id": "146",
+   "name": "救生员值班中",
+   "tier": "D",
+   "avg": 5.36,
+   "top4": 31.85,
+   "win": 3.18,
+   "sample": 157,
+   "traits": [
+    "海之歌",
+    "法师",
+    "主唱",
+    "主宰"
+   ],
+   "heroes": [
+    {
+     "name": "雷克顿",
+     "price": 2,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "艾希",
+     "price": 2,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "扎克",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "格雷福斯",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "辛德拉",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "斯维因",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "佐伊",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "塔里克",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "沙滩流行乐器04-Bongos-邦戈鼓",
+     "price": 0,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "沙滩流行乐器02-Ukelele-尤克里里",
+     "price": 0,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    }
+   ],
+   "items": {
+    "雷克顿": [
+     "斯特拉克的挑战护手",
+     "正义之手",
+     "无尽之刃"
+    ],
+    "艾希": [
+     "红霸符",
+     "最后的轻语",
+     "鬼索的狂暴之刃"
+    ],
+    "扎克": [
+     "冕卫",
+     "狂徒铠甲",
+     "石像鬼石板甲"
+    ]
+   }
+  },
+  {
+   "id": "125",
+   "name": "赌妮蔻",
+   "tier": "D",
+   "avg": 5.5,
+   "top4": 31.5,
+   "win": 3.67,
+   "sample": 327,
+   "traits": [
+    "K/DA",
+    "护卫",
+    "天才",
+    "主宰",
+    "独立音乐人"
+   ],
+   "heroes": [
+    {
+     "name": "妮蔻",
+     "price": 1,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "萨勒芬妮",
+     "price": 2,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "古拉加斯",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "莉莉娅",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "阿卡丽",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "蕾欧娜",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "艾克",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "伊芙琳",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "卡莎",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    }
+   ],
+   "items": {
+    "古拉加斯": [
+     "石像鬼石板甲",
+     "冕卫",
+     "狂徒铠甲"
+    ],
+    "妮蔻": [
+     "强袭者的链枷",
+     "珠光护手",
+     "朔极之矛"
+    ],
+    "萨勒芬妮": [
+     "朔极之矛",
+     "莫雷洛秘典",
+     "虚空之杖"
+    ]
+   }
+  },
+  {
+   "id": "158",
+   "name": "编舞阿狸",
+   "tier": "D",
+   "avg": 5.63,
+   "top4": 28.09,
+   "win": 6.88,
+   "sample": 509,
+   "traits": [
+    "编舞师",
+    "法师",
+    "护卫",
+    "爵士乐",
+    "主唱",
+    "合成器浪潮",
+    "心之钢",
+    "R&B"
+   ],
+   "heroes": [
+    {
+     "name": "阿狸",
+     "price": 4,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": null
+    },
+    {
+     "name": "梅尔",
+     "price": 4,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": null
+    },
+    {
+     "name": "盖伦",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": null
+    },
+    {
+     "name": "蕾欧娜",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "斯维因",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "奎桑提",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "巴德",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "加里奥",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    }
+   ],
+   "items": {
+    "阿狸": [
+     "朔极之矛",
+     "珠光护手",
+     "班克斯的魔法帽"
+    ],
+    "梅尔": [
+     "朔极之矛",
+     "莫雷洛秘典",
+     "虚空之杖"
+    ],
+    "盖伦": [
+     "石像鬼石板甲",
+     "斯特拉克的挑战护手",
+     "冕卫"
+    ]
+   }
+  },
+  {
+   "id": "135",
+   "name": "K/DA阿狸",
+   "tier": "D",
+   "avg": 5.47,
+   "top4": 26.32,
+   "win": 15.79,
+   "sample": 19,
+   "traits": [
+    "K/DA",
+    "编舞师",
+    "护卫",
+    "合成器浪潮"
+   ],
+   "heroes": [
+    {
+     "name": "阿卡丽",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "蕾欧娜",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "阿狸",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "盖伦",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "伊芙琳",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "卡莎",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "古拉加斯",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "莉莉娅",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "妮蔻",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    }
+   ],
+   "items": {
+    "阿卡丽": [
+     "夜之锋刃",
+     "无尽之刃",
+     "正义之手"
+    ],
+    "蕾欧娜": [
+     "石像鬼石板甲",
+     "狂徒铠甲",
+     "振奋盔甲"
+    ],
+    "阿狸": [
+     "朔极之矛",
+     "班克斯的魔法帽",
+     "珠光护手"
+    ],
+    "伊芙琳": [
+     "莫雷洛秘典",
+     "虚空之杖"
+    ]
+   }
+  },
+  {
+   "id": "128",
+   "name": "赌德莱文",
+   "tier": "D",
+   "avg": 5.95,
+   "top4": 20.83,
+   "win": 4.17,
+   "sample": 96,
+   "traits": [
+    "花式射手",
+    "主宰",
+    "五杀乐队",
+    "大触打击乐",
+    "探戈"
+   ],
+   "heroes": [
+    {
+     "name": "德莱文",
+     "price": 3,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "卡莎",
+     "price": 3,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "布隆",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "崔斯特",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "约里克",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "古拉加斯",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "纳尔",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "奥拉夫",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    }
+   ],
+   "items": {
+    "德莱文": [
+     "朔极之矛",
+     "无尽之刃",
+     "最后的轻语"
+    ],
+    "布隆": [
+     "石像鬼石板甲",
+     "狂徒铠甲",
+     "冕卫"
+    ],
+    "卡莎": [
+     "海妖之怒",
+     "无尽之刃",
+     "鬼索的狂暴之刃"
+    ]
+   }
+  },
+  {
+   "id": "133",
+   "name": "兔兔牛牛",
+   "tier": "D",
+   "avg": 6.2,
+   "top4": 18.37,
+   "win": 2.04,
+   "sample": 49,
+   "traits": [
+    "摇滚恶魔",
+    "法师",
+    "非主流",
+    "爵士乐",
+    "迅击鼓手",
+    "主唱",
+    "R&B",
+    "节奏大师",
+    "乡村音乐"
+   ],
+   "heroes": [
+    {
+     "name": "阿萝拉",
+     "price": 4,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": null
+    },
+    {
+     "name": "洛克",
+     "price": 4,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": null
+    },
+    {
+     "name": "阿利斯塔",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": null
+    },
+    {
+     "name": "派克",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "芮尔",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "梅尔",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "斯维因",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "加里奥",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "巴德",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "炼狱偶像",
+     "price": 0,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    }
+   ],
+   "items": {
+    "阿萝拉": [
+     "莫雷洛秘典",
+     "虚空之杖",
+     "朔极之矛"
+    ],
+    "派克": [
+     "斯特拉克的挑战护手",
+     "汲取剑",
+     "夜之锋刃"
+    ],
+    "洛克": [
+     "正义之手",
+     "珠光护手",
+     "夜之锋刃"
+    ],
+    "阿利斯塔": [
+     "圣盾使的誓约",
+     "石像鬼石板甲",
+     "狂徒铠甲"
+    ]
+   }
+  },
+  {
+   "id": "147",
+   "name": "齿痕",
+   "tier": "D",
+   "avg": 6,
+   "top4": 17.5,
+   "win": 2.5,
+   "sample": 40,
+   "traits": [
+    "离子火花",
+    "主唱",
+    "法师",
+    "迪斯科",
+    "灵罗吉他"
+   ],
+   "heroes": [
+    {
+     "name": "伊莉丝",
+     "price": 1,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "希瓦娜",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": null
+    },
+    {
+     "name": "阿萝拉",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": null
+    },
+    {
+     "name": "格温",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "努努和威朗普",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "金克丝",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "提伯斯",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "斯维因",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "安妮",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    }
+   ],
+   "items": {
+    "伊莉丝": [
+     "正义之手",
+     "珠光护手",
+     "强袭者的链枷"
+    ],
+    "希瓦娜": [
+     "狂徒铠甲",
+     "石像鬼石板甲",
+     "振奋盔甲"
+    ],
+    "阿萝拉": [
+     "虚空之杖",
+     "朔极之矛",
+     "莫雷洛秘典"
+    ]
+   }
+  },
+  {
+   "id": "127",
+   "name": "赌EZ",
+   "tier": "D",
+   "avg": 6.5,
+   "top4": 10,
+   "win": 0,
+   "sample": 10,
+   "traits": [
+    "安可",
+    "心之钢",
+    "古典乐",
+    "护卫",
+    "爵士乐",
+    "主唱"
+   ],
+   "heroes": [
+    {
+     "name": "伊泽瑞尔",
+     "price": 2,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "卢锡安",
+     "price": 2,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "内瑟斯",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "烬",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "悠米",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "奎桑提",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "加里奥",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "瑟提",
+     "price": 1,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    }
+   ],
+   "items": {
+    "伊泽瑞尔": [
+     "无尽之刃",
+     "蓝霸符",
+     "锐利之刃"
+    ],
+    "卢锡安": [
+     "朔极之矛",
+     "最后的轻语",
+     "红霸符"
+    ],
+    "内瑟斯": [
+     "石像鬼石板甲",
+     "狂徒铠甲",
+     "冕卫"
+    ]
+   }
+  },
+  {
+   "id": "143",
+   "name": "我又蹦又唱",
+   "tier": "D",
+   "avg": 6.36,
+   "top4": 9.09,
+   "win": 9.09,
+   "sample": 11,
+   "traits": [
+    "K/DA",
+    "护卫",
+    "天才",
+    "主宰"
+   ],
+   "heroes": [
+    {
+     "name": "莉莉娅",
+     "price": 1,
+     "carry": true,
+     "subCarry": false,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "妮蔻",
+     "price": 1,
+     "carry": false,
+     "subCarry": true,
+     "core": true,
+     "star": 3
+    },
+    {
+     "name": "阿卡丽",
+     "price": 5,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "蕾欧娜",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "阿狸",
+     "price": 4,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "艾克",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "伊芙琳",
+     "price": 3,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    },
+    {
+     "name": "古拉加斯",
+     "price": 2,
+     "carry": false,
+     "subCarry": false,
+     "core": false,
+     "star": null
+    }
+   ],
+   "items": {
+    "莉莉娅": [
+     "汲取剑",
+     "大天使之杖",
+     "泰坦的坚决"
+    ],
+    "妮蔻": [
+     "莫雷洛秘典",
+     "虚空之杖",
+     "朔极之矛"
+    ],
+    "蕾欧娜": [
+     "狂徒铠甲",
+     "振奋盔甲",
+     "石像鬼石板甲"
+    ]
+   }
+  }
+ ],
+ "early": [
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "奥拉夫",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "纳尔",
+     1
+    ]
+   ],
+   "n": 6012,
+   "won": 4041.1,
+   "comps": {
+    "150": 69,
+    "138": 2752,
+    "153": 2566,
+    "134": 179,
+    "152": 446
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "塔里克",
+     1
+    ],
+    [
+     "奥拉夫",
+     1
+    ],
+    [
+     "纳尔",
+     1
+    ]
+   ],
+   "n": 4421,
+   "won": 2749.8,
+   "comps": {
+    "150": 66,
+    "138": 2123,
+    "153": 1764,
+    "134": 97,
+    "152": 371
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "古拉加斯",
+     1
+    ],
+    [
+     "奥拉夫",
+     1
+    ],
+    [
+     "纳尔",
+     1
+    ]
+   ],
+   "n": 47,
+   "won": 36.0,
+   "comps": {
+    "150": 47
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "伊莉丝",
+     2
+    ],
+    [
+     "吉格斯",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "瑟提",
+     1
+    ],
+    [
+     "芸阿娜",
+     1
+    ]
+   ],
+   "n": 64,
+   "won": 60.0,
+   "comps": {
+    "150": 64
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "卡特琳娜",
+     1
+    ],
+    [
+     "塔里克",
+     1
+    ],
+    [
+     "奥拉夫",
+     1
+    ],
+    [
+     "纳尔",
+     2
+    ]
+   ],
+   "n": 55,
+   "won": 41.0,
+   "comps": {
+    "150": 55
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "古拉加斯",
+     1
+    ],
+    [
+     "奥拉夫",
+     1
+    ],
+    [
+     "瑟提",
+     1
+    ],
+    [
+     "纳尔",
+     1
+    ]
+   ],
+   "n": 51,
+   "won": 30.0,
+   "comps": {
+    "150": 51
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "伊莉丝",
+     2
+    ],
+    [
+     "吉格斯",
+     1
+    ],
+    [
+     "奇亚娜",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "瑟提",
+     1
+    ],
+    [
+     "芸阿娜",
+     2
+    ]
+   ],
+   "n": 21,
+   "won": 13.0,
+   "comps": {
+    "150": 21
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "俄洛伊",
+     1
+    ],
+    [
+     "卡尔萨斯",
+     2
+    ],
+    [
+     "地狱偶像",
+     1
+    ],
+    [
+     "奥拉夫",
+     2
+    ],
+    [
+     "斯维因",
+     1
+    ],
+    [
+     "纳尔",
+     1
+    ],
+    [
+     "韦鲁斯",
+     1
+    ]
+   ],
+   "n": 13,
+   "won": 4.0,
+   "comps": {
+    "150": 13
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "古拉加斯",
+     2
+    ],
+    [
+     "奥拉夫",
+     1
+    ],
+    [
+     "斯维因",
+     1
+    ],
+    [
+     "瑟提",
+     1
+    ],
+    [
+     "纳尔",
+     1
+    ]
+   ],
+   "n": 13,
+   "won": 10.0,
+   "comps": {
+    "150": 13
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "俄洛伊",
+     1
+    ],
+    [
+     "艾希",
+     1
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ],
+    [
+     "雷克顿",
+     1
+    ]
+   ],
+   "n": 21150,
+   "won": 9314.5,
+   "comps": {
+    "156": 21150
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "塔里克",
+     2
+    ],
+    [
+     "艾希",
+     1
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ],
+    [
+     "雷克顿",
+     1
+    ]
+   ],
+   "n": 11162,
+   "won": 5751.8,
+   "comps": {
+    "156": 11162
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "俄洛伊",
+     1
+    ],
+    [
+     "塔里克",
+     2
+    ],
+    [
+     "艾希",
+     1
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 7973,
+   "won": 2560.9,
+   "comps": {
+    "156": 7973
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "俄洛伊",
+     1
+    ],
+    [
+     "塔里克",
+     2
+    ],
+    [
+     "艾希",
+     1
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ],
+    [
+     "雷克顿",
+     1
+    ]
+   ],
+   "n": 32746,
+   "won": 20675.6,
+   "comps": {
+    "156": 32725,
+    "149": 21
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "俄洛伊",
+     1
+    ],
+    [
+     "塔里克",
+     2
+    ],
+    [
+     "布隆",
+     1
+    ],
+    [
+     "艾希",
+     1
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 1512,
+   "won": 714.0,
+   "comps": {
+    "156": 1512
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "塔里克",
+     2
+    ],
+    [
+     "布隆",
+     1
+    ],
+    [
+     "艾希",
+     1
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ],
+    [
+     "雷克顿",
+     1
+    ]
+   ],
+   "n": 1351,
+   "won": 899.0,
+   "comps": {
+    "156": 1351
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "俄洛伊",
+     2
+    ],
+    [
+     "塔里克",
+     2
+    ],
+    [
+     "布隆",
+     1
+    ],
+    [
+     "艾希",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ],
+    [
+     "雷克顿",
+     2
+    ]
+   ],
+   "n": 49205,
+   "won": 34566.9,
+   "comps": {
+    "156": 49180,
+    "141": 25
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "俄洛伊",
+     2
+    ],
+    [
+     "塔里克",
+     3
+    ],
+    [
+     "布隆",
+     1
+    ],
+    [
+     "艾希",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ],
+    [
+     "雷克顿",
+     2
+    ]
+   ],
+   "n": 8054,
+   "won": 6460.9,
+   "comps": {
+    "156": 8054
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "俄洛伊",
+     2
+    ],
+    [
+     "塔里克",
+     2
+    ],
+    [
+     "巴德",
+     1
+    ],
+    [
+     "艾希",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ],
+    [
+     "雷克顿",
+     2
+    ]
+   ],
+   "n": 2401,
+   "won": 1568.1,
+   "comps": {
+    "156": 2401
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "内瑟斯",
+     1
+    ],
+    [
+     "凯南",
+     2
+    ],
+    [
+     "莉莉娅",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 20760,
+   "won": 7780.9,
+   "comps": {
+    "126": 19667,
+    "145": 1059,
+    "131": 34
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "内瑟斯",
+     1
+    ],
+    [
+     "凯南",
+     2
+    ],
+    [
+     "烈娜塔·戈拉斯克",
+     1
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 9898,
+   "won": 4295.9,
+   "comps": {
+    "126": 9630,
+    "145": 234,
+    "131": 34
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "内瑟斯",
+     1
+    ],
+    [
+     "烈娜塔·戈拉斯克",
+     1
+    ],
+    [
+     "莉莉娅",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 9333,
+   "won": 3492.3,
+   "comps": {
+    "126": 9316,
+    "131": 17
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "内瑟斯",
+     2
+    ],
+    [
+     "凯南",
+     2
+    ],
+    [
+     "莉莉娅",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ],
+    [
+     "贾克斯",
+     1
+    ]
+   ],
+   "n": 9269,
+   "won": 4405.6,
+   "comps": {
+    "126": 9269
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "内瑟斯",
+     2
+    ],
+    [
+     "凯南",
+     2
+    ],
+    [
+     "烈娜塔·戈拉斯克",
+     2
+    ],
+    [
+     "莉莉娅",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 8850,
+   "won": 3204.6,
+   "comps": {
+    "126": 8850
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "内瑟斯",
+     2
+    ],
+    [
+     "凯南",
+     2
+    ],
+    [
+     "奎桑提",
+     1
+    ],
+    [
+     "莉莉娅",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ]
+   ],
+   "n": 8020,
+   "won": 3675.7,
+   "comps": {
+    "126": 7589,
+    "145": 431
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "内瑟斯",
+     2
+    ],
+    [
+     "凯南",
+     3
+    ],
+    [
+     "奎桑提",
+     1
+    ],
+    [
+     "烈娜塔·戈拉斯克",
+     2
+    ],
+    [
+     "莉莉娅",
+     3
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ]
+   ],
+   "n": 9556,
+   "won": 7246.3,
+   "comps": {
+    "126": 9556
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "内瑟斯",
+     2
+    ],
+    [
+     "凯南",
+     2
+    ],
+    [
+     "奎桑提",
+     1
+    ],
+    [
+     "烈娜塔·戈拉斯克",
+     2
+    ],
+    [
+     "莉莉娅",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ]
+   ],
+   "n": 8813,
+   "won": 4855.1,
+   "comps": {
+    "126": 8813
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "内瑟斯",
+     2
+    ],
+    [
+     "凯南",
+     2
+    ],
+    [
+     "烈娜塔·戈拉斯克",
+     2
+    ],
+    [
+     "莉莉娅",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ],
+    [
+     "贾克斯",
+     2
+    ]
+   ],
+   "n": 8210,
+   "won": 4305.3,
+   "comps": {
+    "126": 8210
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "奥拉夫",
+     2
+    ],
+    [
+     "纳尔",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 1341,
+   "won": 695.0,
+   "comps": {
+    "138": 1341
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "奥拉夫",
+     2
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "纳尔",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 1423,
+   "won": 1039.9,
+   "comps": {
+    "138": 1374,
+    "134": 49
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "佛耶戈",
+     1
+    ],
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "奥拉夫",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "纳尔",
+     2
+    ]
+   ],
+   "n": 726,
+   "won": 425.0,
+   "comps": {
+    "138": 726
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "塔里克",
+     2
+    ],
+    [
+     "奥拉夫",
+     2
+    ],
+    [
+     "纳尔",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 445,
+   "won": 324.0,
+   "comps": {
+    "138": 445
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "佛耶戈",
+     1
+    ],
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "奥拉夫",
+     2
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "纳尔",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 230,
+   "won": 92.0,
+   "comps": {
+    "138": 230
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "佛耶戈",
+     1
+    ],
+    [
+     "凯隐",
+     1
+    ],
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "奥拉夫",
+     2
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "纳尔",
+     2
+    ]
+   ],
+   "n": 136,
+   "won": 54.0,
+   "comps": {
+    "138": 136
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "佛耶戈",
+     1
+    ],
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "奥拉夫",
+     2
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "纳尔",
+     2
+    ],
+    [
+     "莎弥拉",
+     1
+    ]
+   ],
+   "n": 107,
+   "won": 54.0,
+   "comps": {
+    "138": 107
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "伊莉丝",
+     1
+    ],
+    [
+     "吉格斯",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "芸阿娜",
+     1
+    ]
+   ],
+   "n": 2884,
+   "won": 1813.0,
+   "comps": {
+    "139": 2315,
+    "132": 569
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "伊莉丝",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "瑟提",
+     1
+    ],
+    [
+     "芸阿娜",
+     1
+    ]
+   ],
+   "n": 2844,
+   "won": 2082.1,
+   "comps": {
+    "139": 2271,
+    "149": 59,
+    "132": 514
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "伊莉丝",
+     1
+    ],
+    [
+     "奥拉夫",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "芸阿娜",
+     1
+    ]
+   ],
+   "n": 1233,
+   "won": 870.0,
+   "comps": {
+    "139": 1233
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "伊莉丝",
+     2
+    ],
+    [
+     "吉格斯",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "瑟提",
+     1
+    ],
+    [
+     "芸阿娜",
+     2
+    ]
+   ],
+   "n": 2214,
+   "won": 1771.0,
+   "comps": {
+    "139": 2214
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "伊莉丝",
+     2
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "拉克丝",
+     1
+    ],
+    [
+     "芸阿娜",
+     1
+    ],
+    [
+     "贝蕾亚",
+     1
+    ]
+   ],
+   "n": 1534,
+   "won": 1162.9,
+   "comps": {
+    "139": 1534
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "伊莉丝",
+     1
+    ],
+    [
+     "安妮",
+     2
+    ],
+    [
+     "拉克丝",
+     1
+    ],
+    [
+     "提伯斯",
+     1
+    ],
+    [
+     "芸阿娜",
+     1
+    ]
+   ],
+   "n": 892,
+   "won": 777.0,
+   "comps": {
+    "139": 892
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "伊莉丝",
+     2
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "拉克丝",
+     1
+    ],
+    [
+     "瑟提",
+     1
+    ],
+    [
+     "芸阿娜",
+     2
+    ],
+    [
+     "贝蕾亚",
+     1
+    ]
+   ],
+   "n": 441,
+   "won": 306.0,
+   "comps": {
+    "139": 441
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "伊莉丝",
+     2
+    ],
+    [
+     "吉格斯",
+     1
+    ],
+    [
+     "安妮",
+     2
+    ],
+    [
+     "拉克丝",
+     1
+    ],
+    [
+     "提伯斯",
+     1
+    ],
+    [
+     "芸阿娜",
+     2
+    ]
+   ],
+   "n": 253,
+   "won": 195.0,
+   "comps": {
+    "139": 253
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "伊莉丝",
+     2
+    ],
+    [
+     "吉格斯",
+     1
+    ],
+    [
+     "奥拉夫",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "瑟提",
+     1
+    ],
+    [
+     "芸阿娜",
+     2
+    ]
+   ],
+   "n": 234,
+   "won": 165.0,
+   "comps": {
+    "139": 234
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "伊莉丝",
+     1
+    ],
+    [
+     "凯隐",
+     1
+    ],
+    [
+     "卡特琳娜",
+     1
+    ],
+    [
+     "瑟提",
+     1
+    ]
+   ],
+   "n": 616,
+   "won": 361.0,
+   "comps": {
+    "159": 616
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "凯南",
+     1
+    ],
+    [
+     "凯隐",
+     1
+    ],
+    [
+     "奇亚娜",
+     1
+    ],
+    [
+     "赛娜",
+     1
+    ]
+   ],
+   "n": 731,
+   "won": 127.0,
+   "comps": {
+    "159": 601,
+    "151": 130
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "凯南",
+     1
+    ],
+    [
+     "凯隐",
+     1
+    ],
+    [
+     "奇亚娜",
+     1
+    ],
+    [
+     "艾克",
+     1
+    ]
+   ],
+   "n": 614,
+   "won": 101.0,
+   "comps": {
+    "159": 547,
+    "151": 67
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "凯南",
+     1
+    ],
+    [
+     "凯隐",
+     2
+    ],
+    [
+     "卡特琳娜",
+     2
+    ],
+    [
+     "奎桑提",
+     1
+    ],
+    [
+     "瑟提",
+     1
+    ]
+   ],
+   "n": 216,
+   "won": 131.0,
+   "comps": {
+    "159": 216
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "伊莉丝",
+     2
+    ],
+    [
+     "凯隐",
+     1
+    ],
+    [
+     "瑟提",
+     1
+    ],
+    [
+     "芸阿娜",
+     1
+    ],
+    [
+     "贝蕾亚",
+     1
+    ]
+   ],
+   "n": 201,
+   "won": 150.0,
+   "comps": {
+    "159": 201
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "凯南",
+     1
+    ],
+    [
+     "凯隐",
+     1
+    ],
+    [
+     "卡特琳娜",
+     1
+    ],
+    [
+     "奇亚娜",
+     1
+    ],
+    [
+     "艾克",
+     1
+    ]
+   ],
+   "n": 188,
+   "won": 42.0,
+   "comps": {
+    "159": 188
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "佛耶戈",
+     1
+    ],
+    [
+     "凯南",
+     1
+    ],
+    [
+     "凯隐",
+     1
+    ],
+    [
+     "卡特琳娜",
+     1
+    ],
+    [
+     "卡蜜尔",
+     1
+    ],
+    [
+     "奎桑提",
+     1
+    ]
+   ],
+   "n": 113,
+   "won": 29.0,
+   "comps": {
+    "159": 113
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "凯南",
+     1
+    ],
+    [
+     "凯隐",
+     1
+    ],
+    [
+     "卡特琳娜",
+     1
+    ],
+    [
+     "卡蜜尔",
+     1
+    ],
+    [
+     "奎桑提",
+     1
+    ],
+    [
+     "贝蕾亚",
+     1
+    ]
+   ],
+   "n": 99,
+   "won": 40.0,
+   "comps": {
+    "159": 99
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "佛耶戈",
+     1
+    ],
+    [
+     "凯南",
+     1
+    ],
+    [
+     "凯隐",
+     2
+    ],
+    [
+     "卡特琳娜",
+     1
+    ],
+    [
+     "奎桑提",
+     1
+    ],
+    [
+     "贝蕾亚",
+     1
+    ]
+   ],
+   "n": 98,
+   "won": 46.0,
+   "comps": {
+    "159": 98
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "奥拉夫",
+     2
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "纳尔",
+     1
+    ]
+   ],
+   "n": 52,
+   "won": 39.0,
+   "comps": {
+    "149": 52
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "伊莉丝",
+     1
+    ],
+    [
+     "吉格斯",
+     1
+    ],
+    [
+     "瑟提",
+     1
+    ],
+    [
+     "芸阿娜",
+     1
+    ]
+   ],
+   "n": 1764,
+   "won": 1037.0,
+   "comps": {
+    "149": 48,
+    "153": 1125,
+    "132": 416,
+    "134": 71,
+    "155": 104
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "伊莉丝",
+     1
+    ],
+    [
+     "吉格斯",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "瑟提",
+     2
+    ],
+    [
+     "芸阿娜",
+     1
+    ]
+   ],
+   "n": 69,
+   "won": 58.0,
+   "comps": {
+    "149": 69
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "伊莉丝",
+     2
+    ],
+    [
+     "可酷伯",
+     1
+    ],
+    [
+     "吉格斯",
+     2
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "芸阿娜",
+     1
+    ]
+   ],
+   "n": 231,
+   "won": 184.0,
+   "comps": {
+    "149": 24,
+    "132": 207
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "伊莉丝",
+     2
+    ],
+    [
+     "吉格斯",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "瑟提",
+     1
+    ],
+    [
+     "芸阿娜",
+     2
+    ],
+    [
+     "霞",
+     1
+    ]
+   ],
+   "n": 17,
+   "won": 12.0,
+   "comps": {
+    "149": 17
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "俄洛伊",
+     1
+    ],
+    [
+     "塔里克",
+     2
+    ],
+    [
+     "艾希",
+     1
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ],
+    [
+     "雷克顿",
+     1
+    ],
+    [
+     "霞",
+     1
+    ]
+   ],
+   "n": 12,
+   "won": 5.0,
+   "comps": {
+    "149": 12
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "伊莉丝",
+     1
+    ],
+    [
+     "加里奥",
+     1
+    ],
+    [
+     "卢锡安",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "芸阿娜",
+     2
+    ],
+    [
+     "霞",
+     1
+    ]
+   ],
+   "n": 9,
+   "won": 4.0,
+   "comps": {
+    "149": 9
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "伊莉丝",
+     1
+    ],
+    [
+     "吉格斯",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "瑟提",
+     1
+    ],
+    [
+     "芸阿娜",
+     1
+    ]
+   ],
+   "n": 1363,
+   "won": 1016.0,
+   "comps": {
+    "153": 623,
+    "132": 674,
+    "134": 66
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "伊莉丝",
+     1
+    ],
+    [
+     "吉格斯",
+     1
+    ],
+    [
+     "奥拉夫",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "芸阿娜",
+     1
+    ]
+   ],
+   "n": 613,
+   "won": 371.0,
+   "comps": {
+    "153": 613
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "伊莉丝",
+     1
+    ],
+    [
+     "可酷伯",
+     1
+    ],
+    [
+     "吉格斯",
+     2
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "芸阿娜",
+     1
+    ]
+   ],
+   "n": 472,
+   "won": 373.0,
+   "comps": {
+    "153": 443,
+    "134": 29
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "伊莉丝",
+     1
+    ],
+    [
+     "吉格斯",
+     1
+    ],
+    [
+     "奥拉夫",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "瑟提",
+     1
+    ],
+    [
+     "芸阿娜",
+     2
+    ]
+   ],
+   "n": 466,
+   "won": 263.0,
+   "comps": {
+    "153": 281,
+    "132": 185
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "伊莉丝",
+     1
+    ],
+    [
+     "可酷伯",
+     1
+    ],
+    [
+     "吉格斯",
+     2
+    ],
+    [
+     "奥拉夫",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "芸阿娜",
+     2
+    ]
+   ],
+   "n": 203,
+   "won": 132.0,
+   "comps": {
+    "153": 203
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "加里奥",
+     1
+    ],
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "奥拉夫",
+     2
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "斯维因",
+     1
+    ],
+    [
+     "纳尔",
+     1
+    ]
+   ],
+   "n": 128,
+   "won": 49.0,
+   "comps": {
+    "153": 128
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "伊莉丝",
+     1
+    ],
+    [
+     "吉格斯",
+     1
+    ],
+    [
+     "奥拉夫",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "芸阿娜",
+     2
+    ]
+   ],
+   "n": 265,
+   "won": 193.0,
+   "comps": {
+    "132": 265
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "伊莉丝",
+     1
+    ],
+    [
+     "塔里克",
+     2
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "艾希",
+     1
+    ],
+    [
+     "芸阿娜",
+     1
+    ],
+    [
+     "雷克顿",
+     1
+    ]
+   ],
+   "n": 163,
+   "won": 117.0,
+   "comps": {
+    "132": 163
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "伊莉丝",
+     2
+    ],
+    [
+     "吉格斯",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "布隆",
+     1
+    ],
+    [
+     "瑟提",
+     2
+    ],
+    [
+     "芸阿娜",
+     2
+    ]
+   ],
+   "n": 151,
+   "won": 92.0,
+   "comps": {
+    "132": 151
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "奥拉夫",
+     2
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 639,
+   "won": 318.0,
+   "comps": {
+    "157": 639
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "古拉加斯",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 195,
+   "won": 95.0,
+   "comps": {
+    "157": 195
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "塔里克",
+     2
+    ],
+    [
+     "奥拉夫",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 179,
+   "won": 92.0,
+   "comps": {
+    "157": 179
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "卡尔萨斯",
+     2
+    ],
+    [
+     "奥拉夫",
+     2
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "纳尔",
+     1
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 218,
+   "won": 151.0,
+   "comps": {
+    "157": 218
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "塔里克",
+     2
+    ],
+    [
+     "奥拉夫",
+     2
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 160,
+   "won": 78.0,
+   "comps": {
+    "157": 160
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "古拉加斯",
+     1
+    ],
+    [
+     "奥拉夫",
+     2
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 150,
+   "won": 70.0,
+   "comps": {
+    "157": 150
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "卡尔萨斯",
+     2
+    ],
+    [
+     "古拉加斯",
+     2
+    ],
+    [
+     "塔里克",
+     2
+    ],
+    [
+     "奥拉夫",
+     2
+    ],
+    [
+     "安妮",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ]
+   ],
+   "n": 743,
+   "won": 425.0,
+   "comps": {
+    "157": 743
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "卡尔萨斯",
+     2
+    ],
+    [
+     "古拉加斯",
+     2
+    ],
+    [
+     "奥拉夫",
+     2
+    ],
+    [
+     "安妮",
+     2
+    ],
+    [
+     "约里克",
+     1
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ]
+   ],
+   "n": 252,
+   "won": 185.0,
+   "comps": {
+    "157": 252
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "卡尔萨斯",
+     2
+    ],
+    [
+     "古拉加斯",
+     2
+    ],
+    [
+     "奥拉夫",
+     2
+    ],
+    [
+     "安妮",
+     2
+    ],
+    [
+     "布隆",
+     1
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ]
+   ],
+   "n": 205,
+   "won": 119.0,
+   "comps": {
+    "157": 205
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "可酷伯",
+     2
+    ],
+    [
+     "吉格斯",
+     2
+    ],
+    [
+     "璐璐",
+     1
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 4236,
+   "won": 1258.9,
+   "comps": {
+    "124": 4236
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "可酷伯",
+     2
+    ],
+    [
+     "吉格斯",
+     2
+    ],
+    [
+     "瑟提",
+     1
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 1832,
+   "won": 951.0,
+   "comps": {
+    "124": 1832
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "可酷伯",
+     2
+    ],
+    [
+     "吉格斯",
+     2
+    ],
+    [
+     "斯维因",
+     1
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 1569,
+   "won": 833.0,
+   "comps": {
+    "124": 1569
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "可酷伯",
+     2
+    ],
+    [
+     "吉格斯",
+     3
+    ],
+    [
+     "崔丝塔娜",
+     2
+    ],
+    [
+     "璐璐",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ]
+   ],
+   "n": 3469,
+   "won": 1827.1,
+   "comps": {
+    "124": 3469
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "可酷伯",
+     2
+    ],
+    [
+     "吉格斯",
+     2
+    ],
+    [
+     "崔丝塔娜",
+     1
+    ],
+    [
+     "璐璐",
+     1
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 2758,
+   "won": 1138.0,
+   "comps": {
+    "124": 2758
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "可酷伯",
+     2
+    ],
+    [
+     "吉格斯",
+     3
+    ],
+    [
+     "斯维因",
+     1
+    ],
+    [
+     "璐璐",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ]
+   ],
+   "n": 1062,
+   "won": 776.0,
+   "comps": {
+    "124": 1062
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "可酷伯",
+     3
+    ],
+    [
+     "吉格斯",
+     3
+    ],
+    [
+     "崔丝塔娜",
+     2
+    ],
+    [
+     "斯维因",
+     1
+    ],
+    [
+     "璐璐",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ]
+   ],
+   "n": 11638,
+   "won": 8984.5,
+   "comps": {
+    "124": 11638
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "可酷伯",
+     2
+    ],
+    [
+     "吉格斯",
+     2
+    ],
+    [
+     "崔丝塔娜",
+     2
+    ],
+    [
+     "斯维因",
+     1
+    ],
+    [
+     "璐璐",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ]
+   ],
+   "n": 1050,
+   "won": 601.0,
+   "comps": {
+    "124": 1050
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "可酷伯",
+     3
+    ],
+    [
+     "吉格斯",
+     3
+    ],
+    [
+     "崔丝塔娜",
+     2
+    ],
+    [
+     "瑟提",
+     2
+    ],
+    [
+     "璐璐",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ]
+   ],
+   "n": 1027,
+   "won": 723.0,
+   "comps": {
+    "124": 1027
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "伊莉丝",
+     1
+    ],
+    [
+     "塔里克",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "艾希",
+     1
+    ],
+    [
+     "芸阿娜",
+     1
+    ],
+    [
+     "雷克顿",
+     2
+    ]
+   ],
+   "n": 25,
+   "won": 19.0,
+   "comps": {
+    "134": 25
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "伊莉丝",
+     1
+    ],
+    [
+     "吉格斯",
+     1
+    ],
+    [
+     "奥拉夫",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "瑟提",
+     2
+    ],
+    [
+     "芸阿娜",
+     2
+    ]
+   ],
+   "n": 23,
+   "won": 6.0,
+   "comps": {
+    "134": 23
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "俄洛伊",
+     1
+    ],
+    [
+     "塔里克",
+     2
+    ],
+    [
+     "布隆",
+     1
+    ],
+    [
+     "艾希",
+     1
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ],
+    [
+     "雷克顿",
+     2
+    ]
+   ],
+   "n": 13,
+   "won": 6.0,
+   "comps": {
+    "134": 13
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "凯南",
+     2
+    ],
+    [
+     "凯南",
+     2
+    ],
+    [
+     "莉莉娅",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 358,
+   "won": 149.0,
+   "comps": {
+    "145": 358
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "内瑟斯",
+     2
+    ],
+    [
+     "凯南",
+     3
+    ],
+    [
+     "奎桑提",
+     1
+    ],
+    [
+     "莉莉娅",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ]
+   ],
+   "n": 658,
+   "won": 505.0,
+   "comps": {
+    "145": 658
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "内瑟斯",
+     2
+    ],
+    [
+     "凯南",
+     3
+    ],
+    [
+     "莉莉娅",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ],
+    [
+     "贾克斯",
+     1
+    ]
+   ],
+   "n": 576,
+   "won": 443.0,
+   "comps": {
+    "145": 576
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "内瑟斯",
+     2
+    ],
+    [
+     "凯南",
+     3
+    ],
+    [
+     "奎桑提",
+     1
+    ],
+    [
+     "烈娜塔·戈拉斯克",
+     2
+    ],
+    [
+     "莉莉娅",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ]
+   ],
+   "n": 265,
+   "won": 211.0,
+   "comps": {
+    "145": 251,
+    "131": 14
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "内瑟斯",
+     2
+    ],
+    [
+     "凯南",
+     3
+    ],
+    [
+     "烈娜塔·戈拉斯克",
+     2
+    ],
+    [
+     "莉莉娅",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ],
+    [
+     "贾克斯",
+     1
+    ]
+   ],
+   "n": 238,
+   "won": 190.0,
+   "comps": {
+    "145": 238
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "内瑟斯",
+     2
+    ],
+    [
+     "凯南",
+     3
+    ],
+    [
+     "奎桑提",
+     1
+    ],
+    [
+     "莉莉娅",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ],
+    [
+     "贾克斯",
+     2
+    ]
+   ],
+   "n": 54,
+   "won": 42.0,
+   "comps": {
+    "145": 54
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "伊泽瑞尔",
+     1
+    ],
+    [
+     "伊莉丝",
+     1
+    ],
+    [
+     "凯隐",
+     1
+    ],
+    [
+     "瑟提",
+     1
+    ]
+   ],
+   "n": 247,
+   "won": 125.0,
+   "comps": {
+    "155": 247
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "伊泽瑞尔",
+     1
+    ],
+    [
+     "凯隐",
+     1
+    ],
+    [
+     "瑟提",
+     1
+    ],
+    [
+     "雷克顿",
+     1
+    ]
+   ],
+   "n": 115,
+   "won": 55.0,
+   "comps": {
+    "155": 115
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "伊莉丝",
+     2
+    ],
+    [
+     "凯隐",
+     2
+    ],
+    [
+     "奎桑提",
+     1
+    ],
+    [
+     "瑟提",
+     3
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 87,
+   "won": 75.0,
+   "comps": {
+    "155": 87
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "伊莉丝",
+     1
+    ],
+    [
+     "吉格斯",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "瑟提",
+     1
+    ],
+    [
+     "芸阿娜",
+     2
+    ]
+   ],
+   "n": 71,
+   "won": 52.0,
+   "comps": {
+    "155": 71
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "伊泽瑞尔",
+     1
+    ],
+    [
+     "伊莉丝",
+     3
+    ],
+    [
+     "凯隐",
+     2
+    ],
+    [
+     "瑟提",
+     3
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ]
+   ],
+   "n": 66,
+   "won": 57.0,
+   "comps": {
+    "155": 66
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "伊泽瑞尔",
+     1
+    ],
+    [
+     "凯隐",
+     2
+    ],
+    [
+     "加里奥",
+     1
+    ],
+    [
+     "卢锡安",
+     1
+    ],
+    [
+     "奎桑提",
+     1
+    ],
+    [
+     "瑟提",
+     1
+    ]
+   ],
+   "n": 43,
+   "won": 16.0,
+   "comps": {
+    "155": 43
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "伊泽瑞尔",
+     1
+    ],
+    [
+     "伊莉丝",
+     2
+    ],
+    [
+     "凯隐",
+     2
+    ],
+    [
+     "奎桑提",
+     1
+    ],
+    [
+     "瑟提",
+     3
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ]
+   ],
+   "n": 34,
+   "won": 33.0,
+   "comps": {
+    "155": 34
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "伊泽瑞尔",
+     1
+    ],
+    [
+     "凯隐",
+     2
+    ],
+    [
+     "加里奥",
+     1
+    ],
+    [
+     "卡特琳娜",
+     1
+    ],
+    [
+     "卢锡安",
+     1
+    ],
+    [
+     "瑟提",
+     2
+    ]
+   ],
+   "n": 16,
+   "won": 7.0,
+   "comps": {
+    "155": 16
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "伊莉丝",
+     2
+    ],
+    [
+     "瑟提",
+     2
+    ],
+    [
+     "芸阿娜",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 89,
+   "won": 52.0,
+   "comps": {
+    "141": 89
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "伊莉丝",
+     2
+    ],
+    [
+     "吉格斯",
+     1
+    ],
+    [
+     "芸阿娜",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 35,
+   "won": 18.0,
+   "comps": {
+    "141": 35
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "伊莉丝",
+     1
+    ],
+    [
+     "吉格斯",
+     1
+    ],
+    [
+     "瑟提",
+     2
+    ],
+    [
+     "芸阿娜",
+     1
+    ]
+   ],
+   "n": 24,
+   "won": 17.0,
+   "comps": {
+    "141": 24
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "伊莉丝",
+     3
+    ],
+    [
+     "可酷伯",
+     2
+    ],
+    [
+     "吉格斯",
+     2
+    ],
+    [
+     "芸阿娜",
+     3
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ]
+   ],
+   "n": 64,
+   "won": 54.0,
+   "comps": {
+    "141": 64
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "伊莉丝",
+     2
+    ],
+    [
+     "可酷伯",
+     1
+    ],
+    [
+     "吉格斯",
+     2
+    ],
+    [
+     "芸阿娜",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 37,
+   "won": 21.0,
+   "comps": {
+    "141": 37
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "俄洛伊",
+     2
+    ],
+    [
+     "塔里克",
+     2
+    ],
+    [
+     "艾希",
+     1
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ],
+    [
+     "雷克顿",
+     1
+    ]
+   ],
+   "n": 24,
+   "won": 18.0,
+   "comps": {
+    "141": 24
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "俄洛伊",
+     2
+    ],
+    [
+     "塔里克",
+     3
+    ],
+    [
+     "布隆",
+     1
+    ],
+    [
+     "艾希",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ],
+    [
+     "雷克顿",
+     2
+    ]
+   ],
+   "n": 20,
+   "won": 18.0,
+   "comps": {
+    "141": 20
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "伊莉丝",
+     3
+    ],
+    [
+     "加里奥",
+     1
+    ],
+    [
+     "可酷伯",
+     2
+    ],
+    [
+     "吉格斯",
+     2
+    ],
+    [
+     "芸阿娜",
+     3
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ]
+   ],
+   "n": 10,
+   "won": 9.0,
+   "comps": {
+    "141": 10
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "奥拉夫",
+     1
+    ],
+    [
+     "布隆",
+     1
+    ],
+    [
+     "德莱文",
+     1
+    ],
+    [
+     "纳尔",
+     1
+    ]
+   ],
+   "n": 243,
+   "won": 153.0,
+   "comps": {
+    "152": 243
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "奥拉夫",
+     1
+    ],
+    [
+     "布隆",
+     1
+    ],
+    [
+     "德莱文",
+     1
+    ],
+    [
+     "纳尔",
+     1
+    ]
+   ],
+   "n": 264,
+   "won": 193.0,
+   "comps": {
+    "152": 264
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "奥拉夫",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "纳尔",
+     2
+    ],
+    [
+     "莎弥拉",
+     1
+    ]
+   ],
+   "n": 179,
+   "won": 135.0,
+   "comps": {
+    "152": 179
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "奥拉夫",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "德莱文",
+     1
+    ],
+    [
+     "纳尔",
+     1
+    ]
+   ],
+   "n": 146,
+   "won": 93.0,
+   "comps": {
+    "152": 146
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "卡尔萨斯",
+     1
+    ],
+    [
+     "奥拉夫",
+     2
+    ],
+    [
+     "布隆",
+     1
+    ],
+    [
+     "德莱文",
+     1
+    ],
+    [
+     "纳尔",
+     2
+    ],
+    [
+     "莎弥拉",
+     1
+    ]
+   ],
+   "n": 118,
+   "won": 62.0,
+   "comps": {
+    "152": 118
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "塔里克",
+     1
+    ],
+    [
+     "奥拉夫",
+     1
+    ],
+    [
+     "安妮",
+     1
+    ],
+    [
+     "布隆",
+     1
+    ],
+    [
+     "德莱文",
+     1
+    ],
+    [
+     "纳尔",
+     2
+    ]
+   ],
+   "n": 101,
+   "won": 44.0,
+   "comps": {
+    "152": 101
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "古拉加斯",
+     1
+    ],
+    [
+     "塔里克",
+     1
+    ],
+    [
+     "奥拉夫",
+     1
+    ],
+    [
+     "布隆",
+     1
+    ],
+    [
+     "德莱文",
+     1
+    ],
+    [
+     "纳尔",
+     1
+    ]
+   ],
+   "n": 75,
+   "won": 33.0,
+   "comps": {
+    "152": 75
+   }
+  },
+  {
+   "pop": 4,
+   "heroes": [
+    [
+     "凯南",
+     1
+    ],
+    [
+     "凯南",
+     1
+    ],
+    [
+     "奇亚娜",
+     1
+    ],
+    [
+     "赛娜",
+     1
+    ]
+   ],
+   "n": 76,
+   "won": 4.0,
+   "comps": {
+    "151": 76
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "凯南",
+     1
+    ],
+    [
+     "凯隐",
+     1
+    ],
+    [
+     "奇亚娜",
+     1
+    ],
+    [
+     "艾克",
+     1
+    ],
+    [
+     "赛娜",
+     1
+    ]
+   ],
+   "n": 46,
+   "won": 7.0,
+   "comps": {
+    "151": 46
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "凯南",
+     1
+    ],
+    [
+     "凯隐",
+     2
+    ],
+    [
+     "卡特琳娜",
+     1
+    ],
+    [
+     "奇亚娜",
+     1
+    ],
+    [
+     "艾克",
+     1
+    ]
+   ],
+   "n": 23,
+   "won": 3.0,
+   "comps": {
+    "151": 23
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "凯南",
+     1
+    ],
+    [
+     "奇亚娜",
+     1
+    ],
+    [
+     "奥拉夫",
+     1
+    ],
+    [
+     "艾克",
+     1
+    ],
+    [
+     "赛娜",
+     1
+    ]
+   ],
+   "n": 22,
+   "won": 13.0,
+   "comps": {
+    "151": 22
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "伊芙琳",
+     2
+    ],
+    [
+     "凯南",
+     2
+    ],
+    [
+     "古拉加斯",
+     2
+    ],
+    [
+     "奇亚娜",
+     2
+    ],
+    [
+     "艾克",
+     1
+    ],
+    [
+     "莎弥拉",
+     2
+    ]
+   ],
+   "n": 90,
+   "won": 49.0,
+   "comps": {
+    "151": 90
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "伊芙琳",
+     1
+    ],
+    [
+     "凯南",
+     2
+    ],
+    [
+     "古拉加斯",
+     2
+    ],
+    [
+     "奇亚娜",
+     2
+    ],
+    [
+     "奎桑提",
+     1
+    ],
+    [
+     "艾克",
+     1
+    ]
+   ],
+   "n": 88,
+   "won": 45.0,
+   "comps": {
+    "151": 88
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "伊芙琳",
+     1
+    ],
+    [
+     "凯南",
+     2
+    ],
+    [
+     "古拉加斯",
+     2
+    ],
+    [
+     "奇亚娜",
+     2
+    ],
+    [
+     "艾克",
+     1
+    ],
+    [
+     "莉莉娅",
+     2
+    ]
+   ],
+   "n": 37,
+   "won": 31.0,
+   "comps": {
+    "151": 37
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "内瑟斯",
+     2
+    ],
+    [
+     "凯南",
+     2
+    ],
+    [
+     "烈娜塔·戈拉斯克",
+     1
+    ],
+    [
+     "莉莉娅",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 23,
+   "won": 9.0,
+   "comps": {
+    "131": 23
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "内瑟斯",
+     2
+    ],
+    [
+     "凯南",
+     2
+    ],
+    [
+     "奎桑提",
+     1
+    ],
+    [
+     "莉莉娅",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 13,
+   "won": 7.0,
+   "comps": {
+    "131": 13
+   }
+  },
+  {
+   "pop": 5,
+   "heroes": [
+    [
+     "内瑟斯",
+     1
+    ],
+    [
+     "卡特琳娜",
+     1
+    ],
+    [
+     "烈娜塔·戈拉斯克",
+     1
+    ],
+    [
+     "莉莉娅",
+     1
+    ],
+    [
+     "莎弥拉",
+     1
+    ]
+   ],
+   "n": 12,
+   "won": 3.0,
+   "comps": {
+    "131": 12
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "内瑟斯",
+     2
+    ],
+    [
+     "凯南",
+     2
+    ],
+    [
+     "奎桑提",
+     1
+    ],
+    [
+     "烈娜塔·戈拉斯克",
+     2
+    ],
+    [
+     "莉莉娅",
+     2
+    ],
+    [
+     "萨勒芬妮",
+     1
+    ]
+   ],
+   "n": 21,
+   "won": 12.0,
+   "comps": {
+    "131": 21
+   }
+  },
+  {
+   "pop": 6,
+   "heroes": [
+    [
+     "内瑟斯",
+     2
+    ],
+    [
+     "凯南",
+     2
+    ],
+    [
+     "烈娜塔·戈拉斯克",
+     2
+    ],
+    [
+     "莉莉娅",
+     3
+    ],
+    [
+     "萨勒芬妮",
+     2
+    ],
+    [
+     "贾克斯",
+     2
+    ]
+   ],
+   "n": 11,
+   "won": 11.0,
+   "comps": {
+    "131": 11
+   }
+  }
+ ]
+}

@@ -1,0 +1,308 @@
+/* 金铲铲记阵容：记羁绊 · 预选阵容 · 来牌推荐（原推荐界面隐藏） */
+html.jcc-tracker-mode body > header,
+html.jcc-tracker-mode body > main,
+html.jcc-tracker-mode body > footer { display: none !important; }
+
+#tk-root {
+  --tk-accent: #e8b84a;
+  --tk-good: #5cc98a;
+  --tk-warn: #f0a04b;
+  --tk-bad: #ef6b6b;
+  --tk-blue: #6aa8ff;
+  min-height: 100vh;
+  padding: 22px clamp(16px, 3vw, 40px) 36px;
+  background: radial-gradient(1100px 420px at 12% -10%, #1e2637 0, transparent 70%), var(--bg);
+  color: var(--text);
+}
+#tk-root * { box-sizing: border-box; }
+#tk-root button { cursor: pointer; font: inherit; }
+#tk-root h1, #tk-root h2, #tk-root p { margin: 0; }
+
+.tk-top { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.tk-brand { display: flex; align-items: center; gap: 12px; }
+.tk-mark {
+  width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center;
+  color: #16130a; font-weight: 900; font-size: 21px;
+  background: linear-gradient(145deg, #ffd56a, #d79a20);
+  box-shadow: 0 6px 20px rgba(232, 184, 74, .18);
+}
+.tk-brand h1 { font-size: 23px; letter-spacing: .4px; color: #f3f5fa; }
+.tk-brand p { font-size: 12px; color: var(--muted); margin-top: 2px; }
+.tk-spacer { flex: 1; }
+.tk-status { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; color: var(--muted); white-space: nowrap; }
+.tk-status i { width: 8px; height: 8px; border-radius: 50%; background: #5b6070; display: inline-block; }
+.tk-status.on { color: var(--tk-good); }
+.tk-status.on i { background: var(--tk-good); box-shadow: 0 0 9px rgba(92, 201, 138, .7); }
+.tk-status.other { color: var(--tk-blue); }
+.tk-status.other i { background: var(--tk-blue); box-shadow: 0 0 9px rgba(106, 168, 255, .7); }
+
+.tk-btn {
+  border: 1px solid var(--line); background: #252935; color: var(--text);
+  border-radius: 9px; padding: 7px 14px; font-size: 13px; line-height: 1.3;
+  transition: border-color .15s, background .15s, opacity .15s;
+}
+.tk-btn:hover { border-color: #4a5163; background: #2b3040; }
+.tk-btn:disabled { opacity: .45; cursor: default; }
+.tk-primary { background: var(--tk-accent); border-color: #d9a93e; color: #1a1507; font-weight: 700; }
+.tk-primary:hover { background: #f2c55f; border-color: #e8b84a; }
+.tk-btn-sm { padding: 4px 9px; font-size: 12px; border-radius: 7px; }
+.tk-danger { color: var(--tk-bad); }
+
+.tk-meta {
+  display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center;
+  margin: 16px 0 14px; padding: 10px 14px; font-size: 12px; color: var(--muted);
+  background: rgba(27, 30, 39, .78); border: 1px solid var(--line); border-radius: 10px;
+}
+.tk-meta b { color: var(--text); font-size: 14px; margin-left: 3px; font-variant-numeric: tabular-nums; }
+.tk-meta .tk-meta-warn { color: var(--tk-warn); }
+.tk-meta .tk-meta-ok { color: var(--tk-good); }
+
+.tk-layout { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 14px; align-items: start; }
+@media (max-width: 1120px) { .tk-layout { grid-template-columns: minmax(0, 1fr); } }
+
+.tk-panel { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; min-width: 0; }
+.tk-panel-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+.tk-panel-head h2 { font-size: 16px; margin: 0 0 3px; }
+.tk-panel-head p { font-size: 12px; color: var(--muted); }
+
+.tk-targets { display: flex; flex-direction: column; gap: 8px; }
+.tk-empty {
+  border: 1px dashed #3a4052; border-radius: 10px; padding: 26px 16px; text-align: center; color: var(--muted);
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+}
+.tk-empty b { color: var(--text); font-size: 15px; }
+.tk-empty .tk-btn { margin-top: 4px; }
+
+.tk-target {
+  display: grid; align-items: center; gap: 6px 10px;
+  grid-template-columns: minmax(138px, 1.4fr) 58px 56px 62px 74px 88px 70px 26px;
+  padding: 10px 10px; border-radius: 10px; border: 1px solid #2b3140;
+  background: linear-gradient(100deg, #202432, #1c202b);
+  font-variant-numeric: tabular-nums;
+}
+.tk-target:hover { border-color: #3d465b; }
+.tk-name { display: flex; align-items: center; gap: 9px; min-width: 0; }
+.tk-name img { width: 38px; height: 38px; border-radius: 8px; object-fit: cover; background: #2b3040; flex: none; }
+.tk-name strong { display: block; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tk-name small { display: block; font-size: 11px; color: var(--muted); margin-top: 1px; }
+.tk-cost { display: inline-block; min-width: 34px; font-size: 11px; text-align: center; padding: 1px 5px; border-radius: 4px; font-weight: 600; }
+.tk-cost-1 { background: #39404e; color: #c2cad8; }
+.tk-cost-2 { background: #1f4e3c; color: #6fdc9e; }
+.tk-cost-3 { background: #1c3e60; color: #75bbff; }
+.tk-cost-4 { background: #4a276b; color: #d09cff; }
+.tk-cost-5 { background: #63381f; color: #ffb06a; }
+
+.tk-metric { min-width: 0; }
+.tk-metric small { display: block; font-size: 11px; color: var(--muted); white-space: nowrap; }
+.tk-metric b { display: block; font-size: 20px; line-height: 1.15; color: var(--text); }
+.tk-metric.tk-small b { font-size: 14px; padding-top: 5px; }
+.tk-metric.tk-rem b { color: var(--tk-accent); font-size: 24px; }
+.tk-metric.tk-prob b { font-size: 15px; color: var(--tk-good); padding-top: 4px; }
+.tk-metric.tk-gap b { font-size: 17px; }
+.tk-own-wrap { display: flex; align-items: center; gap: 4px; }
+.tk-own-wrap b { font-size: 20px; min-width: 20px; text-align: center; }
+.tk-stepper { display: flex; flex-direction: column; gap: 1px; }
+.tk-stepper button {
+  border: 1px solid #343b4c; background: #262b38; color: #c8cfdd; border-radius: 4px;
+  width: 18px; height: 15px; font-size: 11px; line-height: 1; padding: 0;
+}
+.tk-stepper button:hover { background: #323a4c; }
+.tk-remove { border: 0; background: transparent; color: #6f7587; font-size: 18px; line-height: 1; padding: 2px 3px; }
+.tk-remove:hover { color: var(--tk-bad); }
+
+@media (max-width: 1380px) {
+  .tk-target { grid-template-columns: minmax(120px, 1.4fr) 50px 54px 58px 64px 78px 62px 24px; gap: 4px 6px; padding: 9px 7px; }
+  .tk-metric b { font-size: 17px; }
+  .tk-metric.tk-rem b { font-size: 20px; }
+  .tk-target .tk-hide-narrow { display: none; }
+}
+@media (max-width: 900px) {
+  .tk-target { grid-template-columns: minmax(120px, 1.6fr) 52px 60px 72px 24px; }
+  .tk-target .tk-hide-mobile, .tk-target .tk-stepper { display: none; }
+  .tk-metric.tk-gap b { font-size: 14px; }
+}
+
+.tk-scouts { display: flex; flex-direction: column; gap: 8px; max-height: 530px; overflow: auto; padding-right: 2px; }
+.tk-scout { border: 1px solid #2c3342; border-radius: 9px; padding: 8px 10px; background: #1e222d; }
+.tk-scout-head { display: flex; align-items: baseline; gap: 7px; font-size: 12px; }
+.tk-scout-head b { color: var(--text); }
+.tk-scout-head small { color: var(--muted); }
+.tk-scout-head .tk-scout-del { margin-left: auto; border: 0; background: transparent; color: #72798b; font-size: 15px; padding: 0 2px; }
+.tk-scout-head .tk-scout-del:hover { color: var(--tk-bad); }
+.tk-chipline { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
+.tk-chip { font-size: 11px; padding: 1px 6px; border-radius: 4px; background: #2a3140; color: #cfd6e4; white-space: nowrap; }
+.tk-chip b { color: var(--tk-accent); margin-left: 2px; }
+.tk-scout-unknown { margin-top: 5px; font-size: 11px; color: var(--tk-warn); }
+.tk-note { font-size: 11px; color: var(--muted); margin-top: 9px; line-height: 1.55; }
+.tk-note kbd { font-size: 10px; border: 1px solid #3a4154; border-radius: 3px; padding: 0 4px; background: #242936; color: #cad1df; }
+
+.tk-foot { font-size: 11px; color: var(--muted); margin-top: 14px; line-height: 1.6; }
+.tk-foot b { color: #aeb5c5; font-weight: normal; }
+
+/* 添加目标牌弹层 */
+.tk-modal { position: fixed; inset: 0; z-index: 99; background: rgba(4, 6, 10, .72); display: flex; align-items: center; justify-content: center; padding: 20px; }
+.tk-modal[hidden] { display: none; }
+.tk-dialog {
+  width: min(920px, 96vw); max-height: 88vh; display: flex; flex-direction: column;
+  background: #191c25; border: 1px solid #343b4e; border-radius: 14px; padding: 16px; box-shadow: 0 24px 70px rgba(0,0,0,.55);
+}
+.tk-dialog-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+.tk-dialog-head h2 { font-size: 17px; }
+.tk-x { border: 0; background: transparent; color: var(--muted); font-size: 24px; line-height: 1; padding: 0 5px; }
+.tk-x:hover { color: var(--text); }
+.tk-import { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 8px; }
+.tk-import select { flex: 1; min-width: 240px; }
+.tk-search { width: 100%; margin: 2px 0 9px; }
+.tk-picker-list { overflow: auto; flex: 1; min-height: 100px; padding-right: 3px; }
+.tk-pick-group { margin-bottom: 10px; }
+.tk-pick-cost { font-size: 12px; color: var(--muted); margin: 8px 0 5px; }
+.tk-pick-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(106px, 1fr)); gap: 5px; }
+.tk-pick { text-align: left; border: 1px solid #2f3646; background: #222733; border-radius: 7px; padding: 5px 8px; font-size: 12px; color: #cdd4e2; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.tk-pick:hover { border-color: #56617b; }
+.tk-pick.on { border-color: var(--tk-accent); color: #f4d582; background: #2e2c21; }
+.tk-pick.on::before { content: "✓ "; color: var(--tk-accent); }
+.tk-dialog-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px; font-size: 12px; color: var(--muted); }
+
+#tk-root input, #tk-root select {
+  font: inherit; color: var(--text); background: #252935; border: 1px solid var(--line); border-radius: 7px; padding: 7px 10px;
+}
+#tk-root input:focus, #tk-root select:focus { outline: 1px solid #6f83ae; }
+
+.tk-scout-empty { padding: 14px 10px; border: 1px dashed #343b4e; border-radius: 8px; color: var(--muted); font-size: 12px; line-height: 1.6; }
+.tk-source { margin-top: 9px; font-size: 11px; color: #757c8f; word-break: break-all; }
+
+/* 我的棋子（实时识别） */
+.tk-col { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.tk-live-tag { font-size: 11px; font-weight: normal; color: var(--tk-good); border: 1px solid #2c5a47; background: #143126; border-radius: 4px; padding: 1px 5px; margin-left: 6px; vertical-align: 2px; }
+.tk-mine-summary { font-size: 12px; color: var(--muted); white-space: nowrap; }
+.tk-mine { display: grid; grid-template-columns: repeat(auto-fill, minmax(235px, 1fr)); gap: 7px; }
+.tk-minecard {
+  display: flex; align-items: center; gap: 8px; min-width: 0; text-align: left; color: var(--text);
+  background: #1e222d; border: 1px solid #2c3342; border-radius: 9px; padding: 7px 9px;
+}
+.tk-minecard:hover { border-color: #55617a; background: #222837; }
+.tk-minecard.on { border-color: #6b5a2c; background: #27241b; }
+.tk-minecard img { width: 32px; height: 32px; border-radius: 7px; object-fit: cover; flex: none; background: #2b3040; }
+.tk-mine-name { flex: 1; min-width: 0; }
+.tk-mine-name strong { display: block; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tk-mine-name small { display: block; font-size: 11px; color: var(--muted); white-space: nowrap; }
+.tk-mine-rem { flex: none; text-align: right; min-width: 38px; }
+.tk-mine-rem small { display: block; font-size: 10px; color: var(--muted); }
+.tk-mine-rem b { display: block; font-size: 19px; line-height: 1.15; color: var(--tk-accent); font-variant-numeric: tabular-nums; }
+.tk-mine-add { flex: none; font-size: 10px; color: #7d89a2; white-space: nowrap; }
+.tk-minecard.on .tk-mine-add { color: var(--tk-accent); }
+.tk-minecard:hover .tk-mine-add { color: var(--tk-blue); }
+
+.tk-mine-foot { margin: 8px 0 0; font-size: 11px; color: var(--muted); }
+.tk-minecard.unsure { border-style: dashed; opacity: .82; }
+.tk-minecard.unsure .tk-mine-name strong { color: #c9cfdf; }
+
+/* 右侧玩家：已识别 / 未识别 */
+.tk-players-title { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin: 2px 0 5px; font-size: 12px; color: #aab1c2; }
+.tk-players-title span { font-size: 10px; color: var(--muted); font-weight: normal; }
+.tk-players { display: flex; flex-direction: column; gap: 3px; margin-bottom: 10px; max-height: 250px; overflow: auto; }
+.tk-player { display: flex; align-items: center; gap: 6px; min-width: 0; font-size: 12px; padding: 3px 6px; border-radius: 6px; background: #1c202b; }
+.tk-player-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #c9d0de; }
+.tk-player-tag { flex: none; font-size: 10px; padding: 1px 5px; border-radius: 4px; background: #2a2f3d; color: #8b90a0; }
+.tk-player.ok .tk-player-tag { background: #153c2a; color: #78dc9c; }
+.tk-player.dead .tk-player-tag { background: #3a2626; color: #d99292; }
+.tk-player.dead .tk-player-name { color: #737a8c; }
+.tk-players-empty { font-size: 11px; color: var(--muted); border: 1px dashed #343b4e; border-radius: 8px; padding: 8px; margin-bottom: 10px; line-height: 1.5; }
+
+/* 数据日志（调试） */
+.tk-debug-dialog { width: min(1100px, 96vw); height: 88vh; max-height: 88vh; }
+.tk-debug-note { font-size: 12px; color: var(--muted); margin-bottom: 8px; line-height: 1.6; }
+.tk-debug-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+.tk-debug-info { font-size: 12px; color: var(--muted); margin-left: 4px; }
+.tk-debug-pre {
+  flex: 1; overflow: auto; margin: 0; padding: 10px 12px; border-radius: 8px;
+  background: #11141a; border: 1px solid #2c3342; color: #cdd5e4;
+  font: 12px/1.5 Consolas, "Cascadia Mono", monospace; white-space: pre-wrap; word-break: break-word;
+}
+
+/* 本局自动关注的棋子 */
+.tk-auto { display: inline-block; font-size: 10px; font-weight: normal; color: var(--tk-blue); border: 1px solid #2f4a73; background: #16233a; border-radius: 4px; padding: 0 4px; margin-left: 4px; vertical-align: 2px; }
+.tk-mine-side { display: flex; flex-direction: column; align-items: flex-end; gap: 5px; }
+#tk-root .tk-auto-toggle { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; color: var(--muted); white-space: nowrap; cursor: pointer; }
+#tk-root .tk-auto-toggle input { width: 14px; height: 14px; padding: 0; margin: 0; accent-color: var(--tk-accent); }
+
+/* 没认出来在看谁的观察：灰掉，不进剩余 */
+.tk-scout.loose { opacity: .55; }
+.tk-scout-loose-note { font-size: 11px; color: var(--muted); margin: 6px 0 0; line-height: 1.5; }
+
+.tk-head-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+.tk-field { display: inline-block; font-size: 10px; font-weight: normal; color: #8fe3b0; border: 1px solid #2e5b45; background: #153223; border-radius: 4px; padding: 0 4px; margin-left: 4px; vertical-align: 2px; }
+
+/* 羁绊 / 预估阵容 */
+.tk-player { flex-wrap: wrap; }
+.tk-player-traits { flex-basis: 100%; font-size: 11px; color: #9aa7c0; padding-left: 2px; line-height: 1.4; }
+.tk-player-est { color: var(--tk-accent); }
+.tk-player-win { flex: none; font-size: 11px; color: var(--tk-accent); margin-left: 6px; }
+.tk-player-win.unknown { color: var(--muted); }
+.tk-scout-row { display: flex; align-items: center; gap: 8px; margin: 6px 0 8px; }
+.tk-scout-traits { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.tk-tchip { font-size: 10px; padding: 1px 5px; border-radius: 4px; background: #202838; color: #b7c4dd; border: 1px solid #2c3a54; }
+.tk-tchip b { color: #e8eefc; }
+.tk-est { font-size: 11px; color: var(--tk-accent); margin-left: 4px; }
+
+/* 常用阵容 · 预选 + 来牌推荐 */
+.tk-fav-rec { margin: 2px 0 10px; }
+.tk-fav-hint { color: #8b90a0; font-size: 12px; padding: 2px 0 6px; }
+.tk-fav-top { display: flex; align-items: baseline; gap: 10px; font-size: 15px; }
+.tk-fav-top b { color: var(--tk-accent, #ffd166); }
+.tk-fav-score { color: #78dc9c; font-size: 12px; }
+.tk-fav-why, .tk-fav-rest { color: #9aa7c0; font-size: 12px; margin-top: 4px; line-height: 1.5; }
+.tk-fav-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 4px 10px; max-height: 190px; overflow: auto; padding: 4px 2px 2px; }
+.tk-fav-item { display: flex; align-items: center; gap: 6px; font-size: 12px; color: #c7cddb; padding: 3px 6px; border-radius: 6px; cursor: pointer; white-space: nowrap; overflow: hidden; }
+.tk-fav-item:hover { background: rgba(255,255,255,0.06); }
+.tk-fav-item.on { background: rgba(255,209,102,0.12); color: #ffe8b0; }
+.tk-fav-item span { overflow: hidden; text-overflow: ellipsis; }
+.tk-fav-item em { font-style: normal; color: #7f8798; font-size: 10px; margin-left: auto; flex: none; }
+.tk-fav-item input { accent-color: #ffd166; margin: 0; flex: none; }
+#tk-mine-panel { display: none !important; }   /* 关注牌/记牌器面板：关掉不显示 */
+.tk-fav-heroes { color: #c7cddb; font-size: 12px; margin-top: 4px; line-height: 1.6; }
+.tk-fav-heroes span.hit { color: #ffd166; font-weight: bold; }
+
+/* ===== 常用阵容：行式预览（头像+装备）+ 选择器 ===== */
+#tk-fav-list[hidden], #tk-fav-picker[hidden], #tk-fav-rec[hidden], #tk-fav-add[hidden], #tk-fav-done[hidden], #tk-fav-clear[hidden] { display: none !important; }
+.tk-fav-list { display: block; max-height: none; overflow: visible; padding: 0; }
+.tk-fav-picker { margin-top: 4px; }
+.tk-comp-list { max-height: 560px; overflow: auto; padding-right: 4px; }
+.tk-comp-row { border: 1px solid #2c3547; border-radius: 10px; padding: 8px 10px 9px; margin: 0 0 8px; background: #151b29; }
+.tk-comp-row.on { border-color: rgba(255, 209, 102, 0.55); background: #192032; }
+.tk-comp-head { display: flex; align-items: center; gap: 8px; margin-bottom: 7px; flex-wrap: wrap; }
+.tk-comp-name { color: #ffe8b0; font-size: 14px; font-weight: 700; }
+.tk-comp-tier { background: #3a2f18; color: #ffd166; border-radius: 4px; padding: 0 6px; font-size: 11px; line-height: 17px; }
+.tk-comp-stat { color: #8b93a6; font-size: 11px; }
+.tk-comp-sp { flex: 1; }
+.tk-comp-del, .tk-comp-pick { border: 1px solid #3a4358; background: #222a3b; color: #c7cddb; border-radius: 6px; padding: 2px 10px; font-size: 12px; cursor: pointer; flex: none; }
+.tk-comp-del:hover { border-color: #d98a8a; color: #ffb3b3; }
+.tk-comp-pick:hover { border-color: #ffd166; color: #ffe8b0; }
+.tk-comp-pick.on { background: #153c2a; border-color: #2a6b4a; color: #78dc9c; }
+.tk-comp-heroes { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: flex-start; }
+.tk-hi { width: 56px; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.tk-hi-face { width: 46px; height: 46px; }
+.tk-hi-img { width: 46px; height: 46px; border-radius: 8px; border: 1px solid #3a4358; object-fit: cover; display: block; background: #222a3b; }
+.tk-hi-ph { width: 46px; height: 46px; border-radius: 8px; border: 1px solid #3a4358; background: #222a3b; display: flex; align-items: center; justify-content: center; font-size: 18px; color: #aab2c4; }
+.tk-hi-name { font-size: 11px; line-height: 14px; color: #aeb6c8; max-width: 56px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: center; }
+.tk-hi-items { display: flex; justify-content: center; gap: 2px; margin-top: 1px; height: 18px; }
+.tk-hi-item { width: 17px; height: 17px; border-radius: 4px; border: 1px solid #39445c; background: #222a3b; object-fit: cover; display: block; }
+.tk-fav-addrow { margin-top: 2px; }
+.tk-fav-addbtn { width: 100%; border: 1px dashed #3a4560 !important; background: transparent !important; color: #ffd166 !important; padding: 9px 0; border-radius: 10px; font-size: 13px; cursor: pointer; }
+.tk-fav-addbtn:hover { background: rgba(255, 209, 102, 0.08) !important; }
+
+/* ===== 选择器工具条：搜索/筛选/回到置顶 + 置顶动画 ===== */
+.tk-comp-list { position: relative; }
+.tk-fav-tools { display: flex; align-items: center; gap: 8px; margin: 2px 0 10px; flex-wrap: wrap; }
+.tk-fav-q { flex: 1 1 220px; min-width: 180px; background: #121826; border: 1px solid #333d52; color: #e6e9f2; border-radius: 8px; padding: 6px 10px; font-size: 12px; outline: none; }
+.tk-fav-q:focus { border-color: #ffd166; }
+.tk-fav-q::placeholder { color: #6b748a; }
+.tk-fav-sel { background: #121826; border: 1px solid #333d52; color: #c7cddb; border-radius: 8px; padding: 5px 8px; font-size: 12px; max-width: 180px; }
+.tk-fav-count { color: #8b93a6; font-size: 12px; margin-left: auto; }
+.tk-fav-topbtn { flex: none; }
+@keyframes tkPin { 0% { transform: translateY(-10px) scale(0.985); box-shadow: 0 0 0 2px #ffd166, 0 6px 18px rgba(255, 209, 102, 0.25); background: #2b2a1c; } 100% { transform: none; box-shadow: 0 0 0 0 rgba(255, 209, 102, 0); } }
+.tk-comp-row.tk-pin { animation: tkPin 0.6s ease-out; }
+
+/* 记阵容模式：旧记牌器残留（对手已确认统计/对手快照）隐藏 */
+#tk-scout-summary, #tk-scouts, #tk-clear-scouts { display: none !important; }
+.tk-fav-warn { color: #ffb454; font-size: 12px; margin-top: 4px; line-height: 1.5; }

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>金铲铲记阵容</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="tracker.css">
+</head>
+<body>
+<header>
+  <h1>金铲铲记阵容</h1>
+  <div id="dataBadge" class="badge">读取数据中…</div>
+  <button id="btnUpdate" class="ghost" title="从数据站拉取最新补丁统计">更新数据</button>
+  <div id="banner" class="banner hidden"></div>
+</header>
+
+<main>
+  <!-- 左栏：画面与识别 -->
+  <section class="col" id="colCapture">
+    <div class="card">
+      <h2>画面来源</h2>
+      <div class="row wrap">
+        <button id="btnLive" class="primary">连接游戏窗口（实时）</button>
+        <button id="btnStop" class="ghost hidden">停止</button>
+        <button id="btnPip" class="ghost" title="开一个置顶小窗，盖在全屏的游戏上面显示推荐，不用切出来看。可以拖动、拉大小">悬浮到游戏上</button>
+        <label id="ovBox" class="small hidden" title="盖在游戏上的透明小窗：鼠标点得穿，只在游戏里显示。商店里值得买的牌也会贴一小条">游戏上的小窗
+          <select id="ovPos"><option value="tl">左上角</option><option value="bl">左下角</option><option value="off">不显示</option></select></label>
+        <label title="校准用：实时识别时每 3 秒左右存一张整屏画面，只存本机；屏幕上弹出的消息也会被存进去"><input type="checkbox" id="keepFrames"> 存整屏画面</label>
+        <button id="btnPack" class="ghost" title="把存下来的对局画面遮掉名字和聊天，压成一个 zip。不会自动上传">打包数据</button>
+      </div>
+      <div id="packOut" class="small muted status"></div>
+      <div id="liveState" class="live off">还没连上游戏画面</div>
+      <div id="drop" class="drop">
+        <canvas id="preview"></canvas>
+        <div id="dropHint">截图 / 实时画面会显示在这里<br><small>点识别框可以校准“金币”“血量”的位置</small></div>
+      </div>
+      <div id="calibMenu" class="calib hidden"></div>
+      <div id="ocrStatus" class="small muted status">识别引擎检查中…</div>
+      <details class="small more">
+        <summary>截图、识别间隔、采集训练图</summary>
+        <p class="hint">可以直接 <b>Ctrl+V 粘贴</b>截图（Win+Shift+S 截完直接粘贴），或把图片拖进来。</p>
+        <div class="row wrap">
+          <label class="ghost filebtn">选择截图<input id="fileInput" type="file" accept="image/*" hidden></label>
+          <label>识别间隔 <select id="interval" title="实时识别间隔">
+            <option value="0.1">尽快（推荐）</option>
+            <option value="1">每 1 秒</option>
+            <option value="2">每 2 秒</option>
+            <option value="3">每 3 秒</option>
+            <option value="5">每 5 秒</option>
+          </select></label>
+          <label><input type="checkbox" id="showBoxes" checked> 显示识别框</label>
+        </div>
+        <div class="row wrap">
+          <label title="买牌那一刻，备战席上新出现的棋子就是刚买的那张，自动存成训练图"><input type="checkbox" id="collect"> 采集训练图</label>
+          <label class="ghost filebtn" title="自己录的对局，从头自动看一遍">用录像采集<input id="videoInput" type="file" accept="video/*" hidden></label>
+          <span id="collectOut" class="muted"></span>
+        </div>
+      </details>
+      <details id="friendBox" class="small more">
+        <summary>让朋友帮忙采集</summary>
+        <p class="hint">做一份采集版发给朋友：他们打完点“打包数据”，把 zip 传到你的链接或者直接发给你。你收到后拖到 <b>导入数据.bat</b> 上就收进来了。</p>
+        <div class="row">
+          <input id="friendLink" placeholder="上传链接（可不填）：网盘“收集文件”的 https:// 网址">
+          <button id="btnFriend" class="ghost">做一份给朋友</button>
+        </div>
+        <div id="friendOut" class="muted"></div>
+      </details>
+    </div>
+
+    <div class="card">
+      <h2>当前局面 <small class="muted">识别结果可手动改</small></h2>
+      <div class="grid-state">
+        <label>阶段<input id="fStage" placeholder="3-2"></label>
+        <label>等级<input id="fLevel" type="number" min="1" max="11"></label>
+        <label>经验<span class="pair"><input id="fXp" type="number" min="0">/<input id="fXpNeed" type="number" min="0"></span></label>
+        <label>金币<input id="fGold" type="number" min="0"></label>
+        <label>血量<input id="fHp" type="number" min="0" max="100"></label>
+        <label>连胜/连败
+          <select id="fStreak">
+            <option value="0">无</option>
+            <option value="2">连胜 2</option><option value="3">连胜 3-4</option><option value="5">连胜 5+</option>
+            <option value="-2">连败 2</option><option value="-3">连败 3-4</option><option value="-5">连败 5+</option>
+          </select>
+        </label>
+      </div>
+      <div id="detected" class="detected muted small"></div>
+    </div>
+  </section>
+
+  <!-- 中栏：运营 + 海克斯 -->
+  <section class="col">
+    <div class="card" id="tempoCard">
+      <h2>节奏 <small class="muted">现在做什么，为什么</small></h2>
+      <div id="tempo"></div>
+      <ul id="econ" class="advice"></ul>
+    </div>
+    <div class="card" id="nowCard">
+      <h2>现在怎么做最强 <small class="muted">只看你手上有的，阵容你自己定</small></h2>
+      <div id="nowOut"></div>
+    </div>
+    <div class="card" id="mechCard">
+      <h2>这个棋子该带什么 <small class="muted">技能看合不合适，真实名次排先后</small></h2>
+      <div class="row">
+        <input id="mechHero" list="mechList" placeholder="输入棋子名字回车；不填就看你场上的主C、主坦">
+        <datalist id="mechList"></datalist>
+      </div>
+      <div id="mechOut" class="small"></div>
+    </div>
+    <div class="card">
+      <h2>海克斯强化</h2>
+      <div class="row">
+        <input id="hexSearch" list="hexList" placeholder="识别不到时手动输入海克斯名字，回车加入对比">
+        <datalist id="hexList"></datalist>
+        <button id="hexClear" class="ghost">清空</button>
+      </div>
+      <div id="hexOut"></div>
+    </div>
+    <div class="card">
+      <h2>热补丁变化</h2>
+      <div id="patchOut" class="small"></div>
+    </div>
+  </section>
+
+  <!-- 右栏：装备 + 阵容站位 -->
+  <section class="col">
+    <div class="card">
+      <h2>我的散件和成装</h2>
+      <div id="iconOut" class="iconout small"></div>
+      <div class="row small wrap">
+        <label><input type="checkbox" id="autoParts"> 自动采用画面里识别到的散件</label>
+        <button id="partsClear" class="ghost">清空散件</button>
+      </div>
+      <p class="hint">截图里装备栏的散件会自动识别（绿框）；也可以手动点散件 +1，右键（或长按）−1。</p>
+      <div id="parts" class="parts"></div>
+      <div class="row">
+        <input id="finInput" list="itemList" placeholder="手上有还没上的成装？输入名字回车">
+        <datalist id="itemList"></datalist>
+      </div>
+      <div id="finOut" class="small"></div>
+      <div id="itemOut"></div>
+    </div>
+    <div class="card">
+      <h2>我的阵容 <small class="muted">点棋子 +1 张，右键 −1 张；3 张 = 2★，9 张 = 3★</small></h2>
+      <div class="row small wrap">
+        <label title="实时模式下对比前后两帧：商店牌消失且金币正好少了这张牌的费用 → 记为买入；金币变多 → 按金额自动判断卖了哪张（可在记录里改正）"><input type="checkbox" id="autoLedger"> 自动记录（买卖看商店和金币，场上看羁绊栏）</label>
+      </div>
+      <div id="ledger" class="iconout small"></div>
+      <div class="row">
+        <input id="heroFilter" placeholder="搜索棋子或羁绊">
+        <button id="mineClear" class="ghost">清空</button>
+        <button id="newGame" class="ghost" title="清空棋子、散件、海克斯和局面，开始新的一局">新的一局</button>
+      </div>
+      <div id="roster" class="roster"></div>
+      <div id="mineTraits" class="small"></div>
+      <div id="matchOut"></div>
+    </div>
+    <div class="card">
+      <h2>阵容 · 站位 · 要点</h2>
+      <div class="row">
+        <select id="compSelect"></select>
+      </div>
+      <div id="compGuess" class="small"></div>
+      <div id="compOut"></div>
+    </div>
+  </section>
+</main>
+
+<video id="video" muted playsinline hidden></video>
+<footer class="muted small">
+  只读取你主动共享的画面像素做文字识别，不读游戏内存、不自动操作。统计来源：<a href="https://www.dataj.cc" target="_blank" rel="noopener">金铲铲大数据</a>（高分段）。
+</footer>
+<script src="weigh.js"></script>
+<script src="mech.js"></script>
+<script src="advisor.js"></script>
+<script src="board.js"></script>
+<script src="units.js"></script>
+<script src="tempo.js"></script>
+<script src="early.js"></script>
+<script src="app.js"></script>
+<script src="seen.js"></script>
+<script src="why.js"></script>
+<script src="pip.js"></script>
+<script src="overlay.js"></script>
+<script src="pack.js"></script>
+<script src="tracker-core.js"></script>
+<script src="tracker.js"></script>
+</body>
+</html>

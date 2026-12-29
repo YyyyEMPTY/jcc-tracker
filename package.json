@@ -1,0 +1,9 @@
+{
+  "name": "jcc-tracker",
+  "version": "0.2.0",
+  "private": true,
+  "description": "金铲铲记阵容：只记羁绊、预选常用阵容、来牌推荐、游戏内 HUD（屏幕只读）",
+  "scripts": {
+    "test": "node --test tests/tracker-core.test.mjs tests/board.test.mjs"
+  }
+}
