@@ -9,6 +9,7 @@ import difflib
 import json
 import os
 import re
+import time
 
 import cv2
 import numpy as np
@@ -42,6 +43,9 @@ SAME = 26                                                     # 缩小一半以�
 LEFT_END, RIGHT_START = 300, 1400                             # 带鱼屏拼画面时，左边取到哪、右边从哪开始
 _done = None
 _seen = {}                                                    # 格子 → (上次的画面, 读到的结果)
+_content = {}                                                 # 识别框画面 → (文字, 把握)：同一张图换了位置（玩家名重排、羁绊栏滚动）不再重读
+_prof = {}                                                    # 最近一次 read_scout 各步耗时（毫秒）：调性能用
+_banner_at, _banner_last = 0.0, []                            # 名字牌整块识别的上次时间和结果（这块画面里有会动的单位，按时间节流）
 
 
 _wide = {"mode": "edge", "sure": 0}                           # 带鱼屏：界面贴着屏幕两边（edge）还是居中（center）
@@ -96,12 +100,22 @@ def _lines(img, want):
         src = _white(img, box) if key in ("gold", "hp") else img        # 金币图标、血量旁边的勾叉都不是白色，先去掉
         b = _tight(src, box)
         if b and b[2] - b[0] >= 6:
-            todo.append((i, cell, got, b, _crop(src, b)))
+            crop = _crop(src, b)
+            hit = _content.get((crop.shape, crop.tobytes())) if crop.shape[1] <= 110 else None
+            if hit is not None and hit[1] >= 0.8:          # 同一块字换了个位置：直接沿用上次读到的
+                out[i] = (b, hit[0], hit[1])
+                _seen[cell] = (got, out[i])
+                continue
+            todo.append((i, cell, got, b, crop))
         else:
             _seen[cell] = got, None
-    for (i, cell, pic, b, _), (t, c) in zip(todo, ocr_engine.read_lines([j[4] for j in todo]) if todo else []):
+    for (i, cell, pic, b, crop), (t, c) in zip(todo, ocr_engine.read_lines([j[4] for j in todo]) if todo else []):
         out[i] = (b, t.strip(), c)
         _seen[cell] = (pic, out[i]) if c >= 0.8 else (pic, out[i], 6)
+        if c >= 0.8:
+            if len(_content) > 1500:
+                _content.clear()
+            _content.setdefault((crop.shape, crop.tobytes()), (out[i][1], c))
     return [(key, *r) for (key, _), r in zip(want, out) if r]
 
 
@@ -468,11 +482,11 @@ def read_scout(img):
     img = _fit(img)
     if img is None:
         return {"panel": [], "rows": 0, "banner": [], "players": [], "viewing": None, "viewScore": 0.0}
+    t0 = time.perf_counter()
     want = []
     for k in range(ROWS):
         y = ROW_Y + ROW_STEP * k
-        want.append(("name%d" % k, (NAME_X[0] - 18, y - 10, NAME_X[1], y + 10)))
-        want.append(("badge%d" % k, (BADGE_X[0], y - 3, BADGE_X[1], y + 17)))
+        want.append(("name%d" % k, (BADGE_X[0] - 2, y - 10, NAME_X[1], y + 10)))   # 名字格里已经带上了左边的人数数字（如“2心之钢”），不用再单独读人数格
         want.append(("below%d" % k, (BELOW_X[0], y + 8, BELOW_X[1], y + 26)))
     rows = {}
     for key, b, t, c in _lines(img, want):
@@ -482,19 +496,37 @@ def read_scout(img):
         if m:
             rows.setdefault(int(m[2]), {})[m[1]] = {"t": t, "c": round(float(c), 3), **_rel(b)}
     panel, ok = _panel(rows)
+    t1 = time.perf_counter()
     who, score = viewing(img)
-    return {"panel": panel, "rows": len(ok), "banner": _banner(img), "players": _players(img), "viewing": who, "viewScore": score}
+    t2 = time.perf_counter()
+    # 名字牌（banner）只是眼睛认不出时的兜底，且羁绊栏不到 2 行服务端也用不上：那一步是整块 OCR，别每帧都跑
+    banner = _banner(img) if (who is None and len(ok) >= 2) else []
+    t3 = time.perf_counter()
+    players = _players(img)
+    t4 = time.perf_counter()
+    _prof.update(panel=int((t1 - t0) * 1000), view=int((t2 - t1) * 1000), banner=int((t3 - t2) * 1000),
+                 players=int((t4 - t3) * 1000), bannerN=len(banner), view_=who)
+    return {"panel": panel, "rows": len(ok), "banner": banner, "players": players, "viewing": who, "viewScore": score}
 
 
 def _banner(img):
-    """棋盘左边一小块（对手名字牌可能在这）整块识别，坐标换算回整幅画面。"""
+    """棋盘左边一小块（对手名字牌可能在这）整块识别，坐标换算回整幅画面。这块画面没变就用上次结果（切到同一家时不用重读）。"""
     x0, y0, x1, y1 = 240, 330, 640, 510
+    global _banner_at, _banner_last
+    same, got = _same("banner", img, (x0, y0, x1, y1))
+    if same:
+        return got or []
+    if time.time() - _banner_at < 1.5:                 # 这块区域里棋盘单位一直在动：1.5 秒内沿用上次认出的名字牌
+        return _banner_last
     try:
         res = ocr_engine.recognize(cv2.imencode(".jpg", img[y0:y1, x0:x1], [cv2.IMWRITE_JPEG_QUALITY, 95])[1].tobytes())
     except Exception:
         return []
     cw, ch = x1 - x0, y1 - y0
-    return [{**b, "x": (x0 + b["x"] * cw) / W, "y": (y0 + b["y"] * ch) / H, "w": b["w"] * cw / W, "h": b["h"] * ch / H} for b in res.get("boxes", [])]
+    out = [{**b, "x": (x0 + b["x"] * cw) / W, "y": (y0 + b["y"] * ch) / H, "w": b["w"] * cw / W, "h": b["h"] * ch / H} for b in res.get("boxes", [])]
+    _banner_at, _banner_last = time.time(), out
+    _seen["banner"] = (got, out)
+    return out
 
 
 def read(img):
@@ -510,8 +542,7 @@ def read(img):
         want.append(("hp", (HP_X[0], cy - 14, HP_X[1], cy + 14)))
     for k in range(ROWS):
         y = ROW_Y + ROW_STEP * k
-        want.append(("name%d" % k, (NAME_X[0] - 18, y - 10, NAME_X[1], y + 10)))
-        want.append(("badge%d" % k, (BADGE_X[0], y - 3, BADGE_X[1], y + 17)))
+        want.append(("name%d" % k, (BADGE_X[0] - 2, y - 10, NAME_X[1], y + 10)))
         want.append(("below%d" % k, (BELOW_X[0], y + 8, BELOW_X[1], y + 26)))
     boxes, rows, duet, res = [], {}, [], {"goldBox": None, "streak": None, "hpBox": None}
     for key, box, t, c in _lines(img, want):

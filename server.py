@@ -198,6 +198,13 @@ def _web_version():
 # 这里由服务端直接 ImageGrab 抓前台游戏客户区，页面打开就自动轮询 /api/nativeframe，跨对局不断。
 _native = {"seq": 0, "jpeg": None, "w": 0, "h": 0, "t": 0.0, "err": "", "ask": 0.0, "grab": 0.0}
 _native_lock = threading.Lock()
+_diag = {"grab": [], "ocr": []}      # 最近几十次抓帧/OCR 耗时（毫秒）：/api/worker 可查，调性能用
+
+
+def _note_diag(key, value):
+    _diag[key].append(value)
+    if len(_diag[key]) > 40:
+        del _diag[key][0]
 
 # ---------------- 系统提交内存闸门（防 OOM：页面文件小，提交见顶时 dwm/游戏会被一起拖死） ----------------
 LOW_COMMIT = int(1.5 * 1024 ** 3)      # 系统剩余可提交内存 < 1.5GB：暂停抓帧并停掉无头工作页
@@ -267,14 +274,14 @@ def _native_loop():
     last_hwnd, last_chk = None, 0.0
     while True:
         try:
-            time.sleep(0.25)
+            time.sleep(0.12)
             now = time.time()
             _gate_check(now)                              # 约每 5 秒查系统可提交内存；不足则暂停抓帧并停掉工作页
             if _gate["paused"]:
                 continue
             if now - _native.get("ask", 0.0) > 1.0:      # 按需抓帧：最近 1 秒没人要帧（工作页没在轮询/游戏没开）就不抓，省 CPU
                 continue
-            if now - _native.get("grab", 0.0) < 0.45:    # 最快约 2 次/秒（0.45s 一次；按需时才会到）
+            if now - _native.get("grab", 0.0) < 0.32:    # 最快约 3 次/秒（0.32s 一次；按需时才会到）
                 continue
             _native["grab"] = now
             if now - last_chk > 2.0:                      # 窗口枚举 2 秒一次
@@ -290,6 +297,7 @@ def _native_loop():
             w, h = r.right - r.left, r.bottom - r.top
             if w < 640 or h < 360:
                 continue
+            tg = time.time()
             im = ImageGrab.grab(bbox=(pt.x, pt.y, pt.x + w, pt.y + h))
             if im.width > 1600 or im.height > 900:
                 sc = max(1600.0 / im.width, 900.0 / im.height)
@@ -306,6 +314,7 @@ def _native_loop():
             with _native_lock:
                 _native["seq"] = int(time.time() * 1000)      # 用毫秒时间戳：服务重启后 seq 仍单调递增，页面记的 after 不会卡在旧序号上
                 _native["jpeg"] = buf.getvalue(); _native["w"] = im.width; _native["h"] = im.height; _native["t"] = time.time(); _native["err"] = ""
+            _note_diag("grab", int((time.time() - tg) * 1000))
         except Exception as ex:
             _native["err"] = str(ex)[:120]
             time.sleep(0.5)
@@ -592,7 +601,8 @@ class Handler(BaseHTTPRequestHandler):
             alive = bool(wp and wp.poll() is None)
             age = (time.time() - _jcc_worker.get("born", 0.0)) if alive else 0.0
             return self._json({"alive": alive, "pid": wp.pid if alive else None, "age": round(age, 1), "ttl": WORKER_TTL,
-                               "ready": bool(_jcc_worker.get("ready")), "paused": bool(_gate["paused"])})
+                               "ready": bool(_jcc_worker.get("ready")), "paused": bool(_gate["paused"]),
+                               "grabMs": list(_diag["grab"][-20:]), "ocrMs": list(_diag["ocr"][-20:])})
         if path == "/api/favcomps":
             return self._json({"favComps": list(_jcc_favs)})
         if path == "/api/state":
@@ -762,6 +772,8 @@ class Handler(BaseHTTPRequestHandler):
                 res["frame"], res["inset"] = frame, inset
                 res["web"] = _web_version()
                 res["ms"] = int((time.time() - t0) * 1000)
+                if native_mode:
+                    _note_diag("ocr", [res["ms"], 1 if res.get("pcOther") else 0, dict(getattr(pc_layout, "_prof", {}))])
                 if q.get("keep"):   # 校准用：存整屏画面（网页上勾了才存，只存本机）；存不了也不影响识别
                     try:
                         res["kept"], res["keptName"] = _samples().keep_frame(raw, res, q["keep"][0])

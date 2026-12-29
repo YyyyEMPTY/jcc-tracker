@@ -527,12 +527,12 @@ async function nativeTick() {
       // 工作页直通：服务端直接用它抓的帧（已涂黑、1600x900）跑 OCR，只回 JSON —— 不下载图片、不画 canvas、不重编码上传
       const r = await fetch("/api/ocr?icons=1&scout=1&noitems=1&native=1&after=" + nativeSeq, { method: "POST" });
       const res = await r.json();
-      if (res.nativeIdle) { wait = 250; nativeMiss = 0; }   // 没新帧/游戏不在前台：250ms 再看一次（90ms 太密，造成大量 TIME_WAIT）
+      if (res.nativeIdle) { wait = 120; nativeMiss = 0; }   // 没新帧/游戏不在前台：120ms 再看一次（抓帧端最快 ~0.45s 一帧，间隔太大只会让 HUD 更新变慢）
       else {
         if (res.error) throw new Error(res.error);
         nativeSeq = +res.nativeSeq || nativeSeq; nativeMiss = 0;
         if (S.live === me && me.native && me.gen === myGen) await processOcrResult(res, null);
-        wait = 600;   // 每次处理完歇 ~600ms 再看下一帧（之前 50ms 追帧，服务端抓帧+OCR 跑满 1 个多核 → 越来越卡；约 1.5 次/秒够记羁绊/推荐用）
+        wait = 150;   // 每次处理完歇 150ms 再看下一帧；只认羁绊后单帧热路径只有几十毫秒，瓶颈在抓帧（0.45s），不用再等 600ms
       }
       if (S.live === me && me.native && me.gen === myGen) { me.beat = Date.now(); me.timer = nap(nativeTick, wait); }
       return;
@@ -572,13 +572,13 @@ function startPassiveView() {
       lastT = j.t;
       if (window.JCC_TRACKER && window.JCC_TRACKER.applyState) window.JCC_TRACKER.applyState(j.data);
     } catch (e) {}
-  }, 900);
+  }, 500);
   try { $("#btnLive").classList.add("hidden"); $("#btnStop").classList.remove("hidden"); } catch (e) {}
   try { $("#ocrStatus").textContent = "识别在服务端工作页运行；本页只做展示"; } catch (e) {}
 }
 /* 工作页（无头）：定时把算好的状态 POST 给服务端，并同步常用阵容 + 开场把常用阵容发给服务端 */
 function startWorkerSync() {
-  setInterval(() => { try { if (window.JCC_TRACKER && window.JCC_TRACKER.snapshot) fetch("/api/state", { method: "POST", body: JSON.stringify(window.JCC_TRACKER.snapshot()) }).catch(() => {}); } catch (e) {} }, 900);
+  setInterval(() => { try { if (window.JCC_TRACKER && window.JCC_TRACKER.snapshot) fetch("/api/state", { method: "POST", body: JSON.stringify(window.JCC_TRACKER.snapshot()) }).catch(() => {}); } catch (e) {} }, 500);
   const pull = () => fetch("/api/favcomps", { cache: "no-store" }).then((r) => r.json()).then((j) => { if (window.JCC_TRACKER && window.JCC_TRACKER.setFavs) window.JCC_TRACKER.setFavs(j.favComps || []); }).catch(() => {});
   pull(); setInterval(pull, 2500);
   try { $("#ocrStatus").textContent = "工作页：识别 → HUD"; } catch (e) {}
