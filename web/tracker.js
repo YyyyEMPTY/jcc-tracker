@@ -106,17 +106,18 @@ window.JCC_TRACKER = {};
   // 读不出名字（生僻字 OCR 失败/乱码）的新玩家给稳定别名「玩家A/B…」；登记表只放内存，换局清空。
   function stabilizePlayers(rows) {
     const plan = [];
-    let ready = 0;                                        // 能认出的行数：对上了已登记头像，或本身名字可读
+    let matched = 0, goodN = 0;                           // matched：对上了已登记头像的行数；goodN：名字可读的行数
     for (const r of rows) {
       const avs = r.av; delete r.av;
       const av = avVec(avs);
       let best = null, bs = 0;
       if (av) for (const e of T.avatarNames) { const v = avVec(e.a); if (!v) continue; const c = avCorr(av, v); if (c > bs) { bs = c; best = e; } }
-      if (best && bs >= 0.6) { plan.push({ r, name: best.n }); ready++; }
-      else if (av && goodName(r.name)) { plan.push({ r, name: r.name, reg: avs }); ready++; }
+      if (best && bs >= 0.6) { plan.push({ r, name: best.n }); matched++; }
+      else if (av && goodName(r.name)) { plan.push({ r, name: r.name, reg: avs }); goodN++; }
       else if (av) plan.push({ r, alias: true, avs });
     }
-    if (ready < 4) return;                                // 不像正常的玩家列表（转场/大厅/别的面板）：这帧不登记、不改名
+    // 已有登记时，正常游戏帧几乎每行头像都能对上；对不上的帧（选秀/转场/别的面板）一律不登记不改名，免得多出一堆垃圾别名
+    if (T.avatarNames.length ? matched < 4 : goodN < 5) return;
     for (const p of plan) {
       if (p.name) { p.r.name = p.name; if (p.reg && !T.avatarNames.some((e) => e.n === p.name)) T.avatarNames.push({ a: p.reg, n: p.name }); }
       else {
@@ -1292,11 +1293,13 @@ window.JCC_TRACKER = {};
           const allNewInPrev = cur.length > 0 && cur.every((r) => goodPrev.some((q) => same(r.name, q.name)));
           const allPrevInNew = goodPrev.length > 0 && goodPrev.every((q) => cur.some((r) => same(r.name, q.name)));
           const matched = cur.filter((r) => goodPrev.some((q) => same(r.name, q.name))).length;
+          const allCurInPrev = cur.length >= 4 && matched === cur.length;                    // 新名单是旧名单的子集
           const okList = prev.length
             ? (goodPrev.length === 0
                 ? cur.length >= 3
                 : (allPrevInNew                                                                    // 旧名字全在（少读了某几行也没事）
                     || (cur.length >= prev.length && allNewInPrev)                                  // 不短于旧名单且名字都认识
+                    || (allCurInPrev && cur.length >= goodPrev.length - 1)                          // 只少了一行（如自己的行被跳过 / 某行消失）：剩下的全认识就更新，别让名单停在旧顺序、HUD 标签错行
                     || (cur.length >= goodPrev.length && matched >= Math.max(2, Math.ceil(goodPrev.length * 0.6)))   // 不短、多数对得上
                     || (cur.length > goodPrev.length && matched >= Math.max(2, Math.ceil(goodPrev.length * 0.5)))))  // 更完整（补回漏读的行）
             : cur.length >= 5;

@@ -326,12 +326,19 @@ def viewing(img):
     return (who if best >= EYE_MIN else None), round(best, 3)
 
 
-def _avatar_vec(img, k, viewed):
+def _avatar_vec(img, k):
     """右侧第 k 行玩家头像内圈的灰度特征（12×12，L2 归一化后存成 int8 的 base64）。
     玩家头像整局不变、各人不同；生僻字名字 OCR 读不出（如 龘炎刃鬻 只读成乱字或读不出）时，前端靠头像认人，
-    保证同一个人跨帧/跨重排都能归到同一条羁绊记录。被观看的那行版式会左移：头像圆心 x≈1536，普通行 x≈1554。"""
+    保证同一个人跨帧/跨重排都能归到同一条羁绊记录。圆心用外圈橙/黄/红环的位置自己找：普通行 x≈1554，
+    被观看的那行版式左移 18px（x≈1536），不能写死一个位置。"""
     cy = round(HP_Y + HP_STEP * k)
-    cx = 1536 if viewed else 1554
+    x0, x1 = 1490, 1600
+    y0, y1 = max(0, cy - 28), min(H, cy + 28)
+    hsv = cv2.cvtColor(img[y0:y1, x0:x1], cv2.COLOR_BGR2HSV)
+    m = (hsv[..., 0] >= 5) & (hsv[..., 0] <= 33) & (hsv[..., 1] > 110) & (hsv[..., 2] > 130)
+    xs = np.where(m.any(0))[0]
+    cx = int(round((xs[0] + xs[-1]) / 2)) + x0 if len(xs) >= 20 else 1554
+    cx = max(1528, min(1578, cx))
     r = 11
     c = _crop(img, (cx - r, cy - r, cx + r, cy + r))
     if c.size == 0:
@@ -346,9 +353,9 @@ def _avatar_vec(img, k, viewed):
     return base64.b64encode(q.tobytes()).decode("ascii")
 
 
-def _players(img, viewed=None):
+def _players(img):
     """右侧 8 个玩家：名字（自己那行只有血量数字，会被跳过；生僻字读不出时 name 为空）+ 是否阵亡 + 头像特征。
-    固定小格 + _lines 缓存，名字不变时不耗 OCR。viewed = 正在看第几行（那行头像位置左移，取头像要换位置）。"""
+    固定小格 + _lines 缓存，名字不变时不耗 OCR。"""
     want = []
     for k in range(8):
         top = HP_Y + HP_STEP * k - 4
@@ -367,7 +374,7 @@ def _players(img, viewed=None):
         name = t if (c >= 0.5 and re.search(r"[一-鿿A-Za-z]", t)) else ""
         if not name and t and re.fullmatch(r"[0-9xX×+\-_.·\s]+", t):   # 纯数字（血量/乱码）不当名字
             continue
-        out.append({"i": k, "name": name, "dead": not _alive(img, k), "av": _avatar_vec(img, k, viewed == k)})
+        out.append({"i": k, "name": name, "dead": not _alive(img, k), "av": _avatar_vec(img, k)})
     return out
 
 
@@ -533,7 +540,7 @@ def read_scout(img):
     # 名字牌（banner）只是眼睛认不出时的兜底，且羁绊栏不到 2 行服务端也用不上：那一步是整块 OCR，别每帧都跑
     banner = _banner(img) if (who is None and len(ok) >= 2) else []
     t3 = time.perf_counter()
-    players = _players(img, who)
+    players = _players(img)
     t4 = time.perf_counter()
     _prof.update(panel=int((t1 - t0) * 1000), view=int((t2 - t1) * 1000), banner=int((t3 - t2) * 1000),
                  players=int((t4 - t3) * 1000), bannerN=len(banner), view_=who)
