@@ -306,3 +306,5 @@ html.jcc-tracker-mode body > footer { display: none !important; }
 /* 记阵容模式：旧记牌器残留（对手已确认统计/对手快照）隐藏 */
 #tk-scout-summary, #tk-scouts, #tk-clear-scouts { display: none !important; }
 .tk-fav-warn { color: #ffb454; font-size: 12px; margin-top: 4px; line-height: 1.5; }
+.tk-player.stale .tk-player-tag { background: #3a2f18; color: #ffd166; }
+.tk-player.stale .tk-player-traits { opacity: 0.6; }

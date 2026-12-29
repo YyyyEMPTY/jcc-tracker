@@ -76,7 +76,8 @@ def clean(msg):
             up = str(t.get("up") or "")[:24]
             uc = t.get("uc") if t.get("uc") in INK else ("item" if up else "")
             wr = str(t.get("wr") or "")[:16]
-            out.append((i, str(t.get("t", ""))[:30], t.get("c") if t.get("c") in INK else "", up, uc, wr))
+            wc = t.get("wc") if t.get("wc") in INK else ""
+            out.append((i, str(t.get("t", ""))[:30], t.get("c") if t.get("c") in INK else "", up, uc, wr, wc))
         return out
     h = msg.get("head")
     head = (str(h[0])[:80], h[1] if h[1] in INK else "") if h and h[0] else None
@@ -172,6 +173,7 @@ def layout(msg, w, h):
     for pl in msg.get("players", []):
         i, t, c, up, uc = pl[:5]
         wr = pl[5] if len(pl) > 5 else ""
+        wc = pl[6] if len(pl) > 6 else ""
         im = tag(t, c, k, 13, 24, 80)
         top = PLAYER_TOP + PLAYER_STEP * i
         out.append((im, round(ox + 1406 * k - im.width), round(oy + top * k)))
@@ -179,7 +181,8 @@ def layout(msg, w, h):
             im2 = tag(up, uc or "item", k, 12, 22, 210)   # 右侧玩家上方：前两个羁绊（最长约 20 字），放宽到 210 不被截断；右对齐 1406，左伸最远 ~1196 仍在涂黑区 1160 内
             out.append((im2, round(ox + 1406 * k - im2.width), round(oy + (top - 24) * k)))
         if wr:
-            im3 = tag(wr, "hold" if wr.startswith("预估") else ("dim" if wr.startswith("未") or wr == "未侦察" else "buy"), k, 12, 22, 230)
+            wcol = wc if wc in INK else ("hold" if wr.startswith("预估") else ("dim" if wr.startswith("未") or wr == "未侦察" else "buy"))
+            im3 = tag(wr, wcol, k, 12, 22, 230)
             out.append((im3, round(ox + 1406 * k - im.width - im3.width - 4 * k), round(oy + top * k)))   # 贴在最左边：HUD 右边玩家栏内
     return out
 
